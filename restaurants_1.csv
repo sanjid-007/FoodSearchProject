@@ -1,0 +1,1001 @@
+Id,Name,Address,Lat,Lon,Cuisines,AverageRating,RatingCount,DeliveryFee,PrimaryTags
+bca8a7e4-cc6b-4e89-ad40-d2cf15b50b77,Reid-Murphy Restaurant,"2440 Nicholas Circles Apt. 622 New Marymouth, CA 17487",-4.8855865,-44.023368,"{Indian,Italian}",4.56,4772,162,{Family Friendly}
+7e0550ec-d853-4c05-a92f-f2cc1ef618b8,Cantu PLC Restaurant,"745 Ryan Rapids Suite 704 Port Alexanderburgh, NC 01932",86.321512,140.217930,{Chinese},3.39,803,7,{Budget Friendly}
+5a39601c-255b-4560-98aa-89b98ff118a0,Gutierrez-Nelson Restaurant,Unit 5140 Box 9535 DPO AA 69773,50.4098545,70.541960,"{Mexican,American,Chinese}",3.71,4937,64,"{Healthy,Fast Delivery,Popular}"
+12e8c23a-639c-4cfb-b558-7c675aad89fd,"Martin, James and Green Restaurant","33748 Andrea Locks Smithton, GA 40837",-60.5885465,-176.958291,"{Japanese,Thai,Chinese}",4.08,4167,184,"{Healthy,Fast Delivery}"
+421d176b-98e3-4fd9-913f-a3b0602d307d,Stewart-Franco Restaurant,"866 Rogers Hill Delgadofurt, TN 97383",-56.8499985,179.124435,"{Mediterranean,Indian,Korean}",3.01,809,23,{Fast Delivery}
+34cce9df-d9db-4e8a-8f13-b77c5e00b6b5,Thompson-Wilson Restaurant,USS Lawrence FPO AP 69645,77.9198665,-31.155343,{Italian},3.79,907,162,"{Top Rated,New,Family Friendly}"
+af18b7dd-4b89-4a20-af36-a6c29b26496e,Duarte-Thomas Restaurant,"PSC 1828, Box 9821 APO AE 02238",63.037921,-17.128290,"{Mexican,Japanese,Thai}",4.61,2132,2,{Popular}
+675d1eae-6aaf-473b-9f8b-bcfeae9621d5,"Cortez, Gray and Cervantes Restaurant","898 Mclean Port Apt. 852 Port Sarah, MD 79501",-55.0940295,33.935522,{Mediterranean},3.15,4336,15,{Top Rated}
+2ff866aa-b74c-4d58-a3ad-c7f4e8a4c0ef,"Moore, Brennan and Johnson Restaurant","9073 Susan Club Suite 630 East Stanleyshire, MN 58322",-62.527102,140.656159,"{French,Chinese,Korean}",3.75,1923,36,{Budget Friendly}
+41728eff-b0ea-4862-89cc-e75fb0e921cf,Perez Inc Restaurant,"455 Martinez Rapids Sydneymouth, VT 40339",-84.680598,23.726069,"{Japanese,Thai}",3.89,4007,32,"{New,Budget Friendly,Popular}"
+6f2237a8-e353-4b2a-b6f2-2227dd1a9301,Parsons and Sons Restaurant,"13782 Ryan Locks Apt. 595 North Christinahaven, PA 59426",65.993820,-74.232548,{Chinese},4.33,3596,60,"{Healthy,New}"
+d2de3fce-c425-43af-bd32-d15ae6e381b9,"Griffith, Potter and Russell Restaurant","90323 Frye Forge Suite 858 Rasmussenport, TX 65707",-19.6794345,49.112499,"{Korean,Indian}",3.06,3559,98,"{Fast Delivery,Top Rated,Popular}"
+50e25431-9bdc-47ca-bcea-e65f1933e3ec,"Sanchez, Kaiser and Jackson Restaurant","40352 Caleb Trace South Miguelshire, NH 45436",-37.6420255,3.528454,{Japanese},4.71,173,184,{Family Friendly}
+90b97ce1-9235-4d5a-8409-820775284fa7,Solis LLC Restaurant,"05367 Jennifer Hollow Suite 831 Katherinemouth, CA 86167",62.483408,-157.712668,{Korean},4.74,3102,107,"{Top Rated,Family Friendly,Fast Delivery}"
+8ae59b95-a511-4746-9739-9ee2c1f7f41a,"Love, Maldonado and Mcfarland Restaurant","5901 Hunt Center West Nathanchester, CA 11961",-57.3786745,-13.846541,"{Mediterranean,Indian}",3.66,1829,58,"{New,Family Friendly}"
+18a8ebe7-b76b-4053-a2fb-7db0489561e9,Thompson-Norman Restaurant,"94793 Teresa Knoll Jessicaview, RI 03968",-14.4652945,-55.267225,{Korean},4.86,3362,179,{Healthy}
+39d1591e-4fcf-40b4-992e-dec0cc2ae9fd,Smith-Johnson Restaurant,Unit 4313 Box 8859 DPO AP 74245,-56.298036,-169.894869,{Korean},3.96,683,12,"{New,Family Friendly,Fast Delivery}"
+9211e9df-f989-4643-93ec-f93134ee290c,Dodson-Jordan Restaurant,"70978 Martinez Plaza West Brandonborough, WY 08887",70.921256,-1.492249,{Chinese},4.78,610,5,"{Top Rated,Family Friendly}"
+16a66037-17e4-4da9-bdf9-862e5620c983,Davis Inc Restaurant,"958 Jerry Squares Amberton, NE 33607",39.7905475,66.461671,"{Japanese,French,Chinese}",4.23,1937,161,"{Top Rated,Family Friendly,Budget Friendly}"
+062fad0b-e15a-4190-8e17-2b442968b380,Lewis-Hobbs Restaurant,"91727 Wilson Coves Port Jenniferland, WA 76679",29.4057785,-77.802686,"{Italian,Thai,Indian}",4.55,211,111,"{Popular,Fast Delivery}"
+9f709b93-5d38-4537-a958-a53d83f9e15b,Hines-Williamson Restaurant,"4186 Gabriella Fall Suite 699 Karenshire, IN 65866",-50.9174055,-84.315624,"{Indian,Mexican}",3.85,3012,121,"{Family Friendly,New}"
+6513dc9a-87e0-4fe2-846d-8fbb1af9bd87,"Adams, Ruiz and Ashley Restaurant","56635 Caleb Knolls New Darylville, DE 70973",-41.420836,-122.620542,"{Mexican,Korean}",3.56,2026,42,"{Fast Delivery,New}"
+c9a8afdf-a999-4595-b0ba-a89ae59e28c8,"Pope, Shaw and Lewis Restaurant","49564 Leon Mall North Anthonymouth, AK 95249",47.388593,49.312155,{Mediterranean},3.6,577,21,"{Healthy,Family Friendly,Budget Friendly}"
+c73d7a61-271d-442b-8b4f-aff68ea5e127,"Blake, Collins and Richardson Restaurant","662 Julia Lakes Apt. 642 North Gregory, IA 90724",41.4953345,-104.349518,"{Korean,American}",3.13,2965,112,"{Family Friendly,Healthy}"
+2b795d91-fbc7-41bc-ba0b-46db1f9427e6,"Berry, Schneider and Mendez Restaurant","809 Michael Parks Suite 546 Millerview, TX 96419",-27.551572,140.096176,"{Italian,American}",3.35,297,3,"{New,Family Friendly,Popular}"
+bf5a3781-c582-4ac3-b426-49c98270875d,Owens Ltd Restaurant,"PSC 1018, Box 4037 APO AP 76728",-22.0342855,79.961000,"{American,Japanese}",3.22,1427,192,"{Family Friendly,New,Fast Delivery}"
+90c6acc0-cb14-4c0f-8231-b6e29352e76f,Singh and Sons Restaurant,"99861 Melissa Road Alexanderhaven, SD 27949",45.967900,-169.200962,"{Thai,Mediterranean,Mexican}",4.65,126,138,"{Family Friendly,Healthy,Fast Delivery}"
+0917339d-00da-4cb9-96d0-c2209d043a0c,Wiley Ltd Restaurant,"8831 Brandon Camp Apt. 360 Whitakerton, OH 20197",-76.0253675,87.045373,{Italian},3.49,4888,27,"{New,Top Rated,Family Friendly}"
+353ef589-8a4c-4418-b3fc-1902dd850d53,"Cooper, Cooper and Miller Restaurant","6301 Smith Junctions Yolandaton, NE 38640",19.9238465,-87.475218,{Chinese},4.41,3538,64,"{Top Rated,Fast Delivery}"
+41d7c2ec-770b-457e-b829-de20f24e620d,Lee Ltd Restaurant,"PSC 5899, Box 7184 APO AA 22512",-74.4727695,-153.722882,"{Mexican,Korean}",3.39,288,134,"{Family Friendly,Budget Friendly,Healthy}"
+385b64f1-3daf-4542-86f0-fc74c19d18d4,Gilbert-King Restaurant,"046 Craig Manors Port Alexis, RI 13197",16.2590795,-47.857397,"{Japanese,Indian,Mexican}",4.45,2039,95,"{Healthy,New}"
+8dae1baa-5b9d-47b0-86bc-d51f3863ba71,"Sanders, Mcintosh and Norman Restaurant","82321 Thomas Islands Suite 119 Williamborough, MN 04787",38.224942,-96.191687,"{Mexican,Mediterranean}",4.13,2188,28,{Family Friendly}
+d95b00db-987a-4aed-86a8-35e153f572c1,Combs LLC Restaurant,"580 Trujillo Village Buckleytown, KY 93086",-2.6545955,-136.079598,"{American,Mediterranean,Korean}",4.88,4689,96,"{Popular,Budget Friendly}"
+4b91e4f8-1ab7-4aa5-8e19-f3cfd9e3bb58,"Lewis, Smith and Hall Restaurant","PSC 8938, Box 8786 APO AA 69791",77.8084735,3.692573,"{Korean,Chinese,French}",4.86,3769,18,"{Fast Delivery,Popular}"
+7c4e7834-d504-425e-88f0-4be613852853,Peterson PLC Restaurant,"926 John Island Apt. 638 Lake Amyside, NC 97137",-87.7131185,-23.776562,"{Indian,American}",4.26,2439,89,"{Budget Friendly,Top Rated}"
+c329a397-5e12-484d-8110-a9402a50b2eb,Baker-Ward Restaurant,"546 Karen Manors North Dustin, WA 30922",73.252638,-146.586447,{Chinese},3.73,1326,196,"{Family Friendly,Top Rated,New}"
+47af3da1-38e6-4514-b38f-350545afbf51,Goodwin Ltd Restaurant,"2534 David Cliff Lisashire, IL 75748",-68.9514325,-75.383279,{American},4.53,491,154,"{New,Fast Delivery,Healthy}"
+00bc6aa2-b47c-48b3-b11e-9f8f41f295fc,Watson-Hayes Restaurant,"659 Collins Squares South Susan, TN 47329",81.931724,107.974405,"{Chinese,Thai}",4.91,4680,43,"{Budget Friendly,Top Rated,Family Friendly}"
+b203d487-286c-4c1d-808c-11c293d6cd3f,"Hale, Davis and Adams Restaurant","409 Ashlee Brooks Curryhaven, GA 05795",-86.907198,108.260667,"{Chinese,Japanese}",3.47,4379,199,{Top Rated}
+dca88c91-b22c-4dca-b50c-20b4ea9878a6,Day-Pierce Restaurant,"4828 David Walk Suite 859 Tylerside, UT 87363",69.8082905,-178.602559,"{Italian,American,Mexican}",3.13,704,97,"{Healthy,Budget Friendly,Top Rated}"
+4c9d59f7-2401-4276-b8b7-85c5d9594ed8,"Garrett, Jackson and Gomez Restaurant","5038 Nicole Via Apt. 351 South Ryanmouth, MD 52310",28.6339675,-112.932297,{Korean},3.96,4739,195,"{Budget Friendly,Family Friendly,Top Rated}"
+c8fe4cbe-db30-4edc-8d8d-cf4336fa46c6,Schultz Inc Restaurant,"77757 Christina Place Apt. 371 Port Carmenmouth, GA 72461",15.1962215,-28.360986,{American},4.16,3898,191,"{Budget Friendly,Family Friendly,Fast Delivery}"
+1f49f16d-5f92-4dbe-8678-9dac9b88bc89,Scott Group Restaurant,"8596 Jimenez Loaf Meganchester, MD 81887",41.6991755,-100.612765,{Korean},3.31,1505,184,{Healthy}
+c3c4901a-6791-40f4-a809-a4b0219e4a11,Abbott-Hanson Restaurant,"76689 Brown Junctions Suite 512 Hillmouth, TN 23332",84.906785,-110.221720,"{Korean,Thai,American}",4.64,41,153,"{Popular,Fast Delivery,Healthy}"
+5adaf2d3-56a8-42e6-9894-0af111dbaf91,Johnson PLC Restaurant,Unit 4054 Box 5589 DPO AA 03155,68.550795,-148.050071,"{American,Mediterranean}",4.48,4111,106,"{Healthy,Budget Friendly,Top Rated}"
+da0edc07-9c2b-49e0-9ed2-4ade64d14fef,Dawson LLC Restaurant,"310 Roberts Overpass Lake Kevinshire, AL 12307",42.6564475,-77.824061,{American},3.98,1185,37,"{Family Friendly,Popular}"
+b852bd65-fcf9-464c-ac08-9249d0c4c4ed,Morrow and Sons Restaurant,"9803 Lawrence Pines New Andrewfurt, NV 31818",-83.671543,103.824129,"{French,Thai,American}",3.9,2435,14,{New}
+c4a0ef55-23f1-496d-8e7f-0a854170116c,Brooks LLC Restaurant,"6709 Michelle Garden Apt. 989 North Amberton, AK 54841",3.378692,-54.387126,{Mediterranean},3.24,4920,140,"{Family Friendly,Budget Friendly}"
+31eceee8-0015-462e-87b0-5319b56eff61,Barker Group Restaurant,"318 Thomas Track Thompsonton, AK 87872",84.099658,111.845591,"{Mediterranean,American}",3.29,1587,80,"{New,Top Rated}"
+e1487443-116c-4018-821e-b0073332afdc,Bennett-Perry Restaurant,"13004 Calderon Mission Suite 755 Kayleebury, LA 80588",81.3498245,86.845743,"{Chinese,American,Mediterranean}",4.01,260,118,"{Healthy,New,Top Rated}"
+be199046-096e-4e5f-a080-8260d3705da6,Perkins-Glenn Restaurant,"678 Copeland Summit Rodriguezshire, MO 69181",-70.0008945,122.636998,{American},4.63,2081,154,{Budget Friendly}
+d53276de-e7c0-4189-8e1e-9006db9f0a54,Hunter-Schmidt Restaurant,"PSC 1197, Box 4482 APO AP 57200",-42.3426595,13.096536,"{Korean,Indian,American}",4.59,2753,177,"{New,Popular}"
+807bbec6-5527-428e-a37f-6629c27a4de6,Rodriguez Group Restaurant,"617 Sean Prairie Suite 281 Port Matthewland, NV 15952",17.217058,161.280079,"{Italian,French,Japanese}",4.71,858,52,"{Fast Delivery,Family Friendly,Budget Friendly}"
+7618e28d-4baf-4736-bdee-fe4a32b6b8d7,"Ashley, Robinson and Martin Restaurant","7989 Raymond Inlet Suite 504 Lake Kaitlin, MI 31115",-28.944201,19.678953,"{Thai,French,Indian}",3.63,1063,58,"{Budget Friendly,Healthy}"
+01505186-5d2b-444f-804e-a337809b9d64,Owens-Harrell Restaurant,Unit 6587 Box 3304 DPO AP 29997,-22.115405,5.899504,"{Italian,Mediterranean,American}",4.02,2020,39,"{New,Top Rated,Healthy}"
+4744f256-ee80-4a02-84f4-b17cda7f1e2b,Mitchell LLC Restaurant,"500 Amy Route Apt. 434 Lewisville, KS 59689",38.070135,89.124140,"{Italian,Japanese}",4.54,1017,31,{Healthy}
+99ca616c-4172-4f1f-a5ec-636e4ee1684c,Miller PLC Restaurant,"25434 Gabrielle Plain Baldwinhaven, DE 38256",-89.445826,-128.829657,{Chinese},3.53,2308,47,{Family Friendly}
+1a3af30c-03e6-4a4c-b420-4e48745c354d,"Hebert, White and Stuart Restaurant","1549 Wong Parkways Apt. 310 South Joshuamouth, WY 66091",-14.7031495,82.974124,"{Mediterranean,Japanese,Korean}",4.66,4851,67,{Family Friendly}
+6ec21f5d-7a9e-4797-974a-8f900175da8c,"Ryan, Cooper and Shepherd Restaurant","82122 Glen Passage Jeremiahport, OK 51514",-76.4412605,83.151212,{Thai},4.79,3564,116,{Popular}
+dce7cf72-b55a-41ce-99c9-245fd0ee9e00,Molina-Mccall Restaurant,"PSC 8549, Box 4211 APO AP 06007",-3.785403,126.941963,"{Japanese,Mediterranean}",4.9,4263,50,{Budget Friendly}
+62148f4b-b46d-47d8-9f53-b0988328821e,Fowler and Sons Restaurant,"8420 Craig Mills Apt. 156 Hallfort, MI 19891",39.1967555,132.637177,"{Thai,French}",3.38,4489,80,"{Popular,Family Friendly}"
+1a471691-9233-4050-95ac-f5034fce4de5,"Huang, Hall and Martin Restaurant","40641 Wolf Roads West Melissashire, TX 20137",76.655839,-2.298855,{American},4.13,2243,57,{Popular}
+fc21e9bd-4970-4d09-ada8-0d7afc2e9e77,Briggs-Robinson Restaurant,"6394 Delgado Run Apt. 254 North Timothy, IL 94440",23.5560605,-51.273237,"{American,Japanese,Mediterranean}",4.24,538,197,"{Top Rated,Healthy,Family Friendly}"
+da092463-cde7-428e-9dd3-83fd2654f896,Crawford Inc Restaurant,"636 Kline Brooks Cookburgh, WI 48939",33.792898,-178.142979,"{Mexican,American}",4.71,1475,173,{New}
+7d24ec93-9402-4f3c-a108-33fbba34171e,Davis Ltd Restaurant,"7087 Riley Shoals West Zacharyfurt, WI 94907",3.5262845,71.184557,"{Mediterranean,Italian,Indian}",3.06,4030,145,{New}
+cc9e2ce9-9ed9-4cd2-b5d7-44a7dd9f04b9,Young Ltd Restaurant,USNV Weeks FPO AP 38428,-29.971685,89.753266,{Chinese},4.46,3834,70,{Budget Friendly}
+f6bb4f64-f139-48f0-80ce-2fd8d577af00,Bird-Thomas Restaurant,"0934 Matthew Junction Port Stacy, AR 41247",9.9540295,111.827939,"{Mexican,American}",4.36,2779,188,{Fast Delivery}
+55803636-c5ae-4332-b07c-f8bf113c90e8,"Johnson, Nguyen and Rosales Restaurant","72144 Hendrix Lake Suite 051 New Ariel, NE 42592",35.498761,-140.945306,"{Mexican,Italian,French}",3.33,2514,162,"{Popular,Family Friendly,Budget Friendly}"
+df3c8b7d-70a6-49a8-b1fe-80c93923d5cb,Thompson-Davis Restaurant,"08159 Cox Mews East Jacob, AK 63293",33.499203,163.558007,{Indian},3.51,3019,159,{Budget Friendly}
+5aa1e0dc-ab23-4548-a97a-c836123aaa97,Booker Ltd Restaurant,"06839 Evans Skyway Apt. 530 New Elizabeth, NY 74021",-48.0453325,38.377073,"{French,Mediterranean,American}",3.12,1291,43,{New}
+7b9500a3-f36a-4c37-b5b9-108ccf4d1545,Ward and Sons Restaurant,"22482 Thomas Parkways Apt. 111 Gonzalezville, AK 49049",89.2246015,-131.765126,{Thai},3.15,3473,84,"{Healthy,Top Rated}"
+17e1d177-1af5-4191-a7e2-e664dbbbb98a,Hill-Conrad Restaurant,"3216 Erin Ferry New Erica, NC 92945",-68.837932,-12.114777,{Indian},4.52,4281,104,{Budget Friendly}
+d6ce57dd-922a-4070-9fb4-1571a76f9385,Martinez Ltd Restaurant,"501 Anderson Plain Norrisside, NC 60865",-89.9822705,118.132417,"{Korean,Italian}",3.82,650,53,{Popular}
+ae6a64c3-127c-4a73-9a11-cb6c03658aa6,Burns and Sons Restaurant,"73402 Lopez Fields Sandramouth, MT 56886",-37.759272,138.713097,"{American,Indian}",4.71,3230,142,"{New,Popular,Family Friendly}"
+ac0bc4c8-76b9-4360-8825-8a8c81d397b7,"Snow, Franklin and Robertson Restaurant","PSC 4799, Box 0381 APO AA 91935",64.362649,106.817329,"{Mexican,Korean}",3.05,2624,103,"{Budget Friendly,Healthy}"
+651ddf2e-4c0e-481d-bcba-86f0deb63cfc,Wood-Woods Restaurant,"67294 Laurie Corner Suite 371 Andrewfort, TN 69173",-55.3901155,16.654474,"{Korean,Mexican,Indian}",3.58,620,51,"{Top Rated,Popular}"
+59b24d98-c41d-4279-8828-0db90c35fe5f,Smith-Ford Restaurant,"PSC 3352, Box 2073 APO AA 74717",50.5580155,14.047053,"{Korean,Indian,Mexican}",3.13,4799,80,"{Family Friendly,Healthy,Fast Delivery}"
+23ae344e-6a29-4411-ab68-01d81a2be1c1,Burch-Baldwin Restaurant,"90362 Clark Grove New Josephbury, HI 34120",4.9169435,97.899564,"{Indian,Italian,Japanese}",4.24,976,183,{Top Rated}
+e7b98cad-cd4c-46ab-81d9-28dd32dbdf38,"Sampson, Thompson and Reyes Restaurant","2600 Cannon Street Odonnellchester, OH 00721",9.2600275,41.452418,{Mexican},4.73,2612,158,{Healthy}
+402f6c8c-00b2-4211-8563-199d53a9a777,Mccarthy-Burton Restaurant,"76452 Jones Courts Suite 758 North Regina, MO 79237",-76.3857515,107.030730,"{Mediterranean,Korean,American}",3.12,907,34,{Fast Delivery}
+826730d5-e1ff-4a25-9bc6-e8db507f1d71,Lynch PLC Restaurant,"7981 Sue Hills Apt. 457 Spencershire, NM 65976",-76.920609,59.581444,"{Mexican,American,French}",3.67,159,160,{New}
+e110133f-9107-45a9-9367-ef9c4a72dcff,"Hill, Harris and Smith Restaurant","85205 Gonzalez Road Port Juan, WI 71879",-62.5438585,-97.792656,{Korean},4.59,880,129,"{Top Rated,Fast Delivery,New}"
+1acd2679-2594-4e0f-8137-0c943e58736f,Thornton-George Restaurant,"46418 Joseph Rest Port Cynthiaside, TX 80414",89.957040,-79.141386,"{Thai,Indian}",3.03,2286,101,"{Top Rated,Budget Friendly}"
+43d1a274-07a7-4ec0-b058-fae2f01dc957,Wright Ltd Restaurant,"115 Solomon Gardens Apt. 222 Lake Sarahchester, CT 14358",54.3485025,-31.970390,"{Korean,American,Italian}",4.69,4239,139,{Top Rated}
+9b5f29ed-df5f-480b-9f16-3eabc079769d,Gardner-Beck Restaurant,"9172 Mosley Valley Apt. 162 Gonzalezside, IL 17748",-38.9863955,-51.104771,"{Korean,Thai}",3.41,2597,87,"{Top Rated,Budget Friendly,Fast Delivery}"
+4ef21c62-e3db-44cf-97f0-ec55f5241b17,Patel-Reynolds Restaurant,"9496 Jason Harbor Jonesfort, AZ 59204",61.7928715,-136.860482,"{Chinese,Mexican}",3.31,925,191,{New}
+7b6cff53-56b7-48a2-b2dd-d99a70be088b,Johnson-Duran Restaurant,"2103 Willis Club Suite 514 Wilsonhaven, AZ 97940",74.0864735,170.053507,"{Mexican,Japanese}",3.69,1547,63,"{Fast Delivery,Popular}"
+a7df8393-c294-4b9a-bb8b-43ed6d57f726,Young-Williams Restaurant,"327 Hayley Landing Apt. 526 Hernandezview, NY 36041",5.937693,63.750343,{Mexican},3.22,1828,8,"{Budget Friendly,Fast Delivery}"
+cf35353e-cd00-483f-9c5f-a4e8e42df383,"Kirby, Hardin and Castro Restaurant","74540 Jeffrey Glens Apt. 426 Vegaburgh, NV 22838",-0.153078,-57.783631,"{Japanese,Mexican}",4.01,800,32,{Fast Delivery}
+1504d01f-145b-44d9-866e-d264b894a45f,Kelly-Sullivan Restaurant,"37398 Ian Rue Victoriastad, WV 07519",75.161344,-134.270496,"{Thai,Mediterranean,Japanese}",4.34,1252,165,{Healthy}
+4938fa07-c632-4de0-9444-2fc22d07d1d0,Green LLC Restaurant,"299 Anthony Station Johnberg, MO 67091",-89.501431,-167.561704,{Thai},3.47,710,69,"{New,Popular,Healthy}"
+86e24933-b44d-47f0-9284-02ef4ee1e986,"Burton, Gardner and Bryant Restaurant","292 Michael Summit Lake Vickieton, ND 81579",51.653451,-177.001979,"{Japanese,Mexican,Indian}",4.79,4904,130,{Family Friendly}
+a0f9cf56-53fc-469c-9c09-1e07804d067b,"Moore, Francis and Garcia Restaurant","09995 Flores Ports Apt. 326 East Jamie, MD 98703",-45.066589,-153.457497,"{Korean,Mexican}",3.99,1255,2,"{Healthy,Budget Friendly}"
+706f5f19-47e4-474e-b4bb-be12f7baaafc,"Flores, White and Miller Restaurant","2815 Anthony Viaduct Apt. 528 West Jessica, CO 18365",5.9742985,-86.137123,"{American,Thai}",3.05,4113,61,{New}
+b6644e5f-5088-435e-a2e0-ccb690cf546c,Palmer Group Restaurant,"1783 Martin Shores Suite 084 Jennafurt, MO 05019",-7.6930775,142.840906,"{Indian,Korean,Japanese}",4.29,4569,170,"{New,Top Rated,Budget Friendly}"
+59d9dc79-2b1e-4480-a68c-37065da8f3f0,Parks-Steele Restaurant,"92038 Alison Squares Apt. 535 Julieshire, AK 24274",80.530463,19.898370,{Indian},3.4,255,112,"{New,Popular}"
+e282276d-78e7-48aa-8083-d12c13352b1f,Murphy Group Restaurant,"03736 Parker Neck North Brandy, VT 41469",10.6607995,99.974523,"{American,Korean}",3.71,1629,30,{Popular}
+d9aa4c61-850c-4f54-aac6-3455b1f33675,Sharp-Harris Restaurant,"732 Mckee Turnpike Port Jessica, NH 12931",8.2514515,9.671111,"{Indian,French}",3.75,1407,134,"{Budget Friendly,Fast Delivery}"
+d792efee-5940-405b-848f-c7fb4b95a45f,Hernandez Group Restaurant,"78615 Wheeler Vista Butlerberg, MT 34866",-60.107364,50.095986,{Mediterranean},3.64,2205,104,{Healthy}
+8197b078-16c4-47d0-ac2f-27f38f9e70c3,"Smith, Wood and Alvarez Restaurant","85120 Hill Avenue Suite 531 Christianberg, CO 49100",-23.502876,170.796901,"{Mediterranean,Mexican}",4.77,610,33,"{Popular,New}"
+7f0230b8-6690-43b7-a8bf-a60b7dca9bc2,"Howell, Brown and Campbell Restaurant","22230 James View Apt. 613 East Michael, MN 01893",2.593680,-67.844584,{Korean},4.44,3317,51,{Healthy}
+0696b9d4-e725-4faa-8cf8-c4cb287f9037,Morrison Group Restaurant,"980 Amanda Burgs Apt. 697 Aaronmouth, TX 30979",-21.9501185,-96.320748,"{Korean,Japanese,Italian}",4.12,3534,97,{Family Friendly}
+613810c2-580b-4781-870c-a1aa403e79fb,Roth-Webster Restaurant,"90513 Sabrina Neck North Paul, WV 92470",-42.9859245,166.893350,"{Mediterranean,Mexican}",3.68,1714,160,{Fast Delivery}
+6563494c-0275-4c0a-a91b-bf6ab550308c,"Farley, Ramos and Henry Restaurant","090 Crystal Hollow Port Jaystad, UT 96298",-47.7033475,145.838832,"{Mexican,Indian}",4.16,1720,76,"{Family Friendly,Healthy,Top Rated}"
+b50e58dc-8c88-40e9-8883-23e09342e542,"Paul, Fernandez and Davis Restaurant",Unit 1633 Box 9810 DPO AA 92548,71.477944,38.139132,{American},3.75,1711,145,"{Budget Friendly,Healthy,Top Rated}"
+376a68cd-3d7f-4790-822b-5b70a6bb2941,Thompson Group Restaurant,"361 Melinda Gateway Apt. 716 East Richard, AL 44263",33.105284,34.828822,{Korean},3.5,1469,60,"{New,Fast Delivery,Budget Friendly}"
+90130a36-6e1e-4f97-a5c8-ab8ef2bb10a2,"Johnson, Owens and Skinner Restaurant","27420 Mcclure Radial Port Lisaview, MO 21465",55.863818,-43.898913,"{Indian,Thai,Japanese}",3.89,2202,8,{Popular}
+6c147acf-0a2e-4ed6-a941-42804be1bcfb,Zhang Ltd Restaurant,"011 Jade Pass Apt. 521 Cynthiamouth, VT 15670",-57.6903765,-127.960893,{Italian},4.72,2663,72,"{Healthy,New,Budget Friendly}"
+f23d956a-0211-4e7c-b6f8-80ce4f814302,Spence-Wilson Restaurant,"78736 Davis Branch Apt. 210 Cynthiafurt, OK 45887",-63.645923,-26.402275,"{Mediterranean,French,Italian}",4.82,3580,137,{New}
+31fdfcf7-a292-4374-bf2f-3948a0e898ed,Ball-Mccullough Restaurant,Unit 9153 Box 8089 DPO AE 44100,61.6219875,25.232036,"{Mexican,French}",4.71,4374,103,"{Budget Friendly,Top Rated,Family Friendly}"
+6f5adc20-eee7-415c-a410-a97f3dc8b852,"Ball, Lynch and Watson Restaurant","68194 Ariana Meadow Ashleyville, SD 43611",89.053918,46.940127,"{Thai,Japanese,American}",3.59,4163,130,"{Family Friendly,New,Fast Delivery}"
+7fe365da-6537-4db7-9668-0d84873b0b87,"Grimes, Garcia and Cohen Restaurant","829 Lori Plains Suite 674 Brooksstad, GA 87740",-82.226333,-14.372076,{Indian},4.97,2214,150,{Budget Friendly}
+6b1c323e-4180-4aca-b123-4ff0d3ec63f5,Santiago Group Restaurant,"2082 Ashley Harbor Lake Michelle, KS 83570",-26.709849,-87.589570,{Mexican},4.66,2384,190,"{Family Friendly,Budget Friendly}"
+8f3124ec-dd92-4d8a-964d-57dc7936d025,Reilly-Dean Restaurant,"499 Ruben Burgs Suite 152 East Bailey, MS 69306",-7.381602,149.204025,"{Mediterranean,Chinese}",3.59,1282,24,{Top Rated}
+119a9b22-9ae5-4c3c-bbeb-67c08adae043,Drake Inc Restaurant,"63153 Amber Ways Apt. 619 Kaylamouth, AL 58292",-10.932344,112.648577,{Mexican},4.58,4604,54,{Top Rated}
+0b245894-1770-4d53-b4be-ff79fdd96a70,Barker PLC Restaurant,"94472 Deleon Islands Suite 091 Georgeland, NJ 23363",26.487564,169.105153,"{American,Korean,French}",3.97,3551,144,{Budget Friendly}
+d850de42-76ed-4e25-97e8-8a7e3961a961,Weaver Ltd Restaurant,"269 Lowe Camp North Lauriebury, MS 95174",-66.602173,-128.568502,"{Indian,Italian,French}",4.77,503,60,"{New,Fast Delivery,Healthy}"
+c2b3ac2e-878f-469a-a8f9-0122ae824eb3,Robertson-Arnold Restaurant,"2309 William Extensions New Bradley, AL 58231",-58.021795,82.057306,"{Korean,Japanese,Chinese}",4.79,3825,13,"{New,Popular}"
+1581c86b-3294-472e-aa00-6ba31a50400f,"Mckenzie, Thompson and Reed Restaurant","03207 Johnson Corner Apt. 346 Kathleenville, NC 54572",-9.339973,154.356386,"{Chinese,Korean,Japanese}",3.22,1386,189,"{Popular,Fast Delivery}"
+1806ed60-daf1-47d2-9312-85e7b7c82de5,"Lynn, White and Campbell Restaurant","9170 Nelson Landing Apt. 667 Caldwellstad, SC 15326",-69.386825,0.184201,"{Japanese,Chinese}",4.97,1646,11,{Family Friendly}
+fb911af9-2e6e-4113-8d32-f3f29f58816d,"Olsen, Schmitt and Ware Restaurant","078 Perry Spur Davidchester, SD 10088",-25.9095145,90.155671,"{Japanese,Thai}",3.07,1088,177,"{Top Rated,Fast Delivery}"
+fd455afe-e77a-4721-97fb-24b02284f7ad,"Flowers, Richards and Price Restaurant","648 Chad Stravenue East Catherinemouth, CA 13349",74.618358,59.467560,"{Indian,Japanese,Korean}",4.46,4988,149,{New}
+dd09cb94-e071-47df-bfb7-071da2726558,Nelson-Miller Restaurant,"4311 Emily Dale Suite 915 Davidmouth, WA 90662",54.118018,36.878479,{Chinese},3.03,395,89,"{Top Rated,Popular}"
+f926c555-9e6a-44d0-96e6-9aa09cb0da31,Perry-Peters Restaurant,"5710 Smith Passage Suite 167 Kevinchester, AL 89645",26.390061,-158.777531,"{French,Italian,Thai}",4.21,4912,142,"{Top Rated,Family Friendly,New}"
+15ba6b52-5570-4b5e-b7e2-06ae63545280,"Wells, Hunter and Williams Restaurant",Unit 4068 Box 9326 DPO AP 65358,-15.4700465,28.449742,{Indian},3.19,1976,150,"{Family Friendly,Popular,Top Rated}"
+01a99610-2312-431f-beb9-efd8406f7995,Velazquez and Sons Restaurant,USS Williams FPO AA 60009,17.5062775,102.320352,"{Mediterranean,Thai,Indian}",4.94,1398,191,"{Budget Friendly,Top Rated,Popular}"
+c9a00b41-3ca8-4c1c-b163-5441045cd855,Hernandez PLC Restaurant,"735 Patel Dale West Robert, CA 44573",32.604421,48.384244,{Italian},4.86,2442,133,{Healthy}
+a71dcabc-889d-469f-b27f-26353ae011c8,Aguilar LLC Restaurant,"632 Chase Grove Suite 366 Edwardsside, KY 56173",60.253832,-139.158623,"{Japanese,Mexican,Thai}",3.15,619,89,{New}
+cb878998-da24-499e-b77c-8d61f82016ad,King-Miller Restaurant,"615 Justin Bridge Christopherland, MS 73043",84.3940065,118.053022,"{Mediterranean,Japanese,French}",4.16,1787,146,{Popular}
+858ce41f-8637-4e00-ad35-e3e780528976,"Bishop, Frazier and Bell Restaurant","0322 Sweeney Via Apt. 088 New Emily, UT 45857",-31.2502935,-130.356567,{Mexican},3.91,3869,199,"{Family Friendly,Popular,Fast Delivery}"
+fba2eea0-b545-42e4-816c-750eec3122f3,Martin-Leonard Restaurant,"4150 James Court Markstad, NJ 43444",21.895972,54.975049,"{Italian,Korean,French}",4.09,4565,97,"{Family Friendly,New,Fast Delivery}"
+81ea3264-6b8c-4cda-98ba-502f73209bd1,Sullivan-Owens Restaurant,"3716 Jennifer Parkways Apt. 702 West Jenniferton, IA 96654",71.812730,46.308780,"{Italian,American}",4.79,2881,99,"{Budget Friendly,Healthy,New}"
+c3533160-e620-448c-84e3-63a48351c882,Parker Ltd Restaurant,"0537 Henry Plains Sanderstown, MT 15682",-66.198594,-117.214177,{Thai},4.91,3858,193,{Fast Delivery}
+ea09c49b-a2fd-43a2-8c55-f9a6d742384e,Gardner Ltd Restaurant,"603 Laura Valleys Suite 555 Cathymouth, HI 26785",74.673675,-64.325242,"{Indian,Italian}",3.04,1295,160,"{Family Friendly,Budget Friendly,Fast Delivery}"
+ea27dd46-f8be-4b6f-b6c3-77d78e999f3d,Beard-Gomez Restaurant,"19411 Brittany Islands Suite 654 South Jasonburgh, NY 05955",45.3364405,118.482230,{Mediterranean},4.06,921,99,"{Popular,Top Rated}"
+8b29c486-f613-4679-8822-a5833c4f0aec,"Marks, Flowers and Le Restaurant","3715 Fleming Gateway Suite 310 Lake Mollyville, NM 42912",-63.3633115,144.067068,{Italian},4.89,4477,165,"{New,Top Rated}"
+d775ed51-7867-4875-82e1-6645dc74c45b,Smith-Chavez Restaurant,"8649 William Forges Apt. 371 Lake Robert, HI 66253",-56.848032,171.590054,"{Indian,Mediterranean,Mexican}",4.28,1670,178,"{Popular,New}"
+8fa00e96-0436-488c-8f56-502e36d96a5a,Miller Ltd Restaurant,"48648 Castro Spurs Greenetown, NH 77972",-22.659605,21.991353,"{Indian,Italian}",4.01,1409,70,"{Popular,Top Rated,Budget Friendly}"
+0266262d-6ab4-4e44-a670-11c8e57997b7,Taylor-Williams Restaurant,"0099 Barbara Mountain Suite 676 Rhondatown, OH 70172",58.3944305,-129.482678,{Indian},4.86,95,70,{Top Rated}
+99e8e92b-625f-4b8d-8174-3ff8f05af8ed,"Velazquez, Wade and Garcia Restaurant","03643 Teresa Flats Georgebury, RI 97281",54.0284215,-110.388363,"{Thai,Italian,American}",3.84,4724,42,"{Healthy,Family Friendly,Budget Friendly}"
+79f0f0f3-7b10-4d1a-9ddf-70639e348f94,"Colon, Ellis and Gonzalez Restaurant","64289 Riley View Apt. 893 Chadfort, VT 93065",23.351217,150.017377,"{Japanese,American,Korean}",4.59,171,133,"{Family Friendly,Healthy,Popular}"
+248e3b1d-ece6-495a-a85a-950bb661c9b1,Hood and Sons Restaurant,"PSC 0183, Box 1005 APO AE 03139",34.623758,171.558418,{Thai},3.52,1145,140,"{Healthy,Family Friendly,Popular}"
+00248b33-087d-466c-af9b-7c17958c3d05,"Howard, Sanders and Floyd Restaurant","5460 Whitney Glens Mezaland, NV 03711",27.389205,-16.618902,"{Korean,French}",3.64,2489,35,{Top Rated}
+1711813c-82d4-4ae7-a4e0-2dfe8ca16959,Williams-Davis Restaurant,USNS Gallegos FPO AP 09937,-63.470215,132.072982,{Thai},4.94,1607,42,{Top Rated}
+e0d8080c-2d85-427a-b579-f4585d40b18d,"Hudson, Hicks and Strickland Restaurant","390 Thompson Stravenue Suite 008 New Laurentown, PA 12727",-82.4519495,-64.640571,{Thai},3.72,766,100,"{New,Fast Delivery,Popular}"
+bf373a90-bc48-4e69-87fb-e356bc2d618a,Smith-Hernandez Restaurant,"406 Wilson Knoll Suite 798 Clementsmouth, KY 84467",-21.034805,-79.123494,"{Mediterranean,American,Thai}",3.17,4394,159,{Healthy}
+38542dc6-44ba-438e-8359-63abcbafb97f,"Hall, Griffith and Hunt Restaurant","1502 Ariel Extension Rachaelmouth, ND 42775",78.6341965,-67.292294,"{American,Japanese}",3.04,748,42,"{Top Rated,Healthy,Fast Delivery}"
+c1d8aa13-918d-4b59-935f-1b775b151ab6,Hendrix and Sons Restaurant,"13683 Nicholas Islands Apt. 231 Wallfurt, NH 92355",-42.197480,-174.793764,"{Italian,Mexican,Chinese}",3.29,616,101,"{Top Rated,Family Friendly,New}"
+16a1912c-03aa-4720-8660-0953c140781a,"Stewart, Williams and Lawson Restaurant","563 Conner Plaza Pagestad, IL 23870",47.7503145,-134.251605,"{Thai,Italian,American}",4.86,4242,170,"{Budget Friendly,Fast Delivery,Top Rated}"
+5ea5affd-39ac-4dad-867d-83b477588ae0,Boyle Group Restaurant,"76513 Matthew Mount Suite 755 South Davidborough, CT 58585",28.209053,2.939706,"{Chinese,Korean,Mexican}",3.81,1006,46,"{Budget Friendly,Family Friendly}"
+a5f982f0-c56c-419d-b077-09d8f2bee572,"Jones, Carter and Smith Restaurant","94257 Austin Shores West Charles, ME 50456",10.7328015,12.098642,"{Japanese,French}",4.52,3200,98,"{Top Rated,Family Friendly,Popular}"
+8c608542-b402-4419-b8fd-861eee3e2e22,Decker-Bennett Restaurant,"1255 Christopher Alley Jeremychester, MI 22038",55.9497575,38.474851,"{Thai,French,Mediterranean}",3.8,2617,171,{Popular}
+198c2a0a-68ff-4a07-8821-c586e9c29641,"Bryant, Smith and Tran Restaurant","1035 Eric Flat West Jeffreyport, AL 85820",-79.6260955,-31.464841,{Chinese},3.38,65,119,{Budget Friendly}
+0dcee148-5141-4f0f-a964-8e8d30442d49,"Clark, Watson and Stevens Restaurant","779 Anthony Corners Greggtown, CT 52551",54.9139505,-36.703310,"{Italian,Chinese,French}",3.02,2347,30,"{Healthy,Popular}"
+f58c0029-5b13-454d-ba7a-9a35f6600991,Freeman Group Restaurant,"46975 Johnson Lights Suite 485 Port Charlesville, IL 16617",-83.2058685,92.981219,{Japanese},4.21,409,162,{Family Friendly}
+82c0480d-ce7c-4fc6-8986-b8912c035ec9,Cunningham LLC Restaurant,"5996 Allen Villages East Lisaport, MN 50519",-48.093758,-2.880964,"{Chinese,Thai,Indian}",3.39,3745,11,"{Healthy,Budget Friendly}"
+6ae2f2f6-ce7b-41e1-87c9-0a4564e98605,"Miller, Clarke and Marsh Restaurant","13815 Melissa Throughway Apt. 276 Walshchester, CT 61080",-55.7844245,4.988115,"{Japanese,French}",4.45,1923,115,"{Budget Friendly,New,Fast Delivery}"
+ef9722e5-ed26-4aa9-b656-2f07a915f0b6,Schroeder-White Restaurant,"89195 Beth Trail New Sabrinahaven, SC 30388",8.7214425,178.741652,"{Chinese,Mexican,Thai}",3.87,863,145,"{New,Budget Friendly,Healthy}"
+417aeb74-b95d-47b6-84bc-edbc59c4b0e2,"Stewart, Gibson and Bennett Restaurant","3273 Allen Mount Suite 467 North Kevinport, SD 92847",53.961021,-154.710498,"{Mediterranean,Korean,Chinese}",3.27,4742,120,{Fast Delivery}
+e7ab7db8-b120-4a57-9f2f-56d5b11f0636,Haas-White Restaurant,"1025 Monica Fort Erikastad, NC 80128",56.3046205,152.948717,"{Japanese,Mexican,American}",4.59,740,126,"{Healthy,Popular,Family Friendly}"
+44fcc547-a1a7-4faf-b471-71a91d74ce09,Ferguson LLC Restaurant,"021 Maria Dale West Patrick, UT 41062",45.0057875,84.943599,{Italian},3.99,2634,102,"{New,Popular,Top Rated}"
+ce1a70eb-7222-4640-acd8-5cbebc89e613,"George, Schroeder and Cervantes Restaurant","5876 Scott Hills Apt. 790 East Kevin, DC 45756",5.824207,-120.576637,"{Korean,American}",3.82,1200,195,"{Popular,Budget Friendly,Family Friendly}"
+233cdc80-d35e-45a5-99f0-deda22ac326a,Ali-Hernandez Restaurant,"98994 Warner Wall Brentchester, OR 56278",-86.836474,110.805858,{Mediterranean},3.23,3246,166,"{Healthy,Top Rated}"
+c5ce9682-f126-4d03-82cc-4121b7c08646,"Taylor, Morrison and Nguyen Restaurant","535 King Meadow Suite 871 West Anna, DE 51160",57.7251455,167.260409,{Italian},3.92,4534,13,"{New,Fast Delivery,Healthy}"
+7ef1d074-e4f2-4602-9a27-730eaec608d5,Herrera Inc Restaurant,"059 Chad Point Apt. 223 Riveraside, TX 43489",10.227553,-52.487772,"{Thai,Chinese,French}",4.75,232,133,"{Healthy,Budget Friendly}"
+f0d37c11-49ea-4173-b7c1-7c48f7b09656,"Sampson, Snyder and Lee Restaurant","21832 Thompson Lake East Jeremy, ID 04561",-13.0482625,111.539748,"{Chinese,Italian,French}",4.96,4662,84,{Budget Friendly}
+71cfd8c2-2b03-4c34-a683-aad78c37d0c8,"Moore, Johnson and Murphy Restaurant","228 Mercer Glens Griffinton, VT 86059",76.5832115,16.757055,{Korean},3.53,4573,160,"{Popular,Healthy}"
+4c54e620-e4e5-458a-a53c-f65492fba4c2,Scott and Sons Restaurant,"738 Johnson Dam Apt. 584 West Matthewport, MT 72974",-39.852762,-88.145409,"{American,Mediterranean}",4.65,2068,164,{Family Friendly}
+de3ba666-d7b1-4650-b7dc-a8f94eeffa8a,"Mccall, Lopez and Mayo Restaurant","39567 Lauren Dam Apt. 501 North Jessicaside, NJ 74316",61.9776165,142.532003,{American},4.94,4289,10,"{New,Popular}"
+ed3a7512-3bcc-49d0-8402-eb48a1434c07,Smith-Mccoy Restaurant,"8562 Becker Square Apt. 701 South Rhondaland, WY 04365",-71.904204,-34.756005,"{Mediterranean,Italian}",3.68,2791,66,"{Popular,Healthy}"
+76656409-5327-40a5-b9c2-5cf822f895c3,Martin Group Restaurant,"7561 Turner Courts Hamiltonfurt, MD 51007",88.939858,-170.436411,"{Italian,Mediterranean}",4.92,1921,94,{Top Rated}
+e4b42b22-8231-403e-b161-c2d099c74369,Lyons-Jackson Restaurant,"1889 Amanda Parkways Shellyville, ND 73624",-1.3306655,-55.479113,{American},4.21,3551,137,"{Top Rated,Budget Friendly}"
+f5491bf4-396b-48a0-8a2d-5a512563f8f7,Travis-Smith Restaurant,Unit 0589 Box 7002 DPO AE 42169,42.3846815,150.385655,"{Korean,Italian,Indian}",4.17,1197,87,"{Fast Delivery,Family Friendly,Popular}"
+6ec5a4f1-0c96-4993-a847-96b3c67b1d3b,"Smith, Newman and Stevens Restaurant","952 Kelley Highway East Bridgetton, TN 13744",29.7220525,63.779959,"{Italian,Chinese,American}",4.76,4860,89,"{Popular,New,Budget Friendly}"
+acc01629-a77b-462c-a08a-ea4f7bbf9362,Nichols-Rodriguez Restaurant,"7447 Olson Walks Danielland, DE 72604",-80.953555,-54.468391,"{Mexican,Indian,Italian}",3.5,4984,154,"{Popular,New}"
+9bb409ef-c176-4700-8865-0f69cb36ccc8,Jones LLC Restaurant,"44459 James Circle North Kristenton, FL 41200",16.6025325,43.925998,"{Thai,Korean,Indian}",4.71,302,167,"{Budget Friendly,Popular}"
+e746b62c-ba30-4ed7-b7a9-5b5af4ac01f9,Collier-Richmond Restaurant,"3327 Christian Ridges Apt. 744 Knightberg, WY 00798",57.1254555,-3.315649,"{Mexican,Chinese}",4.87,80,169,{Healthy}
+d0cb6f76-d5ad-4aac-ada5-6a91c62b9248,"Cunningham, Santos and Williams Restaurant","33172 Flores Throughway Suite 332 Dustinland, NE 49911",-50.2203825,52.371790,"{Chinese,French}",3.64,2164,109,"{Budget Friendly,New,Fast Delivery}"
+299c1a15-e804-405a-bf34-5e63e0ebca86,"Martinez, Burns and Powell Restaurant","12190 Williams Court Apt. 844 North Ethanhaven, AZ 99940",-22.9423995,44.586102,{American},4.09,3301,4,{Healthy}
+104c3f46-5869-45ad-8250-2a1d9de34cb2,Edwards-Johnson Restaurant,"5038 Kelsey Knolls Howardville, SD 23835",9.858514,-91.103349,"{Mexican,American,Italian}",3.38,4953,71,"{New,Budget Friendly,Healthy}"
+218b8a36-7c47-4e11-aace-cb87172b457c,"Morris, Terry and Phillips Restaurant","95327 Steven Lock Suite 665 East Desireeville, GA 68109",-55.0240295,-56.662850,"{Thai,Italian}",4.78,1572,65,"{New,Popular}"
+bd4b5152-e435-46c5-a8d9-f450edfd7281,"Navarro, Martin and Smith Restaurant","025 Denise Island Apt. 691 Monicabury, IA 54847",61.895551,-57.564538,"{Italian,Chinese,Korean}",4.42,2667,97,"{Popular,New}"
+891c58b5-3342-4eeb-8b6c-3180cfd255cf,"Harper, Holt and Hernandez Restaurant","86978 Moses Summit Apt. 050 West David, WY 18416",26.7488565,-105.485627,"{Indian,French}",4.24,2255,104,"{Healthy,New,Popular}"
+596e0cb5-55e8-4a37-be66-9590063734da,"Morgan, Parker and Griffith Restaurant",USNS Sloan FPO AE 47731,-87.7707885,-37.765826,"{Japanese,Chinese,French}",3.06,1645,172,"{Family Friendly,Fast Delivery,New}"
+bc07325a-18b3-442b-9e48-3c5be4cccb6d,Chandler Ltd Restaurant,"7580 Evans Stream Apt. 766 New Ashley, FL 11560",-8.9271295,135.262375,"{Thai,Chinese}",4.0,98,143,{Fast Delivery}
+c738541f-5880-4bc3-86f7-c0acc14d1d1a,Smith PLC Restaurant,Unit 4541 Box 7862 DPO AE 24976,28.7584665,-179.309862,"{Thai,Chinese}",4.6,2669,30,"{New,Healthy}"
+4de67b28-f3e6-4c38-ad7e-00850f54d9c8,"Kelly, Miller and Burns Restaurant","3023 Stephanie Dam Williamborough, OH 09597",56.757808,21.021942,{Mediterranean},3.95,75,20,"{New,Fast Delivery}"
+630a7ffb-577f-42ed-81c9-03f4dcaf21ae,Ritter Inc Restaurant,"69311 Zachary Islands Jillview, CO 70413",-12.685894,167.151915,"{Mediterranean,Chinese,French}",4.19,499,25,{Family Friendly}
+39c8f733-9ac6-4f50-9cb6-40a213d14c77,Cooper-Vega Restaurant,"0486 Peter Ranch Apt. 552 North Nancy, UT 15239",34.764603,103.880244,"{Indian,American}",4.0,2602,23,"{Popular,Fast Delivery}"
+047dd86d-a4bc-41c4-8c78-0685250f6bdc,Jackson Ltd Restaurant,"610 Katie Trail Suite 611 Port Amandamouth, UT 30624",59.511244,-78.278969,{Indian},4.06,4124,105,{Family Friendly}
+826174e0-af80-4224-a317-fb7ff0c580ed,Mcmillan Inc Restaurant,"49497 Sharp Ridges Apt. 478 Timothybury, VT 72586",-32.407210,158.912495,{Japanese},3.42,1230,161,"{Budget Friendly,Popular,Fast Delivery}"
+abc46962-aaee-4781-9ffe-39e38e65fcff,Odonnell-Woods Restaurant,"3792 Carl Route Apt. 961 Port Grantmouth, CT 70229",-82.5122625,144.488691,{Thai},4.18,2607,80,{Fast Delivery}
+80fcb1e2-f1fe-4aa8-9e91-62d904d76b30,"Castaneda, Olson and Martinez Restaurant","385 Cook Branch Kimmouth, UT 42802",-10.131184,113.949447,"{Chinese,Japanese,Korean}",3.47,2102,71,{Top Rated}
+601de9c1-1b7d-4ef0-87c5-ae592c02d4fc,Oliver LLC Restaurant,"2348 David Curve Suite 338 Donaldberg, TN 49880",51.358562,160.782878,{Mexican},4.7,1676,146,{Fast Delivery}
+49f960f0-81ac-4b58-82fd-893e40d69ae0,"Collier, Carson and Hawkins Restaurant","294 Nunez Mountain Apt. 588 West Brandon, WV 27926",27.9187725,-17.935554,"{French,Korean}",4.59,3195,82,"{Healthy,Budget Friendly,Popular}"
+41f2c3a5-3fa0-4e42-9983-286dab9d7e96,Williams-Hernandez Restaurant,"645 Jody Grove Robinville, AR 67214",53.1576145,-99.986058,{Chinese},3.33,1228,159,"{Fast Delivery,Budget Friendly,Popular}"
+4eea5178-870e-4300-9fa2-e09e082b8911,"Wagner, Hoover and Everett Restaurant","5040 James Pine Lauratown, DE 19995",65.792347,153.355471,{Mexican},4.3,2129,9,"{Popular,New,Budget Friendly}"
+b5332942-d164-4e6f-849f-35a364ce6884,Gibson-Stewart Restaurant,"996 Perez Rue West Teresahaven, MN 36000",8.384937,-21.751234,"{Mexican,Mediterranean,French}",4.37,2459,106,"{Budget Friendly,Healthy,New}"
+289f805c-89d9-480f-9572-74562dc93821,Walters PLC Restaurant,"76043 Samantha Views Apt. 191 Andrewtown, TN 52154",-20.2467695,41.522549,{French},3.48,2246,37,"{Healthy,Top Rated}"
+ce77843a-97cb-418e-be08-a5ae51318918,Harvey-Roberts Restaurant,"699 Patricia Station East Lauraton, DE 59029",-40.7906565,-143.662596,{Korean},3.71,4188,23,"{Top Rated,Budget Friendly}"
+db300676-aaad-4856-af17-ce9a201ec2c7,Merritt Group Restaurant,USNV Sawyer FPO AA 68044,87.6255445,-169.742819,{Indian},4.69,2111,132,{Budget Friendly}
+fe15baf4-a4c8-448b-9579-60e39bfef56b,Parker PLC Restaurant,"007 Leon Locks Apt. 981 Cheyenneburgh, KS 74019",-35.5861425,-167.866009,{Mediterranean},4.89,667,39,"{Family Friendly,Top Rated,Budget Friendly}"
+f73c5b3b-6fb7-417f-97e8-83c28721f8db,Cline-Anderson Restaurant,"44132 James Vista Apt. 338 Simpsonborough, NY 76423",17.9077735,25.139421,"{Indian,French,Thai}",3.5,3781,39,{Family Friendly}
+db60e80b-65f4-4690-bb2e-78f277f79386,"Cohen, Wilson and Bailey Restaurant","787 Johnson Road Donaldton, GA 62796",-78.151215,-65.347597,{Mexican},3.05,2349,46,{Family Friendly}
+9e903119-11ae-45cb-b853-7e8fd7a0fc3d,Davis-Waller Restaurant,"0774 Ortega Glens Lake Malloryton, TX 27346",83.863823,-18.387807,{French},4.14,3209,34,"{Budget Friendly,Healthy}"
+bac881e9-f1c8-455f-ad93-4136b0f6016f,"Davis, Rogers and Bennett Restaurant","629 Madison Vista Suite 242 Donnaborough, AL 79471",27.827180,106.637087,"{Mexican,Indian,American}",3.36,614,88,{Top Rated}
+2d64f8c4-e909-4c97-b016-53e2abed6176,"Gomez, Williams and Vargas Restaurant","00434 Stevens Trail Nelsonville, ND 59097",-79.469811,-133.434895,"{Japanese,Mediterranean,Chinese}",4.08,1835,104,"{Family Friendly,Fast Delivery}"
+2414410d-e57c-455f-8a09-66312b2f84a3,Huynh-Booth Restaurant,"3376 Warner Shore Port Anthonyfort, PA 62747",86.5371905,44.434056,{American},3.83,3366,79,"{Popular,Fast Delivery}"
+9ba76dfd-db40-48ac-a091-2f466c42f131,"Cooper, Massey and Barnett Restaurant","71507 Kevin Curve Suite 668 New Gregory, NE 17726",-15.855495,-123.559242,"{French,American,Mediterranean}",3.76,2007,199,"{New,Family Friendly}"
+0a437758-93d1-4b3e-863c-e63a0df07f66,Good PLC Restaurant,"13777 Miller Turnpike Suite 309 Gloverfurt, AL 79441",-83.4221245,-10.561027,"{Mexican,Korean}",4.24,2950,61,"{Top Rated,Fast Delivery}"
+dca53f2a-0a74-4afd-a77d-dbcc1a8c472f,Sullivan-Collins Restaurant,"7497 Steven Islands Apt. 250 South Cheyenne, AZ 32949",-86.597608,98.917837,"{French,Mexican}",4.2,983,124,"{Popular,Healthy}"
+33b559f0-4466-42fc-85f1-19fe4942d128,Morgan Ltd Restaurant,"429 Wilson Falls Apt. 093 New Hannah, UT 95586",-0.7931695,58.515241,"{Mediterranean,Mexican,Chinese}",4.57,2315,4,{Popular}
+761bb53b-c40c-4464-a1b6-1d277b021213,Gaines-Webb Restaurant,"9378 Jennifer Junction New Laurieton, AL 18913",-85.3002835,86.440268,"{Korean,Japanese}",4.39,3050,111,"{Healthy,Budget Friendly}"
+59f646ff-ebfd-4763-af5a-6bad72fef343,"Johnson, Jones and Bond Restaurant","570 Smith Pine West Roymouth, CA 63953",-42.378970,140.779137,"{American,Italian,Japanese}",4.29,706,163,{Top Rated}
+e4081869-ee0c-437b-870d-f48b8eb2c0f8,"Reed, Walker and Bell Restaurant","2095 Andrew Key New Emma, OH 10939",-23.1711075,-8.077898,"{French,Chinese}",4.0,3134,108,"{Healthy,Fast Delivery,Top Rated}"
+3d32336e-2b10-4146-ad55-32f76a3a2ae6,Collins PLC Restaurant,"4167 Leah Meadows East Shawnamouth, RI 24428",13.342300,-4.681419,"{Indian,Mediterranean,Korean}",3.45,2298,51,"{New,Family Friendly,Healthy}"
+83487708-2cc8-43a8-9b55-a63db41665d3,Perkins PLC Restaurant,"1745 Davis River Apt. 043 Elizabethstad, WV 40026",-61.742150,114.351571,{Thai},4.28,1674,81,"{Fast Delivery,New,Budget Friendly}"
+24225f2c-befe-42b0-87c0-1566563299ab,Davis Ltd Restaurant,"1271 Stephen Centers Apt. 980 Lopezfurt, MD 21698",-14.8096715,-46.168029,{French},3.01,4089,73,"{Family Friendly,Budget Friendly,New}"
+22ee3bec-64bd-40ab-b699-ebb2b33117d2,"Kelly, Rose and Larson Restaurant","53662 Karen Lakes Suite 994 East Patrick, OR 87612",10.6364605,-29.326950,"{Thai,Japanese}",3.1,2983,72,"{Budget Friendly,Healthy,Family Friendly}"
+1b16683a-a0bf-4d0b-8e6e-897f89ff6d9f,Potts PLC Restaurant,Unit 9203 Box 5122 DPO AP 87321,3.502170,-141.951070,"{Chinese,Korean,American}",4.76,840,29,"{Popular,Healthy,Top Rated}"
+95ef4257-0df6-472b-85d6-7d37f68a5c75,"Butler, Graham and Lloyd Restaurant","50596 Williams Parks Apt. 270 Lake Josephport, PA 36928",9.156664,-131.005023,"{Thai,Mediterranean}",3.97,1850,122,"{Popular,New}"
+d8104d2a-a1c0-48aa-a2d9-d5ebafc120cb,Cordova PLC Restaurant,"37057 Smith Pine Muellerland, GA 12132",-0.799373,-112.055255,{Mexican},4.25,882,114,{Family Friendly}
+3ef06d24-08a0-4577-9450-571aef886da9,Reid Group Restaurant,"7982 Taylor Harbor Apt. 732 Carrollchester, NC 06049",-78.6814775,-3.397723,{American},4.04,1967,112,"{Budget Friendly,Popular,Family Friendly}"
+793f8bd5-dcd4-4b3f-87fc-ee50ee67236c,Glover-Snow Restaurant,"954 Lauren Lane North Wandachester, DE 87927",52.5321315,108.157345,"{Japanese,Mexican}",4.86,3365,5,{Popular}
+9e5875a8-6947-43c8-a2aa-c7156c74e4c7,"Alvarez, Mason and Santiago Restaurant","4245 Penny Ferry East Martinton, VT 80660",14.794785,137.440433,"{French,Thai,American}",4.3,1368,108,"{Fast Delivery,New}"
+6152bc02-4eba-4287-a567-3f5aefca25fb,Bullock Inc Restaurant,"93669 Rachel Port Erinhaven, NJ 71369",56.031506,169.473072,"{Mediterranean,Chinese}",4.9,1891,30,{Family Friendly}
+368441f7-59aa-4f62-afb6-b168e6b73392,Fuller-Riddle Restaurant,"737 Geoffrey Garden Apt. 123 West Claytonhaven, WV 25773",-5.511584,-87.786065,"{Mexican,Italian,Japanese}",4.73,1724,128,{Healthy}
+6cdfcc44-5618-4f19-bce6-ea914f2f0137,"Moore, Barber and Anderson Restaurant",Unit 6163 Box 0783 DPO AA 19632,4.669012,-38.116032,"{American,Mexican}",4.71,20,111,"{Family Friendly,Top Rated}"
+78155193-4200-4ded-ae25-efeb28e8386a,"Wolfe, Hawkins and Howell Restaurant","84833 Lane Square Smithville, MA 80558",39.069345,100.655368,"{French,Thai}",3.03,4640,43,"{Fast Delivery,New,Top Rated}"
+2ab762af-073f-44c2-b715-8405f698cb35,"Lopez, Cabrera and Cox Restaurant","01692 Morales Common Newmanfurt, MS 82480",-59.196423,-157.583717,"{Mediterranean,Japanese}",3.24,4754,122,"{Popular,Top Rated,Budget Friendly}"
+acdcd163-7025-4bdc-b544-7fb0a4c6ff88,Rhodes-Dunn Restaurant,"4226 Smith Loaf South Christopher, OR 30028",14.494140,173.719551,{French},4.58,3554,112,"{Popular,Budget Friendly}"
+ce617636-e1db-4193-93a6-811592e6aa69,Rivera Ltd Restaurant,"82251 Wilson Camp South Amanda, GA 26368",28.6298565,171.939910,"{Chinese,French}",4.12,1851,26,"{Healthy,Popular,Fast Delivery}"
+f239ec68-e017-4db2-bf92-c52bd43f2eea,Williams and Sons Restaurant,"5758 Foster Drives Apt. 617 Torresshire, AR 18334",-31.4096445,127.735937,"{Italian,Thai,Korean}",3.36,1684,162,{Healthy}
+40dd9e42-ebca-4021-8ac3-5817c2a8ad08,Perez LLC Restaurant,"PSC 5994, Box 7066 APO AE 49011",5.843274,-35.056661,"{Indian,Italian,Chinese}",4.84,1098,92,{Fast Delivery}
+aed15351-f97b-498f-83e8-29b86d0a073e,"Martin, Delgado and Ramirez Restaurant","710 Smith Pines Suite 497 South Elizabethberg, NV 32182",-21.7020185,138.316674,{American},3.19,3057,185,"{New,Family Friendly}"
+08ff3fd0-302b-4ec6-95a7-e453334e1ae8,Reeves LLC Restaurant,"45606 Dunn Spurs Apt. 961 Lake Gary, CA 71906",78.8587515,103.053464,"{Mediterranean,Chinese,Japanese}",3.18,4524,101,"{New,Healthy}"
+bf6b931a-96a7-4ddd-b77d-7460d763c244,Wolfe and Sons Restaurant,"8472 Franklin Port West Michael, SD 06702",0.094130,63.212666,{Thai},3.21,2337,70,{Top Rated}
+4adc778b-4588-4025-ade8-23068b7c5a4b,Garcia-Walker Restaurant,"86811 Murphy Mountain Apt. 374 South Alexaborough, TX 26576",-81.445656,-96.069381,"{Mediterranean,Japanese,Chinese}",4.1,1352,184,"{Popular,Healthy}"
+462ecf17-52f1-4522-bb03-b6bfa72fa1ea,Robles Ltd Restaurant,"895 Dustin Road Michaelville, MI 58935",-73.9505755,-174.553382,{Chinese},3.58,3218,158,{Top Rated}
+9d58b967-9c3d-4b7e-902e-325dc2063a76,Woodward Ltd Restaurant,"29793 Mariah Track Randyland, MI 20310",32.370940,-88.038337,{American},3.98,909,189,"{Budget Friendly,Top Rated}"
+c51d2cf2-49eb-46c0-bf4a-fb19fecbeff3,Berg-Taylor Restaurant,Unit 5160 Box 7172 DPO AP 97451,-34.9634185,179.914367,{Japanese},4.15,3409,6,"{Fast Delivery,Budget Friendly}"
+05243e37-3908-401c-bb2b-3609f8b5b91d,Mccarthy-Welch Restaurant,"345 Spencer Radial Suite 178 New Lindahaven, TN 84119",-50.4126405,5.400345,"{French,Italian,Thai}",4.8,919,3,{Budget Friendly}
+77f974f3-97e7-4991-9aa2-f55268681e22,Smith Group Restaurant,Unit 0016 Box 6902 DPO AE 97147,-72.1357625,130.954296,"{Mediterranean,French,Thai}",3.92,3527,64,{Popular}
+53b50c0f-c2c3-4109-a86e-495a8439ad9f,Hudson-Ortiz Restaurant,"27849 Douglas Estate Apt. 175 New Patricia, UT 81106",27.835944,-40.488248,"{Korean,American,Chinese}",3.81,3761,168,{Healthy}
+7d1a7875-694e-4b7b-8b59-36223b1f39e9,"Hale, Lyons and Fleming Restaurant","864 Rodriguez Island Mariahmouth, CO 06415",-86.2431155,-47.340105,"{French,American}",4.01,1795,197,"{Popular,Family Friendly,Budget Friendly}"
+b7a3879a-ed36-4868-a39a-6243a9cce30c,"Mack, Taylor and Taylor Restaurant","5200 Sharon Lock Apt. 112 Lake Robynview, SC 04297",-75.913870,-114.944981,{Mediterranean},4.49,1017,70,{Healthy}
+826f7d21-0c7b-47f8-b751-d297903555cb,Brown-Rodriguez Restaurant,"2581 Moon Flat New Alexanderberg, MI 84631",-42.5300355,-167.134208,"{Chinese,Mexican}",4.85,2017,161,"{Popular,Family Friendly,New}"
+6ed9adc1-3981-4060-85ee-658a742784fd,Russo PLC Restaurant,"10777 Owens Center West Brandyshire, WA 18895",48.3467635,50.783218,{Japanese},3.48,4121,89,{Healthy}
+faa97b32-ad1e-4e9c-89b1-de045e9467b5,Graves Group Restaurant,"67341 Gonzales Oval South Rebecca, NC 82371",13.293155,-165.473124,"{Indian,Mediterranean}",4.95,1057,30,{Healthy}
+8d878220-2412-4942-ae6f-abfe9b6c0d13,Ford PLC Restaurant,"185 Darryl Courts Johnberg, VA 80153",31.013119,49.294394,{Japanese},3.86,3765,111,"{Fast Delivery,Family Friendly}"
+25cb92aa-af80-4cd0-a0f5-f26dd05a6874,Meyer-Krause Restaurant,"9159 Christine Tunnel West Kristinchester, AR 38293",-57.3315345,146.480436,"{Mexican,American,Italian}",3.44,3732,44,{Popular}
+90b1905f-71c6-4764-bd3f-7d80681e00d1,Butler PLC Restaurant,"652 Webb Ford Suite 910 Lake Tami, OR 31707",-60.7847005,21.793284,{American},4.12,1732,95,"{Family Friendly,New}"
+cf56f303-534c-468d-8bf8-4bc69c45d22f,Duke PLC Restaurant,"101 Rhonda Pass North Amy, NM 54480",5.8220065,156.243166,{Japanese},4.16,4021,78,{Popular}
+6266ed9e-8bb4-4ff3-866c-4ccd9614a01e,"Richardson, Anderson and Patel Restaurant","PSC 1654, Box 3638 APO AP 11546",27.271430,93.012817,{Italian},4.62,4473,189,"{Family Friendly,Healthy}"
+8627f57a-c3b4-45bc-a85e-8cf115c61ef5,Poole LLC Restaurant,"883 Kim Causeway Suite 250 Kimberlymouth, NJ 76002",67.4696315,123.095818,"{Mediterranean,Chinese}",4.46,221,76,"{New,Popular,Top Rated}"
+23475902-2df8-4176-8582-8f0844efd45a,"Smith, Barnes and Waters Restaurant","6667 Peter Crossing Johnsonshire, PA 95624",-8.4469075,-147.157365,"{Mediterranean,Indian,Chinese}",4.02,3276,142,"{New,Healthy}"
+a8d27cd3-9bbf-44f6-ae9e-fd5cc740d226,Huang-Harper Restaurant,"29380 Karen Loop New Matthew, SC 52349",8.876502,-97.059032,"{Mexican,Italian,Thai}",4.76,1653,168,"{Healthy,Top Rated,Budget Friendly}"
+90b5354e-72ad-4dbf-a9ea-24d9b47b4135,"Andrews, Young and Diaz Restaurant","86201 Williamson Crest Apt. 957 Scottburgh, WV 58975",62.1579425,-177.060843,"{Korean,Chinese,Mexican}",3.81,4397,123,{Popular}
+8771c5e2-3783-40d6-ad7d-2e55b2ba819a,Martin Ltd Restaurant,"91809 Amy Park Danafurt, IN 53039",-51.9255375,158.290220,{Japanese},3.94,579,18,{Fast Delivery}
+caa4a949-fca5-4093-b778-d13c9f072c77,"Brady, Spencer and Gallegos Restaurant","929 Jennifer Lakes Chavezshire, KS 71747",-36.4488885,-30.522995,{French},4.68,634,156,"{Healthy,Family Friendly}"
+c43e5e42-6a98-433e-8bc3-4d6c4c20caf4,Perkins-Harvey Restaurant,"78038 Veronica Plains Suite 356 Port Juantown, NM 05527",-68.578199,-137.218909,"{Chinese,American,Mediterranean}",4.28,2103,6,{Popular}
+05379acd-cbc9-49c0-9368-64b589d0e65d,"Compton, Williams and Jones Restaurant","6107 Ramirez Skyway Suite 824 Nicholasview, NY 37200",-61.838045,-87.385993,"{Mediterranean,Mexican}",3.72,615,67,"{Popular,Budget Friendly,Top Rated}"
+60436fa0-56e4-4dba-8342-ad2e8a1628be,Bailey-Curry Restaurant,"3121 Mitchell Port Apt. 821 Georgefort, OH 89121",55.7414985,174.120520,{Italian},4.27,259,159,"{Family Friendly,New}"
+1cdf98f1-b07b-4ebf-871d-34163d92bc24,Smith PLC Restaurant,"388 Jensen Lakes South Kristin, MO 79594",-6.408323,-50.395402,"{Chinese,Korean}",4.18,263,52,"{New,Healthy}"
+4a4fd815-cd7b-4564-9111-a1b1ced43dc0,Anderson Ltd Restaurant,"9176 Contreras Neck Suite 464 Sylviachester, AZ 05977",84.8128535,-16.085631,"{Japanese,Korean}",3.0,4922,50,"{Popular,Healthy}"
+ed5efa7b-1b09-4de3-a3d5-53a7b284c791,"Carr, Combs and Hayes Restaurant","442 Houston Corners Conradburgh, RI 97646",-1.114655,76.899385,"{Korean,Chinese,Italian}",3.13,1768,22,"{Budget Friendly,New,Fast Delivery}"
+272a66ac-9cad-4162-b8a2-d220ef8c45c3,Allison-Wright Restaurant,"PSC 4091, Box 9234 APO AP 83074",-2.8774835,-26.591985,{American},3.92,2010,197,"{Healthy,Popular}"
+c7610927-61d1-42ed-8fc4-2085eae2f0f7,Rosales-Mcdonald Restaurant,"097 Andrew Avenue Thompsonborough, DC 09838",-50.0834035,-30.959269,{American},3.24,4756,141,{Popular}
+f5f4f8a5-8659-4f53-92b6-b50a5b49f048,Arroyo PLC Restaurant,"37731 Joseph Trail Suite 033 South Christopherstad, TN 69260",-79.6582385,179.187830,"{Mediterranean,Indian}",3.79,4847,95,"{Budget Friendly,New}"
+cdb31847-7bad-4e58-ae93-910c0b1f2547,Fox PLC Restaurant,"1588 Turner Cape Apt. 310 New Abigailmouth, TX 99488",-23.3575275,-22.288057,"{French,Japanese,Indian}",4.75,291,136,"{New,Budget Friendly,Healthy}"
+340975ad-f97c-4cfc-9af7-abcf5da05efa,"Wheeler, Pacheco and Johnson Restaurant","898 Alex Forge South Nancyview, WI 70613",-50.570083,151.270488,"{American,Italian}",4.77,3035,63,"{Family Friendly,Fast Delivery,New}"
+f4cabeeb-04a1-492d-958c-bfc59fafb54a,Smith Inc Restaurant,"85794 Thomas Mountain Alantown, VT 60277",-74.8102765,92.347401,{Chinese},4.68,3764,67,"{New,Fast Delivery,Popular}"
+5a70e951-a1c9-4b33-9497-0f9d88e4bf39,"Cobb, Vasquez and Hodges Restaurant","3415 Lopez Shores Apt. 382 Smithburgh, VA 36107",-9.715865,-45.960540,{Indian},3.71,3742,102,{New}
+ef57f180-8843-4aff-a1e5-50059f071897,Schmidt-Jackson Restaurant,"633 Mclaughlin Club Danielberg, WA 11243",76.585739,17.505036,"{Korean,Italian,American}",4.84,2902,53,"{Popular,New,Budget Friendly}"
+9a8fd07a-2aa3-4ede-bed9-59887b42475d,"Anderson, Hess and Holt Restaurant","PSC 4303, Box 9105 APO AE 13372",-68.1106825,-65.746596,{Chinese},4.61,4307,143,{Fast Delivery}
+ea1a9ee8-47a6-4f38-9be9-a80084826df6,Clark and Sons Restaurant,"087 Robert River North Dannyfort, WA 90443",89.4295515,12.065814,"{Mediterranean,French,Italian}",4.43,968,82,"{Popular,Healthy,New}"
+d532b29d-c548-4d9e-b7b7-f13c776bc576,"Santos, Bauer and Shaw Restaurant","89481 Wright Court Apt. 297 Fishermouth, KS 07154",-65.2295265,-83.631001,"{American,French}",4.34,1190,123,{New}
+d1818e3c-dfe6-4616-b93f-7a3476b62616,Crawford and Sons Restaurant,"35974 May Shoal New Kathleenville, OR 33230",-69.100407,-33.388558,{Chinese},3.16,1754,78,"{Family Friendly,Healthy}"
+73d44ba9-bb80-48b1-bd43-76539f0a7a15,"Smith, Vaughan and Villa Restaurant","490 Zamora Ville Port Kristy, WV 28048",71.982327,162.359554,"{Italian,Chinese,Mexican}",3.93,4065,160,"{Healthy,Fast Delivery,Family Friendly}"
+5f0f692d-6bc6-41f9-a068-aa52e59759c8,Vargas-Adams Restaurant,"8477 Le Rapid Port Michael, OK 28392",9.723798,-84.778034,"{American,Mediterranean,Italian}",4.97,1760,27,"{Family Friendly,Fast Delivery}"
+26fda41e-eca7-41ad-980a-0ba0498e3a10,Howell-Russo Restaurant,"6356 Derrick Vista Lutzland, NM 05667",-79.947267,-115.697901,{Mediterranean},3.26,3993,84,"{New,Popular}"
+a13b6b27-038c-4882-9655-ab06d939e110,"Hamilton, Ingram and Chapman Restaurant","087 Linda Valley East Katherine, NC 69579",56.383436,-64.060234,"{American,French,Thai}",3.88,3990,82,{Fast Delivery}
+db2274d1-6fdd-407c-bfa4-9dfa6596d1c8,Chan-Gould Restaurant,USS Harding FPO AE 46456,37.493647,164.262784,"{American,Italian}",4.09,3329,3,"{Popular,Budget Friendly}"
+83aadd97-5e8e-4b56-a3be-02739a7b53f8,Lewis-Townsend Restaurant,"818 Payne Corner Justinside, PA 08854",61.165805,63.785845,"{Japanese,Chinese}",3.17,1649,65,"{Budget Friendly,Popular,Healthy}"
+09296788-017f-4b9d-b869-c8ed50e2539b,Gates-Morris Restaurant,"49166 Stacey Manor Apt. 307 Stevenhaven, NJ 34199",-47.9790255,-147.646645,"{Chinese,Mexican}",3.75,990,102,{Fast Delivery}
+30f07cb5-eb39-4b7b-8fb8-261702c820ad,Cooper-Young Restaurant,"1001 Brown Trail Suite 599 Bernardfurt, AK 29363",-84.0695575,-109.827745,"{Indian,Chinese,Mediterranean}",4.82,1245,143,{New}
+4b8f4ef9-885a-4d79-9fc6-3792f5a3275a,Bryan-Smith Restaurant,"14057 David Motorway Kennethshire, OR 56190",-58.166839,156.942518,"{Mediterranean,Indian}",3.63,4417,194,"{Fast Delivery,Healthy}"
+eac65314-9b36-4129-adf7-6799c0fdc7fe,King-Jackson Restaurant,"50238 Kenneth Station Port Meganfort, WY 82718",-15.9839725,97.007277,"{Indian,American,French}",3.44,179,146,"{Healthy,Family Friendly,Top Rated}"
+b1d1a5e3-a64c-4152-9456-505d4cc0b8d8,"Collier, Melendez and Ward Restaurant","PSC 7241, Box 0401 APO AA 86601",57.970823,147.001997,"{Indian,Korean,Chinese}",3.67,2398,198,{Fast Delivery}
+11faf82e-e11b-492b-bd93-13eb9ec49b73,"Craig, Johnson and Olson Restaurant","3060 Williams Walk Johnsonshire, WY 78519",-17.659921,-60.603247,"{Korean,Italian,Chinese}",4.32,2441,130,{Top Rated}
+71908fc5-25a8-4b21-8410-b49af660d531,"Anderson, Mcneil and Patterson Restaurant",Unit 4632 Box 6856 DPO AP 10211,-85.219776,-27.168834,"{Mediterranean,American,French}",4.72,4356,43,"{New,Popular,Budget Friendly}"
+74847c29-230e-4bc6-8c17-269fb5e7633d,Bell LLC Restaurant,"PSC 7841, Box 0230 APO AE 96815",-82.1900895,-43.495441,{Korean},4.0,3883,198,{Family Friendly}
+7b5f080a-131f-49b7-af63-c71dc6711e5f,"Myers, Howard and Johnson Restaurant","24017 Johnston Points Andersonstad, MT 79176",70.4907505,-30.614440,"{Chinese,Italian,French}",3.55,4837,187,"{Family Friendly,Popular}"
+7d30b593-5650-4cd7-9aa1-5204166970e7,Mckinney Ltd Restaurant,"72940 Collins Meadow New Karen, VT 17060",39.6743485,-25.134178,"{American,French}",3.12,3968,32,{Fast Delivery}
+e353d8c1-8d54-4a2b-a3a2-bf813c397056,Johnson-Brown Restaurant,"59660 Jones Branch Suite 840 Port Derrickfort, DE 26755",-28.645675,61.333964,"{American,Chinese}",3.87,3648,58,"{Family Friendly,New,Budget Friendly}"
+cd073fed-f3d6-4e46-b0c6-dc8d79ae3e77,Solis-Lopez Restaurant,"500 Loretta Rue Teresastad, RI 30115",-80.538422,-58.610171,"{Korean,Chinese}",3.53,4942,33,"{Budget Friendly,Family Friendly}"
+dc1d3c4a-f809-42e0-bd49-1ce4c4b32eb3,"Garcia, Johnson and Ward Restaurant","48543 Catherine Ridge West Charles, DC 02674",71.739869,-70.179024,"{Thai,French,Japanese}",4.35,1971,11,{Healthy}
+8be2223b-eab5-43e5-a2c4-212af7a1b50c,Pham-James Restaurant,"17389 Herrera Wells Ryanchester, GA 05120",85.1792375,104.375671,"{Italian,Indian,Thai}",4.04,327,191,"{Budget Friendly,Top Rated,Fast Delivery}"
+a174b543-41fc-4a53-ba61-0db8fc640dbc,"Skinner, Odom and Garza Restaurant","674 Hoover Islands South Chris, OH 95793",76.593601,6.867726,"{Indian,American,Thai}",4.61,4527,70,"{Budget Friendly,Healthy,Top Rated}"
+d992c476-c5ac-45f5-8d3f-ec0381dfe011,Allen-Spencer Restaurant,"747 Mclaughlin Forges Emilyside, MT 55614",47.7967365,162.935565,"{Thai,American,Japanese}",4.1,4734,66,"{Healthy,Budget Friendly,Popular}"
+843a56f6-d488-4e38-9047-4f0cd7ee4f31,Thomas-Montoya Restaurant,"31149 Moore Freeway Burgessbury, AK 16981",32.9745225,6.889460,{Korean},4.91,3783,40,{Budget Friendly}
+03171ccd-babb-4d99-9553-4c10ee81a676,Watson PLC Restaurant,"5692 Reeves Pass Gordonton, CO 89630",1.7646595,154.113821,"{Indian,Italian}",3.57,3709,200,"{Family Friendly,Top Rated}"
+94830aef-5b28-45d9-8fe3-fed173481765,"Cox, Silva and Castro Restaurant","3603 Garcia Common Apt. 002 New Christineland, FL 60994",-38.4916815,26.781805,"{Chinese,Indian}",3.94,774,174,"{Fast Delivery,Family Friendly,Popular}"
+ff4efcab-3cc7-438d-aa0a-546da59ec239,Wright Inc Restaurant,"9077 Ray Meadow Suite 304 Burnston, MN 73556",-58.1860955,-140.961576,{Italian},4.9,713,183,{Healthy}
+cc412b55-c180-47de-8477-d21d14bf1fa2,Cross-Keller Restaurant,"1049 Vincent Mount Wallsmouth, OR 00619",65.031961,-53.355157,"{Indian,French,Mediterranean}",4.91,2614,159,{Family Friendly}
+096e142e-882b-4ab8-b44b-41cd897c1ca2,"Eaton, Black and Clark Restaurant","7873 Austin Plaza Coopershire, PA 39928",-57.887999,-141.026930,"{Japanese,Korean,Indian}",4.08,527,20,{New}
+d3042b08-e61d-458e-a821-49a21e03c15e,Bennett-Barnes Restaurant,"323 Meyer Mountains Suite 988 East Jameshaven, MN 89065",69.6500005,24.329281,{Mediterranean},3.52,1981,100,"{Fast Delivery,Budget Friendly,New}"
+8a3f87a6-a096-41d9-b40a-49e31f3cf47a,"Barrett, Jenkins and Todd Restaurant","60765 Hunter Crescent Port Jorge, CT 91738",76.0695225,-150.075876,{Japanese},4.08,1702,75,{Budget Friendly}
+4582aeb0-63d6-4fb3-9204-9246def8fce4,"Andrade, Carter and Smith Restaurant","04420 Brown Manors Apt. 648 East Rebekahview, ND 27041",-49.969684,-36.281974,{Thai},3.63,1404,61,{Healthy}
+1cea79e8-9a48-4961-a6c6-2ae98e623e9c,Cooley Inc Restaurant,"73344 Jasmin Points Lake Thomashaven, GA 81255",60.3975055,-170.704978,"{French,Thai}",3.12,4256,186,"{Budget Friendly,Healthy,Popular}"
+2250fe42-5899-4376-a0a1-60644c347eed,Meadows PLC Restaurant,"3753 Kristin Island Jillborough, MN 98783",35.825891,-140.620396,"{Mexican,Chinese}",4.9,279,162,{New}
+449ef986-fb7e-4663-b692-ff4bead879f5,Mcdowell PLC Restaurant,"097 Laura Village Suite 206 Jessestad, OR 07456",-29.1963095,69.735196,"{Japanese,Korean,French}",3.4,2429,72,{Healthy}
+155da6d5-b1db-4463-985d-18c928ff6a3d,Pennington-Horton Restaurant,"620 Miller Forks South Lori, IA 63974",-60.4880245,157.445492,{American},4.01,2369,119,"{Budget Friendly,Top Rated}"
+fffc46e7-95ef-4f03-91ae-b52eefda42fa,Ryan-Garcia Restaurant,"58393 Jackson Run Apt. 502 West Bryan, VA 08643",78.0513825,-138.482279,"{Indian,Mexican}",4.81,756,162,{Popular}
+1faf2424-1696-48bb-9404-ebcdb6554e0d,"Jones, Jackson and Crawford Restaurant","PSC 6639, Box 4278 APO AP 67106",49.0532295,60.970099,"{Indian,French,Mexican}",4.13,2761,50,{Budget Friendly}
+f4961e9f-c31f-4998-8abc-cc8612048d0f,"Camacho, Roberson and Warren Restaurant","9159 Gomez Ranch Suite 423 East Marcville, AL 38889",-55.491372,-17.306297,"{Chinese,Thai}",4.97,2101,101,"{Healthy,Fast Delivery}"
+e06e8928-223b-49f1-bb23-033fd1edc0b5,Williams-Sims Restaurant,"929 Hill Falls Apt. 140 Williamstown, CT 01743",25.914910,-143.537382,"{Chinese,Japanese}",3.46,3858,59,"{Popular,Top Rated,New}"
+bf450cf5-7242-4fa3-ac2d-cb97ae1f5aee,Moreno Group Restaurant,"9936 Sean Pike South Robertmouth, AZ 29939",-86.0085215,31.347759,"{Mexican,Chinese}",3.81,703,87,{Top Rated}
+662eafa2-a726-4e4a-a63a-7de3f7bf3950,"Henderson, Jensen and Johnson Restaurant","6698 Erik Harbors Bakerport, NE 02589",-14.3741765,-42.599860,"{Mediterranean,Chinese,Thai}",3.19,1558,33,"{Popular,Fast Delivery}"
+a84a4f1b-86dd-4676-b9cd-905dd94366bd,Saunders Group Restaurant,Unit 9523 Box 8897 DPO AA 33599,73.328785,-31.035130,"{Thai,American,Mexican}",3.17,1476,45,{New}
+9b2145e3-0495-4ffb-b87b-48d6009a9c64,"Bauer, Ibarra and Owen Restaurant","945 Keith Corner Apt. 700 Reedside, TN 10300",37.9367995,-32.882817,"{French,Chinese}",3.17,1514,40,{Top Rated}
+e485a627-562c-40eb-8fd2-ee51df17c8b5,"Mendoza, Wang and Wright Restaurant","07343 Hernandez Divide Villanuevaport, IL 18890",88.621034,119.133001,{Italian},3.29,4408,103,"{Budget Friendly,Fast Delivery}"
+8cf47982-a05d-45d2-941f-415955aaf9df,Miles PLC Restaurant,"32488 Powell Crest Apt. 661 Serranofort, KY 20060",-72.894232,163.557101,"{Thai,American}",4.36,1737,54,"{Family Friendly,Budget Friendly}"
+b14be9bd-b867-4b05-b1f0-500aace86e7d,Cardenas-Williamson Restaurant,"66446 Alexa Knoll Morseshire, VA 01008",-41.5080605,66.187228,{Italian},3.27,2452,114,{Budget Friendly}
+b48ae59a-6a13-460c-a612-a94244a67597,"Holden, Travis and Smith Restaurant","PSC 2155, Box 1929 APO AA 99720",-70.2181975,67.512269,{French},4.45,1535,54,{Budget Friendly}
+21fee66a-f5ff-4bcf-a2ee-43a59d629c81,"Thompson, Hampton and Wells Restaurant","06610 Hutchinson Extensions Dylanview, MA 50020",69.561238,-130.561248,{Mexican},4.29,864,27,{Fast Delivery}
+6b5ee4a1-7648-438d-84b7-4af90a29964b,"Austin, Richards and Chan Restaurant","356 Sheila Knoll New Laurastad, TN 15972",-56.8181385,70.494637,"{Chinese,Korean}",3.12,2994,157,{Popular}
+f544a24f-f359-4da5-b645-8fbc8e4a47b4,Hartman-Reed Restaurant,Unit 8063 Box 6157 DPO AE 28496,-24.716286,176.947388,"{Indian,Korean,French}",4.22,2293,90,"{Budget Friendly,Popular}"
+e864606d-dff2-47dd-aa82-18f61e74205b,Day Inc Restaurant,"425 Stephen Vista Suite 874 New Amy, OK 86578",31.927694,91.144184,"{American,French}",4.01,3689,142,{Top Rated}
+9f657125-2829-445a-ad2f-d5c7620905df,Cox and Sons Restaurant,"PSC 9318, Box 8298 APO AP 26873",40.028982,-112.127581,"{Indian,Mexican}",4.83,1382,19,"{New,Budget Friendly,Popular}"
+406abba0-133f-45bd-bbab-3f48ce99e8d1,Mcintosh Inc Restaurant,"6139 William Wells Suite 492 Lake Glenda, MS 75382",-47.226332,147.035887,"{Thai,Chinese}",4.46,1604,128,"{Budget Friendly,Popular}"
+d039ad86-5ee7-4109-96a3-727f0da4b740,"Hatfield, Thomas and Diaz Restaurant","65141 Nguyen Forks Apt. 716 Port Paul, NC 34352",47.602859,22.666608,"{American,Italian}",3.95,1243,179,"{Healthy,Fast Delivery}"
+14fdaf8c-2f98-4ffb-a708-d6ef1f07a4b9,Morgan-Vasquez Restaurant,"015 Thomas Trafficway Cookbury, WA 60540",1.518958,17.929012,"{Japanese,American}",4.07,3994,199,"{New,Family Friendly}"
+01210280-5d8b-4fdd-b4b8-8856dcbdb3e9,Weaver-Lyons Restaurant,"07798 Karl Stravenue Lake Laurafurt, WA 03046",64.719705,-38.642221,{Italian},4.39,4692,191,{Popular}
+869d2674-2470-4812-9eba-da3ddd765b01,"Cox, Barry and Baker Restaurant","PSC 3371, Box 6728 APO AE 15954",-21.6384835,39.207317,{Mediterranean},4.08,3379,163,"{New,Healthy,Top Rated}"
+07af9f1a-d783-49cb-9c22-97e57607b4b2,Richardson-Knight Restaurant,"18368 Humphrey Falls Grahamshire, MI 87835",32.661898,-168.783693,"{Japanese,Indian}",3.85,3757,192,"{Family Friendly,Fast Delivery,Popular}"
+a7958f1b-c50f-4a47-af04-d0657e1eb559,Clarke and Sons Restaurant,"7036 Mayer Square Suite 236 East Tinafort, FL 50900",16.9426305,166.767603,"{American,Korean}",4.92,3599,123,"{Top Rated,New}"
+7e1183e5-a672-42e9-b55a-b11361a7d068,Garcia and Sons Restaurant,"8055 Anderson Trafficway South Jaime, NM 87330",4.880648,11.036297,"{Indian,Mediterranean,French}",3.95,1762,100,"{Fast Delivery,New}"
+e3ef488f-23c9-4f23-b390-3d2b17d4dd65,"Mckay, Smith and Lucas Restaurant","96713 Frank Shore Apt. 243 New Timothyview, TX 02051",-48.164987,-145.513815,{Korean},3.5,4949,155,{Healthy}
+02c82ec9-9c20-4b22-aabd-83ac75676385,"Brown, Jackson and Pena Restaurant","136 Miller Springs Suite 736 New Dylan, NC 71421",15.676102,0.269109,"{Mediterranean,Korean}",3.36,3698,192,{Budget Friendly}
+989f330c-719c-410d-9c3a-a5e2aa7db24f,Garrison-Wilson Restaurant,"95795 Destiny Orchard Suite 208 Timothyton, WY 19092",-45.132792,-140.351978,{Italian},4.91,2326,194,"{Healthy,Budget Friendly}"
+ca9069ba-1884-4a8e-a7aa-e9e31a71ef57,"Ochoa, Chambers and Crawford Restaurant","6989 Acevedo Forge Suite 671 New Carol, SC 87762",13.3398235,-64.192826,"{Mexican,Thai,Mediterranean}",3.82,658,24,"{New,Popular}"
+5ac6c10f-b455-421c-be05-d3fb121a3341,"Ramsey, Brown and Horn Restaurant","9369 Sims Valley Aguilarport, GA 83193",0.414070,94.191876,"{Indian,Japanese,Mexican}",3.7,1953,135,{Family Friendly}
+2bec7e6f-7c62-460c-9177-3ed13d933a7a,Farrell-Flowers Restaurant,"9996 Smith Isle South Huntermouth, AL 31968",46.6315335,-66.425568,"{French,Italian,Mediterranean}",3.03,489,110,{Budget Friendly}
+bd067523-9d31-4c4d-b614-7a06e20f4927,Perez Group Restaurant,"013 Wilson Harbors New Tyler, NV 85791",-8.6588495,168.456110,"{Indian,Mediterranean}",3.23,717,76,"{Popular,Family Friendly}"
+b8d1f10d-a383-4284-9238-d91770cc890e,"French, Calderon and Knapp Restaurant","036 Rowland Mountain Lake John, ID 02678",-57.499224,119.817734,"{Chinese,French,Mexican}",3.34,3078,22,"{Popular,Fast Delivery}"
+3edb7aea-0fe2-40fd-b303-cc1711d68b94,Ryan Inc Restaurant,"365 Craig Drive Apt. 272 Batesbury, AZ 44596",39.366498,77.207711,"{Mexican,Japanese}",3.05,2033,194,"{Popular,Fast Delivery}"
+552e2762-4f2b-4175-94dc-99c6395a97db,Brown Group Restaurant,"5507 Jeffrey Via Sabrinaville, VA 51829",-84.3433235,124.617573,{Thai},4.72,1868,83,"{Top Rated,Budget Friendly,Fast Delivery}"
+ca3895f2-8176-42f9-a065-984ad294db1a,"Lopez, Edwards and Morgan Restaurant","849 Nicole Inlet West Kevin, ID 13016",80.0355985,54.001797,"{American,Japanese,French}",3.51,536,193,"{Top Rated,Popular}"
+6e561018-76b4-4448-9ef3-b2c093a120ae,"Murphy, Mooney and Hernandez Restaurant","7595 Anderson Rest Suite 934 Port Jacobberg, RI 89099",50.375024,131.828004,{Italian},4.61,935,5,"{Family Friendly,Healthy,Popular}"
+dde8f037-ba6e-421f-9365-6ec4808befaf,Savage Group Restaurant,"295 Moyer Track Amberview, VT 55043",-55.5475365,53.541482,"{French,Italian}",3.36,3187,65,"{Top Rated,Popular}"
+3b44c8ea-200e-420a-b39b-5f11e208a110,Gutierrez-Wyatt Restaurant,"1923 Tony Mountains Jessicaview, MD 72553",83.042405,145.921532,{American},4.2,3739,76,{Fast Delivery}
+cadead2e-7e6f-4546-b5b0-b77d8f51d76b,"Smith, Rivas and Thompson Restaurant","4583 Barrett Prairie Suite 123 Flemingport, AK 04273",42.844437,168.956872,"{Japanese,Chinese}",4.54,83,90,{Healthy}
+3afddd50-2e3b-4dd6-8698-815e84877f06,Farmer Inc Restaurant,"4886 Kylie Walk Heatherside, NM 40943",26.643862,143.210892,"{Chinese,Italian,French}",4.04,608,130,{New}
+64aeb7c8-959e-4619-bd2b-c43ebb75f9ca,Arias Ltd Restaurant,"869 Jason Causeway Suite 729 Wagnerfurt, KY 38466",88.5195095,32.033303,"{French,American,Italian}",3.28,3286,174,{Fast Delivery}
+5d9aeb5f-02e3-4113-b776-be6baad5417e,"Tate, Chavez and Young Restaurant","69513 Whitney Park West Matthewchester, RI 24590",87.7654145,148.122283,{Mexican},3.34,2739,17,"{Fast Delivery,Healthy}"
+54a0b03a-13f0-4084-8491-ce42dd7eb7fc,"Gardner, Hopkins and Lowery Restaurant","64566 Michael Underpass Port Rebecca, ME 45697",-75.7346315,-53.445608,"{Indian,Mexican,Korean}",3.7,2338,123,"{Healthy,Family Friendly,Fast Delivery}"
+e24bdd70-e906-400f-b471-2663c61bf8af,Bradford Inc Restaurant,"649 Gibson Plains Suite 357 Jamesmouth, AR 89227",44.6288115,-3.322686,"{Mexican,Chinese,Thai}",4.64,396,166,{Healthy}
+26bc67a0-2256-494b-b368-6812891e3afd,"Hancock, Dennis and Stewart Restaurant","2228 Katelyn Bypass Pammouth, NJ 50171",70.325350,172.984385,"{Italian,French}",3.52,619,9,"{Top Rated,New}"
+3a483516-eb91-4538-b2ba-8e804385e8f8,"Charles, Watkins and Davis Restaurant","079 James Village New Jeffreyhaven, HI 53680",84.049185,41.608452,{Indian},4.42,4588,169,"{Popular,Family Friendly,Budget Friendly}"
+e6f9a509-2978-4816-90c8-19589cc43fba,"Dennis, Smith and Brown Restaurant","11724 Thomas Port Apt. 896 North Jonathan, NY 72817",-46.0554155,15.779740,"{Indian,Chinese,Thai}",4.31,2873,178,"{Top Rated,Family Friendly,Popular}"
+0b0cb507-5abe-4e4f-a7b2-fe07878c83d8,Stanley Group Restaurant,"83145 David Ways Apt. 825 Cannonhaven, AR 25843",-74.662486,148.465174,"{Japanese,Thai}",4.33,2285,101,{Budget Friendly}
+519ceb29-57d8-4124-9c3d-c0f469681a1d,Whitaker PLC Restaurant,"PSC 8231, Box 5377 APO AA 84087",-88.370673,16.847123,"{American,Thai,French}",3.1,3320,95,"{Popular,Fast Delivery,Family Friendly}"
+39ca2029-dc28-4622-ade7-e22524d458c5,Curtis-Robinson Restaurant,"PSC 8047, Box 2798 APO AP 57715",12.1681815,-121.608794,{French},3.87,4763,150,"{Fast Delivery,Top Rated}"
+df031885-1814-49f7-aacc-12a6a7c1e9e1,Lee Inc Restaurant,"1829 Miller Canyon New Ericland, SD 97034",70.169549,-8.178004,"{French,Italian,Mexican}",3.03,2064,130,{Family Friendly}
+d51f2e0b-bb72-4278-b701-55f8c09df23f,Campbell-Williams Restaurant,"699 Turner Shoals East Connor, DC 36579",-41.242323,112.198317,"{Mexican,American,Italian}",4.46,2522,188,"{Budget Friendly,Healthy}"
+29b5e52a-cb19-4cd8-b58c-d578d76022bf,Johnson-Ramirez Restaurant,"0852 Julie Freeway Apt. 079 Buckland, KY 20799",52.650584,6.144768,{Japanese},3.8,2232,191,"{Healthy,Family Friendly,New}"
+37219597-1f0f-4677-b963-067b2e3254de,"Morales, Scott and Smith Restaurant","579 Maxwell Flat Suite 299 West Matthew, OK 63608",26.205013,-21.093381,"{French,Thai}",4.9,4129,15,"{Healthy,Budget Friendly}"
+13c22489-d6ca-4d14-a711-e7099f719107,Perez-Gonzalez Restaurant,Unit 6790 Box 1381 DPO AP 17697,-66.4382325,-46.814035,"{Japanese,Italian,Chinese}",3.34,2078,181,"{Family Friendly,Popular}"
+ff2b47dd-c5a1-4a4b-8857-4189ab402787,Kent PLC Restaurant,"153 Young Inlet Apt. 819 New Johnview, LA 19393",31.3502765,-116.366983,"{French,Japanese,Mediterranean}",3.02,2587,14,"{New,Healthy,Top Rated}"
+048d449c-d788-4119-be19-757781658661,"Booth, Mckinney and Richard Restaurant","53321 Adam Lane West Jonathanborough, IN 32532",-69.851358,133.678752,{Korean},4.8,3614,134,{Budget Friendly}
+18b7adb6-d447-49a8-bf8b-12975a533fdb,"Lee, Larson and Moyer Restaurant","980 Ramos Divide Apt. 572 Smithchester, VA 95327",77.6592405,121.045447,"{French,Chinese}",4.63,811,49,"{Family Friendly,Popular}"
+d4ea3838-b14b-4a40-8936-e734dcaf3384,Johnson-Jones Restaurant,"663 Flores Neck East Nicholas, MI 79920",37.655112,-87.363418,"{Mexican,Mediterranean,Italian}",3.44,1812,137,"{New,Family Friendly,Fast Delivery}"
+f76f7863-6ffe-4a5d-9a6e-b65604079440,"Taylor, Waters and Lin Restaurant","2556 Ashley Isle New Anabury, MT 69820",58.250629,125.604034,"{Korean,Mexican,Chinese}",3.03,745,23,"{Budget Friendly,Top Rated,Popular}"
+61fca270-c42a-4bc7-9608-05c6beb5ed64,Carey PLC Restaurant,"36404 Angela Mountains Reeseside, AR 67498",-59.693488,37.714092,"{Chinese,Mediterranean}",3.92,1535,193,"{Healthy,Popular,Top Rated}"
+bd3f2526-8e80-4e99-9ec7-ae6b40433a7e,"Bryant, Lynn and Mullins Restaurant","003 Reginald Harbor Apt. 247 Robertburgh, NV 75256",-31.6689625,54.907006,{French},4.04,4418,30,"{Healthy,Fast Delivery,Family Friendly}"
+24b4bd80-c80a-46a5-8599-a7786ef7f944,Hester PLC Restaurant,"09622 Tina Trace South Adam, NJ 40605",71.9156285,-74.999169,"{French,Korean,Chinese}",4.48,4104,103,{Healthy}
+96c76d50-8bf3-4c08-9e0d-4e6afd5147ca,"Maldonado, Robinson and Foster Restaurant","48645 Pitts Haven South Alexisborough, TX 60568",34.1055005,-126.767186,"{Korean,Chinese,Japanese}",3.62,4587,194,{Top Rated}
+635e8d80-e837-4216-8041-276b7d3f48a1,"Ruiz, Barnett and Carter Restaurant","916 Nunez Common South Christopherburgh, UT 85306",88.016583,-98.851547,"{Korean,Japanese,Mexican}",3.74,1104,91,"{Popular,Healthy,Fast Delivery}"
+6fd09507-e79d-4da8-a0f8-21cb0570e1b3,"Brewer, Wade and Lloyd Restaurant","82630 Wade Hollow Lovetown, DC 99262",89.2986375,61.291145,{Italian},3.5,415,113,"{New,Healthy,Popular}"
+2f1ee8d0-87ca-41d9-b887-9b3a8ff75d1d,Vaughan and Sons Restaurant,Unit 1839 Box 7399 DPO AE 41661,-62.570242,138.688879,{Chinese},3.84,3286,20,"{Healthy,Fast Delivery}"
+2843dd3a-d508-4c0c-917d-d031ccc5c2de,Hamilton-Bartlett Restaurant,"29066 Bobby Overpass Suite 733 East Kayla, NY 34076",8.600146,-155.698523,"{Italian,Korean}",4.94,545,119,"{Healthy,New}"
+62547798-27e8-4f90-8243-d087a96ed61b,"Russo, Davis and Taylor Restaurant","7714 Ashley Stream Howardmouth, IL 28841",85.7006695,-51.974964,"{Mexican,American}",4.21,2065,17,{Popular}
+a59d5779-a421-4ee3-a261-f747a30a9b38,Johnson Ltd Restaurant,"9135 Stacy Locks Suite 665 South Alexis, SC 03392",-1.2118455,-32.104186,{Mexican},4.59,2790,7,"{Family Friendly,Top Rated,Budget Friendly}"
+519aa72b-80da-4e4f-b56b-5b8690c2f3ef,Norton LLC Restaurant,USNV Howard FPO AP 71655,14.134404,-2.280504,{Korean},3.96,756,174,{Healthy}
+0ae59439-ac2e-4a47-a43e-90f0e54c3473,Monroe-Evans Restaurant,"152 Timothy Ville West Abigailmouth, TN 38147",39.207736,-135.410592,"{French,American}",3.86,4183,144,{Budget Friendly}
+0c7ef5ac-2875-409a-9762-33b3c904dce6,Kelly Group Restaurant,"5047 Mary Fords Bergborough, VA 68019",-0.653430,128.146277,"{Korean,Japanese}",4.46,1189,194,"{Family Friendly,Popular,Budget Friendly}"
+c1fe17d8-dd1b-4dfc-b9b7-4271cfd8dd25,Ali-Cooper Restaurant,"PSC 5321, Box 4098 APO AP 75695",12.378211,42.933931,"{Indian,Italian}",3.7,4300,157,{Top Rated}
+f2b2f023-815d-414a-bfc3-29533eb93daf,Woodard-Huffman Restaurant,"346 Suzanne Square Suite 806 Port William, PA 18895",-6.721918,-99.889433,"{Korean,Mediterranean}",3.14,4876,115,"{Fast Delivery,New,Popular}"
+dd2c1d2c-28e2-43dd-8ffb-8567966c2232,Thompson Ltd Restaurant,"168 Destiny Glens West Isaiahberg, MS 13475",20.2747475,-75.357646,{Korean},4.22,3776,176,{Fast Delivery}
+a8d82b46-9836-453b-94bc-67ef7ef2efe4,Brown LLC Restaurant,USNV Horton FPO AP 82854,-83.0092095,-175.391132,"{Mexican,Japanese,American}",3.51,406,46,"{Popular,Fast Delivery,Budget Friendly}"
+d68711e7-e8b8-4cc7-9386-6fa222342c8c,Graham-Reynolds Restaurant,"2185 Underwood Falls Suite 538 Lake Lisa, MO 30040",-46.3928605,-64.366907,"{American,Korean,Italian}",3.72,265,34,"{Fast Delivery,Family Friendly}"
+c7f8fbf7-1839-4ce1-adb8-9f0cc6734d5d,"Bailey, Alvarado and Burton Restaurant","74421 Mason Curve Apt. 776 Richardsborough, NC 32272",45.971868,117.418961,{Chinese},3.45,2280,134,"{Family Friendly,New}"
+cd32750e-8035-4081-91f2-d0d1c6e06f54,Bryant-Torres Restaurant,"083 Gibson Coves South Jeffreychester, VA 93439",-83.196464,-154.500041,"{Mexican,French}",3.28,2292,115,"{Family Friendly,Top Rated}"
+f9ebb99b-ab18-4cd3-be40-6ae0ff2a9749,"Lopez, Cochran and Galloway Restaurant","47497 Espinoza Stravenue West Kendramouth, NJ 66146",20.9690395,116.943749,"{American,Chinese}",4.75,2182,156,"{Fast Delivery,Budget Friendly}"
+70ede6fc-6f48-489e-ac48-9d071456ee14,Fischer-Fields Restaurant,"8862 Bright Junction Cartershire, PA 85027",-72.543718,-92.026085,{French},4.74,2800,127,"{Healthy,Family Friendly,Fast Delivery}"
+df36af3d-dcd8-4186-bdb7-b3b21bf96c7d,"Lewis, Greer and Harris Restaurant","35516 Ryan Court Suite 930 Michaelside, UT 69187",-41.133575,-125.135764,"{American,Japanese,French}",3.93,4828,56,{Top Rated}
+3d58559f-37fe-4896-8f73-9c1af644988e,"Duncan, Thomas and Valdez Restaurant","63759 Michael Isle Smithmouth, SC 45939",84.2400925,-88.914256,"{Chinese,Mediterranean}",4.02,100,15,{Budget Friendly}
+04de609a-27dc-40d6-ad35-7a49d064041b,Gonzales Inc Restaurant,Unit 5194 Box 0723 DPO AP 57023,74.403966,-159.227497,{American},3.37,1031,159,"{Healthy,Family Friendly}"
+4c7fc82e-f942-44a2-bbe9-1feb82178be3,Sullivan-Hall Restaurant,"430 Cheryl Radial Leebury, NE 02833",85.629385,-17.126872,{Chinese},4.56,4236,79,"{Family Friendly,New,Budget Friendly}"
+3cbaf4dd-95be-4772-890e-d7450b3ff6d3,"Butler, Sullivan and Gonzalez Restaurant","39830 Stephanie Manors Apt. 114 Petersbury, IL 54352",-12.421878,10.326382,{Thai},3.91,4525,74,"{Budget Friendly,Fast Delivery,New}"
+d14068d6-5e2c-4434-b66d-4f7f73f6a552,Pena LLC Restaurant,"97691 Murray River Apt. 124 Port Leah, WV 00825",-31.455484,-118.821266,"{Thai,French}",3.24,1040,176,"{Popular,Top Rated,Budget Friendly}"
+0df4a0a4-82e4-4806-8eaa-7ea220d8aeaa,Hayes and Sons Restaurant,"7938 Glover Corners New Charles, ME 27636",-23.2277845,123.098655,{Chinese},4.89,1948,104,"{Healthy,Budget Friendly}"
+7598dcce-795e-44cb-8df0-8146f0818580,Warren-Crane Restaurant,"6083 John Glen Grossshire, FL 24891",81.713098,106.205344,{Mediterranean},3.7,1754,116,{Top Rated}
+23e65535-e8bb-4491-85a7-72a8af146f57,"White, Briggs and Chambers Restaurant","6434 Christopher Ports Apt. 249 Lake Sandra, RI 44833",-82.626615,94.345869,{Japanese},3.66,1667,117,"{Fast Delivery,Top Rated,Family Friendly}"
+8a2020e4-d695-4f32-8e12-b8e1d9d8345e,"Reed, Clements and Peterson Restaurant","1914 Garza Keys Myersmouth, IN 98838",-72.5292215,83.892211,"{Korean,Indian}",3.52,2622,164,"{Healthy,Family Friendly}"
+68d45815-1f3d-4cf0-a5a7-803b41fb3e94,Lopez-Wolf Restaurant,"70039 Jennifer Land Apt. 953 New Richardtown, CA 75512",-88.891429,23.215175,{Mediterranean},4.23,3090,74,{Family Friendly}
+c456cd33-6595-49bf-8bf4-e46801c7f637,"Spears, Wall and Allen Restaurant","PSC 0825, Box 6249 APO AA 66941",7.0165525,-86.075859,"{Korean,French,Mediterranean}",3.6,1366,156,{Healthy}
+b665dffa-2536-43df-a3d0-4f072c308f18,"Clark, Mays and Golden Restaurant","0181 Hill Court New Williamton, SD 72468",52.983430,-3.690183,"{Chinese,Korean}",4.28,3405,46,"{Family Friendly,Fast Delivery}"
+a4b0378e-4c1b-42c1-b33e-36d179ba55a6,Rodriguez-Kelly Restaurant,"804 Theresa Locks Apt. 416 North Maria, MO 42509",-19.3850355,-26.956665,"{Indian,Korean,Mediterranean}",4.25,1488,53,"{Healthy,Family Friendly}"
+366f4266-f5ac-4bd3-8397-ae0504f757fb,Brown-West Restaurant,USNV Madden FPO AA 18505,-20.9700085,-11.874319,"{Indian,Mexican}",4.93,3685,90,{Healthy}
+80295fe7-2c5c-42ad-ad4e-41a8d793b526,Newton-Skinner Restaurant,USNS Hernandez FPO AE 78356,86.710729,-90.453562,"{Chinese,French}",3.38,4597,76,"{Budget Friendly,Popular}"
+0d8d1b4c-b0cd-476e-8fb6-66f17d2ff8ed,"Long, Martinez and Hill Restaurant","64555 David Estates Suite 545 Carterfurt, AR 39554",80.3178125,164.507324,{American},3.92,1985,166,"{New,Budget Friendly}"
+2d116540-e2a7-45dd-a0c8-11856af32f89,Palmer-Jones Restaurant,"95456 Clarke Alley West Richard, DC 56402",51.169422,-87.381700,"{Korean,Mediterranean}",3.27,3972,16,{Family Friendly}
+4a4d3698-ed55-4f96-bf85-ccda9a902c6d,Matthews-Boyer Restaurant,"0456 Michele Island Apt. 899 South Kimberlyside, IA 32965",-26.3732105,163.738516,"{Mexican,Chinese,Indian}",4.58,1850,47,{Fast Delivery}
+b1d8f182-7268-48a4-8af4-c4182fddd522,Bentley-Barker Restaurant,"868 Jeffrey Shores Suite 369 Mackshire, DC 57296",-3.023051,58.723613,"{Mediterranean,American}",4.49,1085,129,"{Family Friendly,Budget Friendly}"
+8a1449ef-b093-4c73-802d-c0cfc8e84424,Brooks LLC Restaurant,"166 George Corners Apt. 437 East Brettbury, IN 72820",-20.145910,60.198746,"{Mediterranean,Indian,Korean}",3.5,1364,69,"{Fast Delivery,Healthy}"
+32c2c702-b315-40cf-9103-bbea464dba3c,"Anderson, Miranda and Lynch Restaurant","63090 Cooper Inlet Suite 482 Michelleside, WA 59297",-61.1610275,151.022453,"{Italian,Mediterranean}",3.47,1889,14,"{Family Friendly,New,Popular}"
+c63e24b2-3d80-44a3-af72-2ad450f2fa90,"Gonzalez, Ramos and Parker Restaurant","661 Michael Landing West Jose, OR 54109",-83.041775,-70.903821,"{Japanese,Mexican,Mediterranean}",3.63,3013,178,"{Family Friendly,New}"
+64d76124-530f-4cdd-a05c-d1298cf204a5,Hampton-Gonzalez Restaurant,"1622 Fisher Camp Apt. 550 Lesliehaven, ME 34560",6.7830235,67.200698,"{Chinese,Italian,Japanese}",3.45,3972,185,"{Popular,Budget Friendly,Family Friendly}"
+922a7bc6-d727-4eb5-b999-917796ba1ec5,Gonzalez-Moses Restaurant,"39783 Kara Courts Suite 629 Fowlerfort, WY 22139",-80.9329795,86.649685,"{Chinese,Thai}",3.08,3238,39,"{Top Rated,New}"
+fc3d57bc-f330-4068-8ef6-b0ce14dca1df,Morgan LLC Restaurant,"PSC 9680, Box 5378 APO AE 11624",-49.8470505,110.616739,{Mexican},4.5,1644,141,"{Fast Delivery,Family Friendly,Budget Friendly}"
+902d1310-be38-459c-9222-08a0f092ca16,"Hernandez, Thomas and Miller Restaurant","PSC 3831, Box 2310 APO AP 02549",-63.290191,89.398973,{American},4.62,3345,182,"{New,Top Rated}"
+f94971f6-0117-45c5-9ee4-0796d4df5c53,Austin and Sons Restaurant,"48941 Troy Walks Apt. 825 Thomasborough, ME 82245",82.0752195,102.636090,"{American,Japanese,Korean}",3.29,3636,49,{Fast Delivery}
+f3f0dcf9-2465-4533-ab9d-8e82e7ba77b0,Davis-West Restaurant,"3403 Jessica Point East Anna, WY 73356",39.2030145,-64.757060,"{Italian,Indian}",3.2,686,126,"{Fast Delivery,Healthy}"
+9dc0b15f-3d3b-43fa-bf7c-0af618913a9a,Berg-Marquez Restaurant,"23034 Mcgee Pass Apt. 490 Rebeccabury, NE 93124",-45.898655,119.918127,"{Mediterranean,French,Chinese}",4.87,2070,92,{Popular}
+ab1d10e0-5213-4f3b-9ea2-acbae00e6821,Alvarez LLC Restaurant,"692 Julie Rest West Jamie, MI 88297",-36.7558845,63.972979,{Japanese},3.57,164,103,{Family Friendly}
+0ea32214-dfc2-4bd0-850b-2e0c23215eaa,"Brown, Jackson and Huff Restaurant","4322 Donna Mountain Suite 844 Lake Stephen, KY 45982",69.252747,3.474587,"{Indian,Italian,Korean}",4.43,2493,109,"{Family Friendly,Top Rated,Fast Delivery}"
+c8cc2088-eef8-4a1d-9535-edcb37b4f116,"Wright, Watts and Thomas Restaurant","7970 Kenneth Club Suite 032 Smithport, CA 70733",72.0863565,16.699199,{Mediterranean},4.76,1166,23,"{Healthy,Family Friendly,Popular}"
+e178be69-1cbf-45bb-b48b-953de8b961dd,James-James Restaurant,"956 Oneill Stravenue Suite 794 Kennethland, IA 62314",-7.5858625,-159.781117,"{Indian,Chinese,Italian}",4.37,4031,127,{New}
+9b9894e7-f90e-45fb-b1ea-4b4c73be9c16,Long and Sons Restaurant,"4007 Mary Avenue Suite 102 South Jessicachester, CT 35708",29.1619455,-121.333964,"{Korean,Chinese}",3.25,2732,188,"{Healthy,Family Friendly}"
+284357d1-246d-4e3e-bab3-158535a35bf6,"Gonzalez, Byrd and Aguilar Restaurant",Unit 6400 Box 1680 DPO AP 90029,-7.920102,-64.235948,"{Mexican,American,Thai}",3.59,1980,112,"{Budget Friendly,Popular,Top Rated}"
+aa99b3b0-49cc-4a3a-9973-b274bfda9a6e,Walter-Jones Restaurant,"859 Cassidy Divide Apt. 046 New Jeff, NE 61831",5.2058805,159.290150,{Mexican},3.8,4768,114,"{New,Fast Delivery,Budget Friendly}"
+20e3ba42-34e1-4659-beec-ce6a30ad3628,"Romero, Meadows and Herman Restaurant","7135 Moore Place South Michaelstad, NC 27563",-27.0315835,32.737940,"{Chinese,American}",3.52,2429,114,"{Healthy,New,Family Friendly}"
+d44f7ebe-fd22-4c2c-bffb-c99b9580862c,"Weeks, Mckay and Jensen Restaurant","7011 Grant Inlet Hillstad, KY 61162",-70.6614165,126.057670,"{American,Mexican}",3.4,1605,147,"{Popular,Fast Delivery,Family Friendly}"
+9cf1610e-56f2-4e09-9aba-3e1c2921568c,Warren-White Restaurant,"30784 Shawn Spring Hudsonborough, CA 27914",-84.5638975,-163.995111,"{Italian,American}",4.04,503,83,{New}
+151fd365-b6c7-4bf7-b98f-03654988f642,Greene Group Restaurant,"43663 Rush View South Jacqueline, NJ 62782",-59.980850,-117.912117,"{Thai,Korean,Japanese}",4.26,3276,155,{New}
+5ac8e485-30d3-4e18-93e3-7fc9ef245a62,"Booth, Serrano and Hernandez Restaurant","51992 Harding Valley Reedport, NV 81637",-76.7316235,138.108033,"{Mediterranean,Indian,Chinese}",3.81,4211,99,"{Family Friendly,Popular,Healthy}"
+b02e0539-32a0-4aa3-9fc7-47c19096583c,Fernandez Ltd Restaurant,"49382 Charles Course Suite 226 Lake Brittanystad, RI 44157",-57.165863,-46.168718,"{Indian,French}",4.07,3469,59,{Budget Friendly}
+ea512244-5183-4d30-a709-3783d7ec6a25,Wright Ltd Restaurant,"48640 Christina Vista Suite 696 Barrettshire, MT 23937",-66.8237025,-111.566878,{Japanese},4.05,1948,77,{Family Friendly}
+731d8526-49eb-4879-817f-b036d086678b,Moore and Sons Restaurant,"8767 Thomas Rue Lake Kimberly, MD 24242",89.759129,-64.776721,"{Italian,French}",4.89,1301,121,"{Healthy,Fast Delivery,New}"
+4b6be310-a36e-4402-8ab4-1e6a7bd74560,Smith-Carter Restaurant,"030 Sanchez Turnpike Melissaborough, IN 42029",-6.9576215,122.842337,"{Korean,Mediterranean,Mexican}",4.3,1269,195,"{Popular,Healthy}"
+79352838-83ca-422e-8124-d3f28431fae9,Graham LLC Restaurant,"409 Teresa Harbor Lake Davidmouth, DE 62412",-31.384001,156.381838,"{Thai,Mediterranean,Chinese}",3.62,4346,152,{Family Friendly}
+ed18ff18-07ab-40a8-966b-01583ea31156,"Lopez, Johnson and Rodriguez Restaurant","653 Gregory Stravenue Suite 604 West Brittany, IL 41576",-39.584230,-156.408266,{Thai},4.26,1450,80,{Fast Delivery}
+6a900fac-8147-463f-9f2e-a9f78f9dded9,Clarke PLC Restaurant,"8386 Amanda Branch Lake Susanhaven, FL 15816",-64.5545565,-3.303450,"{French,Mexican}",4.42,1239,67,{Healthy}
+0274feff-67ac-4960-b0db-b0aa89556815,"Mendoza, Martinez and Ortiz Restaurant","3940 Daniel Rest East Markhaven, HI 03936",16.1344605,-70.872268,{American},3.47,239,142,{Healthy}
+70209c95-3a22-48c9-b622-54b75bed51a0,Grimes Ltd Restaurant,"37430 Renee Garden Dennischester, ND 31623",-19.0489115,34.400060,{Italian},3.29,249,87,"{Top Rated,Fast Delivery,New}"
+1f67c6a2-e6d7-4c57-b9e2-b4cf20cf6f62,Espinoza-Elliott Restaurant,"PSC 9270, Box 1168 APO AE 33025",-73.1385145,-114.285929,{American},4.91,1998,46,"{Popular,Fast Delivery}"
+fa0a123f-e4fa-45be-8f0f-4379d78e1215,"Williams, Ross and Harrington Restaurant","85575 Ball Green New Johnathan, KY 14394",-54.928213,146.803815,"{Italian,Thai,Indian}",3.01,955,23,{Fast Delivery}
+08060a41-7c9e-4972-a394-a71a4ca07229,"Hall, Ross and Khan Restaurant","368 Edwin Port Suite 381 Coreyborough, WV 75317",22.000795,10.872710,"{Indian,American,Chinese}",4.79,4863,110,{Fast Delivery}
+0fa7d88d-246a-4bf1-94c3-63af6d0b0604,Neal-Hernandez Restaurant,"02700 Peggy Shores New Shelleybury, FL 94180",7.2520395,-120.327234,{Italian},3.53,4645,63,{Family Friendly}
+148df870-8261-4119-b03a-82d720075d86,Brown and Sons Restaurant,"4072 Joseph Rapids Suite 619 Daviston, NE 10508",-49.4500345,152.790829,"{Chinese,Italian}",3.75,1192,126,{Top Rated}
+1cbe6e0c-be95-408b-a2d8-01adc47c61cf,"Hawkins, Ward and Phillips Restaurant",USNV Gordon FPO AP 55117,67.4608855,90.010093,"{Chinese,Korean,Mediterranean}",3.79,2903,58,"{Budget Friendly,Popular,New}"
+eb2b2ed4-a854-4db0-afc9-3d619f969814,Stark-Sanders Restaurant,"317 Wall Track Lake Theodore, KY 05638",51.1278815,-98.561171,{Mediterranean},3.49,2610,165,"{Budget Friendly,Fast Delivery}"
+dfac9827-5af2-42b8-9b08-c451cb4418cb,Torres and Sons Restaurant,"775 Carter Green New Davidhaven, MN 51210",3.2647695,-106.966667,"{Korean,Thai,Mediterranean}",4.01,4244,197,"{Top Rated,Healthy,Fast Delivery}"
+8e7c8121-d07d-4327-ab62-c4b2c915ba32,Pierce-Chapman Restaurant,"8413 Gill Highway Douglasland, NY 97942",57.3117655,-172.723865,"{Japanese,Chinese,Mexican}",3.87,3507,165,"{Fast Delivery,Popular}"
+47a05a05-07d0-4ea8-a4a5-eabc9f4fbfe4,"Rowe, Bean and Fernandez Restaurant","485 Rebecca Hill Davisstad, CT 41493",-57.778899,-24.234828,"{Mediterranean,Thai}",3.66,3901,34,"{Family Friendly,New,Popular}"
+9f6b65fc-cd05-4df0-ad0b-d8c0f6154d4f,Jennings-Anderson Restaurant,"713 Yu Mews Apt. 488 Port Lisa, WI 18327",-13.893963,-41.214650,"{Korean,American}",3.17,524,141,{New}
+41ebcc1f-c7ee-4e3c-8306-65e7dcdf6579,Gonzalez-Johnson Restaurant,"3419 Anderson Estate South Whitneymouth, WV 49552",-89.090130,94.360594,{Mexican},3.28,2145,130,{Healthy}
+166c1e52-2a7f-4336-ae16-a468f2ac2d54,Hall Group Restaurant,"9823 Beth Glen Apt. 231 North Michellemouth, IA 42680",-37.7820205,14.186762,{Chinese},3.42,4096,55,"{Popular,New}"
+248135ea-d5a8-4160-b2a4-0677ebdd4583,Taylor LLC Restaurant,"926 Lynn Rapid New Johnburgh, RI 29259",57.7006005,109.475600,"{Indian,Mediterranean}",3.92,1065,21,{Top Rated}
+3f437248-1e3b-40ba-a202-2c810250aef3,"Lynch, Wagner and Munoz Restaurant","1103 John Way South Michaelborough, AR 52225",-14.261721,-91.800847,{Chinese},3.78,509,13,"{Fast Delivery,Popular}"
+9adc3ec8-cb9b-420a-adb3-27966661b436,James-Rodriguez Restaurant,"620 Lee Walk Smithport, OK 28712",-74.8381885,9.211479,{Indian},3.74,450,104,{New}
+1be057de-a285-4da2-be40-565b5ffb59dc,Wilson Group Restaurant,"8490 Cervantes Trail Suite 687 New Sherryfort, OR 32250",-60.095878,102.734784,"{Mexican,French,Korean}",3.66,1557,148,"{Top Rated,Healthy}"
+2e2eceb9-00f4-4a7b-bf1b-4d20a1effda7,"Bryan, Sanchez and Patterson Restaurant",Unit 5297 Box 1740 DPO AE 71536,-1.9754205,65.352809,{Mexican},4.16,3108,92,"{Top Rated,New}"
+819186b7-8f64-4744-bc24-f350d8afa353,Elliott-Crawford Restaurant,"8881 Robin Creek South Robert, MT 68000",63.3859325,-113.626172,"{Chinese,American,Mexican}",4.46,2176,132,"{Budget Friendly,Top Rated,Family Friendly}"
+c7b5863c-8d24-4ba7-b675-8b47203ac90b,"Figueroa, Jacobs and Ward Restaurant",USCGC Miller FPO AP 78466,10.056600,73.142826,"{Mediterranean,Indian}",3.96,4557,127,"{Popular,Fast Delivery}"
+c26ebb46-ece9-412a-9180-3cd084bacab9,White Group Restaurant,"90970 Thompson Lights Suite 290 Coryview, WI 62622",-62.6333125,-32.924658,{Italian},3.35,2683,108,"{Family Friendly,Top Rated}"
+258b591f-dd3b-41c3-9ace-03a8e668212b,"Brown, Conrad and Myers Restaurant","462 Kristen Turnpike Port Debraville, NH 73558",-45.544908,-88.900433,{Thai},3.1,2853,95,"{Fast Delivery,Top Rated}"
+853dfc39-81e3-4cd6-a470-42dfb015f52d,Hernandez PLC Restaurant,"2531 Dale Mountain Michellehaven, MA 70151",-62.798828,-52.047335,"{Mediterranean,Korean,Italian}",4.98,4074,35,"{Popular,Budget Friendly}"
+3e9f43f8-f753-4cd8-bb53-f2d5d75cbe9c,"Young, Sullivan and Smith Restaurant","5178 Donald Turnpike Apt. 922 Chavezfurt, MN 39541",57.5512005,56.320500,"{American,Chinese}",4.1,355,174,"{New,Fast Delivery,Budget Friendly}"
+84981ac4-f625-49b5-8078-098ad6cb2eaa,Tucker-Nguyen Restaurant,"3613 Watts Stream East Melissaside, HI 63609",43.5214265,166.077433,"{Indian,Japanese}",4.51,3574,187,"{Healthy,Top Rated}"
+4b840b02-6551-4e28-a4b6-759cf4f6ef28,Berg PLC Restaurant,"6433 Chris Estate Apt. 564 North Laurenshire, TN 29114",-63.110214,-113.814171,{Mexican},4.31,4987,7,"{Family Friendly,Fast Delivery}"
+5ec8ef22-a3ca-4fd1-9879-6bc38820aa30,"Becker, Schroeder and Lewis Restaurant","387 Theresa Loop Apt. 164 Ellisstad, AZ 76142",-65.2279075,-169.178322,{French},4.55,1838,135,"{Healthy,New,Family Friendly}"
+bce03289-f507-4cf0-b8c5-8b0dbdab192c,"Allison, Frost and Ware Restaurant","7048 Taylor View New Laura, NH 97759",-73.7605185,-35.470783,{Mediterranean},4.73,3935,126,{Fast Delivery}
+e2c5d38a-626d-46b8-80a9-380482acaf89,"King, Ray and Mosley Restaurant",Unit 1638 Box 3706 DPO AA 24947,-67.205313,-56.875348,"{Chinese,Thai,Korean}",3.45,2530,12,"{Fast Delivery,Family Friendly}"
+c7b18510-fabd-4d87-a801-4c440b8f9615,"Maddox, Patrick and Hernandez Restaurant","28098 Todd Fall Apt. 937 West Charleston, AR 40927",-33.5562905,62.466757,{French},4.72,3268,24,{Budget Friendly}
+c4297bc5-590b-4b19-a597-1619ab005d40,"Baker, Lopez and Williams Restaurant","823 Joy Fork Apt. 276 East Logantown, UT 89694",-89.215377,170.025999,{Chinese},4.13,2859,125,"{Top Rated,New}"
+89e645d2-9556-4c75-835a-a54862521729,"Charles, Love and Jacobs Restaurant","588 Deborah Throughway Juliaborough, NE 27910",66.357343,-131.843157,{Korean},3.15,1530,134,{Fast Delivery}
+b5828f92-a57e-4904-a0ca-3810781f7852,Nicholson Group Restaurant,"817 Sheila Street East Michaelburgh, NJ 84718",61.379048,-153.108313,"{Mexican,Chinese,American}",3.23,508,149,"{Popular,New,Fast Delivery}"
+d91cf8ed-b032-4e00-9959-aab318894bf1,Thompson Ltd Restaurant,"67355 Patricia Estate South Robertfurt, IL 07443",70.042006,-21.834768,{French},3.57,1102,92,{New}
+d49fb355-cda6-4ed6-ba38-4ac3c85a374e,Galloway Group Restaurant,"6731 Stephens Crescent Suite 330 Vanceshire, OK 21356",-59.228017,131.163535,"{Italian,Chinese}",4.63,4966,127,{Top Rated}
+86e6a071-ff55-4085-8cae-ec84e7e91b2d,Martin Ltd Restaurant,"746 Rodriguez Groves Suite 538 New Michelleview, TX 77623",-3.551887,21.385181,"{Mexican,American}",3.93,2833,82,"{Healthy,Family Friendly,New}"
+b5035b9a-11fb-4f4f-be49-7409daa5687f,"Briggs, Morris and Malone Restaurant","6123 Lynn Port Suite 405 Lake Johnberg, IA 34033",-17.130516,75.149822,"{Mediterranean,Korean}",4.9,874,186,"{Budget Friendly,Family Friendly}"
+b826e90c-62e8-463f-b7ac-5b6a0c64f472,"Ward, Herring and Coleman Restaurant","8715 Debra Station Jenniferside, KY 91256",0.5909875,120.752467,{Chinese},4.68,1278,93,"{Popular,Healthy}"
+efa4e3f5-1fa3-4d74-bbfb-20d251aeddd3,Campbell and Sons Restaurant,"41975 Eric Skyway Samanthaport, IA 58406",-61.7047205,142.835910,"{Italian,French}",4.14,3660,30,{New}
+400ef541-da0f-4d30-aad8-9ae5ef118a16,Austin-Smith Restaurant,"21054 Ward Rest Apt. 947 South Angelashire, WI 69753",74.8010295,140.060273,{Mediterranean},3.29,865,138,"{Budget Friendly,Popular,Healthy}"
+cfc63586-fadd-4bfd-b096-7333049267dd,"Barrett, Malone and Wolf Restaurant","15217 Hicks Place Melissabury, WV 65576",-70.828402,61.881799,"{French,Korean}",3.12,609,72,"{Healthy,Popular}"
+17753fd8-5591-4e06-92ed-03b117d8979e,Burke and Sons Restaurant,"116 David Island North Keithchester, CT 43010",6.251900,-29.074717,"{Thai,Japanese}",3.57,1454,156,"{Budget Friendly,New}"
+edba41a2-6403-498d-99b7-4da9a10b118f,Perez-Moore Restaurant,"421 Gray Shoals Suite 291 South Nicholas, NJ 91093",59.1744235,-117.895231,{Korean},4.36,1824,15,"{Healthy,Popular}"
+1318237c-e143-4654-a673-382f0c8d30af,Bryant-James Restaurant,"35794 Brady Highway Suite 028 Stephaniestad, WA 65757",-10.1213985,175.483108,"{American,Japanese,Mediterranean}",3.26,3227,21,{Family Friendly}
+6cb926fe-df88-438b-ab49-60df543229e6,"Rogers, Yoder and Case Restaurant","8324 Fox Avenue Suite 291 South Heidi, DC 78447",-10.5034135,-132.349219,"{Korean,Japanese}",3.85,2593,172,{Budget Friendly}
+14051853-c3d3-4a41-baea-15b3b5eb5e1b,Peterson Inc Restaurant,"233 Cynthia Road South Derekburgh, OR 79972",14.999277,169.381268,{Thai},3.79,4296,115,"{Top Rated,New,Fast Delivery}"
+58149097-0107-4f67-b1b7-695ae544decc,"Hayes, Ramirez and Sherman Restaurant","05295 Stephen Falls Apt. 737 Keithville, MD 53490",-59.220808,-146.683638,{French},3.28,310,128,"{Budget Friendly,Healthy,Top Rated}"
+d276d673-81e1-4310-84c4-a202b029522f,Anderson-Dixon Restaurant,"91646 Anderson Pike Lake Danielborough, MO 47066",-26.0729635,75.490756,"{Mexican,Indian,Thai}",3.35,2882,83,{New}
+3430093b-e8d9-4ee1-874e-0520f5941af8,"Berg, Smith and Valenzuela Restaurant","16724 Jennifer Valley Apt. 050 Wiseton, VT 75453",51.7729665,110.750454,"{Japanese,Korean,Italian}",4.63,3153,110,{New}
+0a3093e7-9bb5-4647-b3b1-ee0a2c74a595,Acevedo Group Restaurant,"43842 David Groves Lake Brian, OR 43406",51.183641,131.567488,"{Thai,Mediterranean}",4.77,2469,167,"{Fast Delivery,Family Friendly,Budget Friendly}"
+cbd5017e-3331-4d79-a996-07330435edb3,"Henderson, Hart and Thornton Restaurant","966 Tyler Flat Walkertown, WA 83964",-30.0388575,-176.582881,"{Mexican,Thai,American}",4.23,4260,54,"{Family Friendly,Popular}"
+44b38d8d-1168-4f94-943e-689cef35277d,Stanton-Roy Restaurant,"03395 Peterson Bypass Arnoldside, RI 76252",87.7150555,-37.272585,{Korean},4.61,2214,105,{Budget Friendly}
+cca5fa20-ef9d-48b2-902a-c63f4de0a932,Wilson-Valenzuela Restaurant,"8511 Hanson Prairie Port Jeffrey, MN 71614",-35.3245685,156.886645,"{American,French,Chinese}",4.59,4943,62,"{Top Rated,Popular}"
+5fd1deab-cffe-49c6-9616-9297dc1242b1,"Rios, Davis and Mccarty Restaurant","9305 Michele Island West Nichole, WV 50853",2.281044,64.832588,"{Italian,Chinese}",3.08,4948,98,{Budget Friendly}
+9411929b-1703-4082-9808-56feda69b7a2,Fuller Inc Restaurant,"45744 Katherine Port Suite 898 Lorihaven, UT 25843",4.1937505,-142.385051,"{American,Indian,Italian}",3.17,3216,135,{New}
+30430cf2-5fc4-4137-b9d8-db21ca6d9a4a,Moreno-Roberts Restaurant,"41398 Heather Spur East Renee, MO 34602",-87.380067,101.514821,{Korean},4.96,3453,6,"{Popular,Budget Friendly}"
+7a42659f-f1d4-4867-9001-8f12135cb27d,"Small, Garrison and Horn Restaurant","68630 Perez Gateway Watsonburgh, MN 17617",-25.9401035,-46.152435,{Italian},4.68,1082,175,"{Budget Friendly,Healthy}"
+90d2c625-7e44-403b-92f7-51e62e5f461e,"Wilson, Harris and Garcia Restaurant","9590 Rodriguez Mills Suite 185 East Sandra, VT 56102",-45.5843385,-117.736222,"{Thai,American,Japanese}",4.69,4478,120,"{Fast Delivery,Popular}"
+7c07ffb1-788e-469f-af18-156daac5cf33,Hamilton-Sanchez Restaurant,"846 Kelley Viaduct Lake Kaylaville, NJ 13766",-6.3932525,169.513026,{American},4.94,4960,101,{New}
+903465e2-d385-406a-ae13-62c9ceecaa1a,Perez-Horton Restaurant,"288 Brianna Mill Merrittport, NC 36951",-87.5747315,93.587002,{Indian},3.09,1655,41,"{Budget Friendly,New}"
+cc229e0b-5e9b-4222-af87-f84e0a14607e,Holloway Ltd Restaurant,"487 Kelly Extensions Galvanbury, KS 42167",19.084019,89.442868,"{American,Japanese,Thai}",4.16,3436,72,"{Fast Delivery,New,Top Rated}"
+73c92af5-0c9f-42d4-a63e-342842883bb2,Rose-Hale Restaurant,"73954 Larry Unions Apt. 347 Lake Joshua, MI 87968",48.397265,175.987963,"{Chinese,Korean}",3.74,1723,99,"{Popular,New}"
+38a85d9e-d9a5-4dc5-9672-89031561291c,Mathews-Ramos Restaurant,"31152 Edwards Hollow New Patrickstad, WI 86540",49.0051495,-27.978207,"{French,Indian,Chinese}",4.74,1429,187,"{New,Popular,Family Friendly}"
+90dd612a-25aa-431c-9bb4-847f94ec2803,Johnson-Martin Restaurant,"85097 Robertson Causeway Suite 875 West Mark, CO 98387",-29.615926,42.140128,"{Indian,Mexican}",4.7,2985,50,{Popular}
+59670310-f9e7-4ff9-85fe-5a96e287b0ed,Skinner PLC Restaurant,"PSC 6022, Box 4340 APO AA 17233",-79.225623,99.254211,"{Korean,Mediterranean}",4.57,735,182,{Popular}
+d4566253-f2c0-49f7-b6fc-d363e16be704,Sharp LLC Restaurant,"002 Peter Way Apt. 686 Loganview, CA 11112",31.128787,-137.089929,{Mexican},3.49,4503,185,"{Budget Friendly,Fast Delivery}"
+9c22807f-cb3e-4366-bd95-9054a057e0a1,Rios-Perez Restaurant,"386 Sarah Cliffs East Clintonhaven, FL 14514",-77.1696785,113.692315,"{American,Thai,Japanese}",4.76,929,23,"{Healthy,Fast Delivery,Budget Friendly}"
+214a0e0d-a9e2-424d-aafd-32ef4eab3905,"Shields, Houston and Vaughn Restaurant","692 Johnston Prairie Port Natalie, TX 63034",-68.517282,-3.216965,"{Mediterranean,Chinese}",3.48,75,149,"{Family Friendly,Budget Friendly}"
+55a4902d-364e-4ad2-8877-623856f589cd,Whitaker-Howard Restaurant,"495 Aaron Cove Lake Jasonmouth, FL 51093",5.051159,-102.691942,{Chinese},4.69,522,1,{Popular}
+32cc18f8-ceea-493b-bc94-aff21862c98b,Jimenez-Parker Restaurant,"576 Walker Courts Apt. 199 Walkermouth, TX 43960",75.401321,-56.895047,{Mediterranean},3.46,1820,37,"{New,Healthy,Budget Friendly}"
+8aff69c5-7b4e-4b99-9588-bbf01158b6a1,"Parks, Nelson and Smith Restaurant","229 Valerie Parks South Frank, WA 69684",80.772531,-179.452875,"{Indian,Mexican}",4.37,1424,84,"{Fast Delivery,New,Popular}"
+49d6b8bb-2aa7-4583-9c6b-454b1e45ae9f,"Williams, Martin and King Restaurant","PSC 4977, Box 7389 APO AE 60157",-10.334106,63.434412,"{Italian,Mexican}",3.81,4124,101,"{Top Rated,Family Friendly,Budget Friendly}"
+7efa3188-c7d5-4f82-b4bb-b19a44114606,Harris Inc Restaurant,"7544 Boone Tunnel Apt. 017 Joelview, AK 28382",-42.6248265,-87.037568,"{Mexican,Mediterranean,Italian}",4.29,1158,174,{New}
+471dd21d-18c8-443e-b055-7eeffa13b70a,"Johnson, Conway and Horne Restaurant","36846 Perez Ports Suite 070 Krystalmouth, VA 41641",86.310177,138.817274,{Chinese},4.97,4515,58,"{Popular,New}"
+5ab8d064-107f-4af4-991d-bc4390a5a7a9,Castro Inc Restaurant,"56510 Julie Ferry Suite 784 Valerieview, OH 03466",-51.205943,-39.738826,"{Chinese,French,Japanese}",4.8,1540,155,"{New,Popular}"
+79f8fb59-428c-4350-bd7d-f2935703aabc,Moyer-Gates Restaurant,"2587 Stephen Shoal Suite 470 Vazquezbury, GA 43358",-69.032086,43.751747,"{Mexican,French}",4.19,707,74,{Family Friendly}
+88f0a0f3-7e4e-4ce4-b48b-eddb0373c5c7,"Nunez, Boyd and Roberts Restaurant","552 Wallace Creek Apt. 713 Kingmouth, WV 24366",42.735789,-123.494348,"{Thai,Mexican}",4.32,1961,82,"{Top Rated,Popular,Healthy}"
+16241f58-7d18-4ecf-9e70-20776572b295,Abbott PLC Restaurant,"PSC 2824, Box 6031 APO AA 77703",83.8584045,-43.907461,{Indian},3.92,4940,27,"{Family Friendly,Fast Delivery,Healthy}"
+1372d69c-8408-42cf-b2a3-0b09adb57531,Gonzales LLC Restaurant,"56511 Johnson Streets South Billy, MO 42449",-57.581619,156.230542,{American},3.28,4599,47,{Healthy}
+a4a6568d-d9e6-4b22-b622-0e2adaaa7837,"Thomas, Hernandez and Banks Restaurant","85059 Victoria Orchard Apt. 699 South Kelseyville, SD 60242",62.9349455,99.026483,{Mediterranean},4.15,3951,175,{Family Friendly}
+db33a05d-91d1-4c28-8603-f23ee58561ac,Rodriguez Inc Restaurant,USCGC Johnson FPO AE 52189,41.036932,-25.888696,"{Mediterranean,French,Japanese}",4.03,4341,40,"{Family Friendly,Budget Friendly,Popular}"
+2ebd3452-9673-44d8-b4e0-49e63a8fa817,Mathews-Byrd Restaurant,"590 Vang Road Suite 548 North Christophermouth, GA 55196",30.4069245,63.906642,{French},4.83,3978,169,"{Top Rated,Fast Delivery,New}"
+d83b51d7-c2ef-42fe-8a31-6c2ff0d0f029,"Beck, Jackson and Duncan Restaurant","PSC 4196, Box 9163 APO AE 99773",31.232410,38.976448,{French},4.62,252,157,"{Budget Friendly,Top Rated,Popular}"
+81f9d46a-b48e-4fc0-8bb5-bb5307b12c94,Villarreal Ltd Restaurant,"14821 Jeffrey Wall Port Donna, NC 39126",-41.298546,-65.222911,{Korean},4.46,844,78,"{Family Friendly,Popular}"
+c4014896-c2ee-4d72-aedb-40881e8c46a2,"Wood, Harris and Randolph Restaurant","667 Ramirez Road New Lisa, AK 68921",-17.9573115,70.514346,{French},3.4,2473,79,"{Popular,New}"
+33779e4d-16b1-44cf-81e1-d4c4c36e2c35,Taylor and Sons Restaurant,"8335 Emily Lodge Apt. 084 Andersonfort, OH 90420",14.400306,132.947459,"{Indian,Japanese,Thai}",4.76,446,83,"{Family Friendly,Budget Friendly,New}"
+4ff59920-5378-4f9f-81c9-93e29b6e0a68,"Gibson, Ortega and Jones Restaurant","8762 James Fort Murphyberg, NC 91546",-38.3684465,52.015623,"{Mexican,Indian,Korean}",4.72,3586,68,{Family Friendly}
+e0dd3e0b-dac8-428f-9639-581b615bae50,Oneill LLC Restaurant,Unit 6284 Box 1047 DPO AA 81471,7.8391265,-60.723342,{Mexican},3.68,4565,127,"{New,Family Friendly,Fast Delivery}"
+8fefd5b8-a34a-4b37-a0e9-1a48a9c00585,"Dunn, Johnson and Hernandez Restaurant","1143 Grant Prairie Apt. 511 West Coreyborough, MI 04831",-50.954010,47.722583,{Chinese},3.44,1134,159,{Fast Delivery}
+68332385-82fb-49af-b9d0-f7a66597f053,Monroe-Henry Restaurant,"71708 Shaw Circles Apt. 538 Cervantesberg, WI 02115",16.071541,-146.155114,{Mediterranean},4.67,4279,183,"{Family Friendly,New}"
+7dc58dd2-4477-427d-8b15-6eaa5275d915,Bond-Chan Restaurant,"71796 Simmons Passage Apt. 784 Seanstad, DC 27763",28.288826,8.331273,"{Mexican,Italian}",3.4,2634,159,"{Healthy,Popular}"
+b0e1b72c-823d-45b8-9e83-7f72ec72489a,"Taylor, Johnson and Nunez Restaurant","20400 Russell Gardens Apt. 592 Wardmouth, RI 74613",-61.827633,90.827919,"{Thai,Korean,American}",3.94,728,155,{Fast Delivery}
+7af3be0c-1457-4db8-ae09-46ab88baed81,Lawrence-Gonzalez Restaurant,"04104 Wood Hollow Apt. 086 Jerryberg, WV 27652",60.6008425,175.629735,{Korean},4.94,1006,134,{Budget Friendly}
+b7e1363d-fa1a-4b0f-93d7-80c35bec74c1,Stevenson-Hall Restaurant,"691 James Ranch Port Jeffshire, SD 54906",-32.684163,-16.856120,"{Mediterranean,Italian}",4.03,2644,154,"{New,Budget Friendly,Top Rated}"
+11f95b12-4417-4545-ae67-0ace7260bce7,"Reid, Reyes and Dyer Restaurant",USS Williams FPO AA 19002,-18.4697955,-148.533368,"{Korean,Mexican}",4.63,4417,64,{Family Friendly}
+e07a9a96-0b30-4faf-b1b4-e61fa4b90218,"Weaver, Hill and Walker Restaurant",USNV Johnson FPO AA 63249,33.456028,116.982280,"{Indian,Italian}",4.76,150,7,"{Healthy,Top Rated,Family Friendly}"
+9ed5305d-814d-4e1f-9a96-74a4463ebfe2,Ross-George Restaurant,"7386 Castillo Village New Marissa, MN 02989",43.501520,40.510979,"{Mexican,Indian}",4.42,1383,9,"{Healthy,Top Rated,Fast Delivery}"
+55b6b2f7-c13d-43a4-8725-063ed360d6f6,"Davenport, Wolfe and Smith Restaurant","3422 Richardson Track Apt. 838 West Lisa, MI 02358",14.7173305,-142.254757,"{Indian,Mediterranean,Chinese}",3.25,279,85,"{Healthy,Budget Friendly,New}"
+d40f0943-c8f1-4099-b0bd-7d24a562c9d0,"Clark, Miles and Sharp Restaurant","7310 David River Suite 443 Port Mark, MD 55376",-69.604648,-46.126181,"{Italian,French}",3.21,247,155,"{Family Friendly,Popular}"
+fee85093-8813-4030-8522-fefaef1d25b6,Glover-Cox Restaurant,"82265 Vicki Manor Suite 056 Mckenzieton, NH 01298",-83.2808945,11.948067,"{Japanese,Mediterranean}",3.53,2246,47,"{Budget Friendly,New}"
+445b5996-836c-40b5-b194-072c3f66e018,Davis and Sons Restaurant,"2162 Rush Roads East Joshua, NE 30758",72.763297,-97.419809,{Mexican},3.68,3336,14,{Family Friendly}
+bde33c1a-ba96-485c-a0e6-628f7c410f44,"Miller, Williams and Bryant Restaurant",Unit 3795 Box 6574 DPO AP 61872,-60.0811475,-21.911832,"{Japanese,Italian}",3.67,2173,198,"{Budget Friendly,New}"
+b4b919df-3466-47b5-96c7-99875c927af4,Cook and Sons Restaurant,"174 Nichols Plaza Suite 635 Lake Brittany, VA 19886",87.5762335,-63.130270,"{Thai,Indian,Korean}",4.34,2639,21,"{Popular,Fast Delivery,Healthy}"
+67c2030a-b05e-44e4-a83d-93a9e53d05d8,Matthews-Beck Restaurant,"8870 Daniel Causeway Apt. 398 Jamestown, KS 40804",-77.249841,-144.441837,{American},3.89,2250,40,"{Family Friendly,Healthy,Budget Friendly}"
+f5324341-0092-4219-b07d-fa5f6e8a94dc,Kelly LLC Restaurant,Unit 9073 Box 7953 DPO AP 67599,89.4545615,-53.588147,"{Mediterranean,Indian,Chinese}",3.46,3306,147,"{Popular,Budget Friendly,New}"
+d6531c46-344a-4b00-82bf-b28cdd2ecf43,Johnson Inc Restaurant,"6589 Elizabeth Mews Suite 700 Johnsonport, OR 02427",45.961512,-82.769795,{Korean},4.55,1268,113,"{Fast Delivery,Budget Friendly}"
+817d6f6b-5578-4748-8028-3fc93f53ac37,Scott Inc Restaurant,"1672 Black Lodge Suite 096 New Brian, KS 61464",53.7069005,-57.316630,"{Mediterranean,Indian,Chinese}",4.8,4515,79,"{New,Fast Delivery}"
+9e93fd4e-9a09-46cd-9a60-65fe8815e611,"Buck, Haley and Calhoun Restaurant","26508 Liu Stravenue Suite 546 East Claudia, MA 30433",75.937474,-143.458550,{Korean},4.31,4046,31,"{Family Friendly,Fast Delivery}"
+26b0dbbc-a029-4dc3-bc7d-67a98780bd96,Ashley PLC Restaurant,"756 Amanda Coves Apt. 100 New Jonathantown, GA 32732",-24.0893055,0.398025,"{Korean,Italian}",4.0,4233,121,"{Family Friendly,Top Rated,Popular}"
+72be3c36-c24b-4e44-9921-26658f862da5,Ramirez-Williams Restaurant,"989 Steven Walk Jennifertown, IA 44517",-69.2767305,88.503998,{Mediterranean},3.06,4162,112,{Family Friendly}
+574fbb00-55ea-4c83-8da3-206188c9c81d,Anthony LLC Restaurant,"PSC 6731, Box 7593 APO AP 19211",-30.218247,22.677850,"{Thai,Mexican}",3.33,4043,143,{New}
+6d8fbce0-894f-4718-bda6-bdbfa9c176cd,Schneider-Krause Restaurant,"713 Myers Tunnel Karenshire, NJ 12710",-1.840655,-95.492544,"{Thai,French}",4.01,1758,50,"{Family Friendly,Fast Delivery}"
+34b0f70c-0d6c-4986-b5f8-d2d43cc08acc,Velez PLC Restaurant,"2623 Aaron Forest North Beverlyside, TX 38931",14.6578375,67.571035,"{Italian,Indian,Korean}",4.81,3352,186,{Fast Delivery}
+bfaeb053-f47c-4993-bca2-e172b7bef500,Kennedy Group Restaurant,"01936 Graham Locks Apt. 254 Jameston, NE 30864",11.039460,133.570791,"{Italian,Mediterranean,French}",4.88,4903,82,"{Budget Friendly,Top Rated}"
+1f5f92fa-33b5-4eaf-86d0-4f58d83e6704,Jones-Welch Restaurant,"709 Wood Dale East Eric, IN 88918",38.376048,104.394021,"{Thai,Mexican,Italian}",3.03,1874,168,"{Budget Friendly,New}"
+c1d387ae-9ea4-40eb-8e14-f3aab1fe292d,Salas PLC Restaurant,"14072 Jenkins Prairie Apt. 979 Thomasmouth, LA 34835",-87.7642325,175.805510,"{Japanese,Korean,Mexican}",4.14,372,4,"{Family Friendly,Popular,Budget Friendly}"
+bf8f8bcf-1ce6-452e-b0e7-2cc6c1032e3a,Holmes Ltd Restaurant,"000 Shaffer Road Suite 305 Amyland, OH 73650",84.3757935,80.493420,"{American,Mexican,Chinese}",3.44,3106,28,"{Family Friendly,Healthy,Budget Friendly}"
+24618617-5e81-4c20-821d-dd8ca67e1043,"Jacobs, Oneill and Rhodes Restaurant","43446 Martha Summit Apt. 568 Kennedystad, UT 24059",84.008430,39.284259,{American},4.42,2051,114,"{Healthy,Popular,New}"
+5f26c487-925d-4f51-95e2-0327e72340c8,"Collins, Martinez and Snyder Restaurant","996 Larry Roads Nicoleburgh, AZ 24184",33.3196985,-177.051116,{Indian},3.39,2827,43,"{Fast Delivery,Family Friendly}"
+120c9a34-1a89-407d-9817-4d5a94f73128,Nelson PLC Restaurant,"37835 Porter Flats South Connie, DE 22712",-39.147296,-11.973616,"{American,Mediterranean,Italian}",3.05,510,182,"{New,Top Rated}"
+68409388-27f9-4c16-9987-7f371741be68,Yoder-Williams Restaurant,"5152 Madeline Corners Apt. 181 Martinberg, NH 48911",36.845614,80.207309,{Thai},3.14,2352,61,"{Healthy,Family Friendly}"
+a5222264-149e-4a0c-a624-a802f89a2c61,"Smith, Lynch and Barrera Restaurant","902 Roman Mount Horneton, FL 84471",-85.582584,-92.415134,"{French,Italian,Chinese}",4.84,4676,92,"{Family Friendly,Popular}"
+b1a59dc1-8ff6-4f26-a221-c8a5b7c71400,Smith-Anderson Restaurant,"74962 Dorsey Lodge Jenniferfurt, MD 61203",-82.1559225,10.362541,"{Chinese,Italian,Mediterranean}",4.44,3371,187,"{Fast Delivery,Popular}"
+2306422a-c7de-4123-82e4-53f0e65680b4,"Flowers, Nunez and Martinez Restaurant","5531 Daniel Mews Shelbyborough, DC 45930",42.3986875,-168.987583,"{American,Mediterranean}",3.47,2665,164,"{Family Friendly,Popular}"
+0d559b95-f0ff-48f5-87bc-96a19e3c7076,"Wheeler, Johnson and Jones Restaurant","6875 Sherry Causeway West Jessicamouth, NV 94231",-16.812419,-68.602245,"{French,Indian,Italian}",4.0,813,75,{Fast Delivery}
+27045712-c4c3-412d-bae5-f85e8d34ff2c,Porter-Obrien Restaurant,"838 Tracie Terrace Suite 433 Sarahberg, MI 43686",22.818149,113.206938,"{Japanese,Indian}",4.66,2190,173,"{Popular,Fast Delivery,Family Friendly}"
+ea18e518-34df-4039-a8b0-afb76a8c0b6c,Grimes PLC Restaurant,"9899 Duane Key Suite 077 Douglasville, OK 02030",83.820890,-90.141627,"{Indian,Thai,Chinese}",3.34,565,156,"{Popular,Healthy,Top Rated}"
+caa96c5c-bb3c-4e69-a19c-9adc635f8357,Walters PLC Restaurant,"612 Holt Junctions Port Jillport, MT 25216",14.2374145,-85.080949,{Mediterranean},3.32,1947,107,{New}
+116a4dbd-81a3-4745-8381-9848d64c346b,Valdez Inc Restaurant,"5316 Kathy Course Apt. 093 Lake Elizabethborough, NV 97854",-59.313063,-158.149339,"{Italian,Thai}",3.96,1573,139,{Fast Delivery}
+daed8455-be42-4480-9758-ae14ad4ef268,Johnson-Lozano Restaurant,"40734 Lauren Ferry Port Lisa, ID 72591",58.387070,-49.076913,"{Korean,French,Thai}",4.72,578,47,{Healthy}
+3de49063-2703-4ed6-bbf9-0af6ce093529,Watkins Inc Restaurant,"081 Kelsey Extensions Port Amber, IN 49161",33.903853,169.222767,{American},4.63,55,92,{New}
+35f24e8f-c252-487c-bb4d-d05b51535c4b,Reynolds-Burns Restaurant,"474 Fuller Road Apt. 194 Lake Desireeshire, VT 56525",18.609071,-104.996942,"{Thai,Japanese,Mexican}",3.0,3247,28,"{Top Rated,Popular,Fast Delivery}"
+6636be56-56b4-40c7-bd44-3059bd85271a,Hernandez LLC Restaurant,"2752 Joel Trail Port Kimberlyburgh, HI 50763",-48.7888535,54.847539,"{Indian,Mexican}",4.9,3311,33,{Popular}
+0fc047a9-7a40-4927-aa26-c09c0d5bc733,"Pham, Hughes and Maynard Restaurant","730 Williams Overpass Apt. 537 Smithton, VA 96994",-71.471484,153.880217,{Mediterranean},4.1,2156,27,"{Popular,Family Friendly,Healthy}"
+34d5aa01-6a27-4b8a-b17b-ca05175d952a,Mckinney-Boyd Restaurant,"28053 Kathleen Pike Suite 896 Carlosland, KS 17729",66.481261,131.220628,"{Chinese,Italian,Indian}",3.2,1960,117,"{Fast Delivery,New}"
+e2fb1a4c-944d-404a-8e9e-fa987285ef92,Clements LLC Restaurant,"8927 Flores Circle East Marvin, AR 73787",9.6061995,-154.478223,{American},3.06,861,81,{Budget Friendly}
+b7b10bde-240e-4b33-b20c-231449deae02,Reilly and Sons Restaurant,Unit 6547 Box 6851 DPO AE 52543,-72.2905535,51.730411,{French},4.88,3002,72,"{Budget Friendly,Family Friendly}"
+a5049090-116e-44e5-b82a-612a9c91b2d3,Nguyen Ltd Restaurant,"494 Johnson Overpass Suite 702 Davidberg, RI 60745",-31.137144,106.559409,"{Korean,Italian,Mediterranean}",3.61,4172,143,{Budget Friendly}
+488c79ec-1450-4e01-ba6d-6a9159e8876e,Hall-Anderson Restaurant,"536 Morgan Square Lake Chase, HI 70180",14.2229595,115.761022,"{Korean,American,Thai}",3.47,3964,0,"{Budget Friendly,Family Friendly}"
+7f0058c5-ec14-435f-b50b-5e200e372580,"Holland, Steele and Santos Restaurant","07997 Steven Village Klinefurt, DE 78419",-55.6552685,-176.175331,"{Japanese,French,Thai}",3.49,2017,94,"{Family Friendly,Popular}"
+47ac437d-2e0f-480a-b2fb-8262f436cc6c,"Peterson, Kim and Patton Restaurant","63146 Katherine Row Suite 134 Kingberg, ND 06711",-83.913360,147.696596,"{Chinese,Japanese}",4.25,2230,149,{New}
+2be0524b-f53d-48ef-9c30-21e50a55544e,Wells LLC Restaurant,"35721 Stephanie Trail Connorfurt, NV 42089",-52.7277285,12.013543,"{Indian,Thai,Japanese}",3.95,3450,29,{Healthy}
+5eb51953-75fd-43ca-b3db-141bdccb3889,"Long, Hudson and Duncan Restaurant","91322 Mark Club Hayesburgh, NM 83601",41.070963,54.107907,"{Thai,Indian}",3.33,4726,98,"{Popular,Top Rated,Budget Friendly}"
+6853c7ee-833a-402d-b12d-5dbffa5d3b00,"Mcdonald, Figueroa and Hanson Restaurant","2118 Snyder Via Carlaville, TX 04511",-11.953955,10.831934,"{Chinese,Mediterranean,Indian}",3.81,4844,102,"{Fast Delivery,Budget Friendly,Top Rated}"
+a9b415c9-f47c-4696-8700-8a5ae582e6bd,Roberts and Sons Restaurant,"PSC 0884, Box 9265 APO AP 24665",-38.5709555,-23.927815,"{Thai,Mexican}",4.66,1833,99,{Top Rated}
+08f3862a-b6f8-4e50-8ce0-b5642cf09466,Rivera LLC Restaurant,"0843 Adams Hollow Johnchester, NH 82895",-1.4362315,114.156597,"{Chinese,Mediterranean,Mexican}",4.27,1697,45,"{Healthy,Fast Delivery}"
+656baa65-3456-4ef3-8f5e-db5052c380b5,"Miller, Rios and Bird Restaurant","1000 Garcia Overpass North Bradleyfurt, OK 63549",-0.4068045,-25.980172,"{American,Thai}",4.29,4063,146,"{Budget Friendly,Top Rated,Healthy}"
+c92aed07-a723-4e2b-96fa-9797d77f9f62,Larson PLC Restaurant,"09310 Lisa Well New Lori, KS 13774",-32.7231385,35.410932,"{Mexican,Thai,Mediterranean}",3.28,3684,124,{New}
+30124725-9f11-4c03-93f1-a9e80a87988b,"Carter, Meyers and Jordan Restaurant","139 Jacob Radial Apt. 635 West Amberberg, WY 50685",-52.5013965,-163.674252,"{French,Thai,Chinese}",4.98,1785,127,"{Popular,Top Rated,Healthy}"
+2faf5b19-51f8-4b9d-b13d-8fac11673010,"Morris, Tucker and Stone Restaurant","062 Sarah Views East Micheleborough, IN 13646",-26.870412,-103.305175,{Indian},4.45,1229,147,"{Healthy,Top Rated,Budget Friendly}"
+379da7a2-a5c7-4c4e-a6d8-212ca1cc5f4b,Macdonald and Sons Restaurant,"6720 Kenneth Motorway Theresatown, WY 98654",57.936693,129.400760,{Mediterranean},3.98,3455,10,"{Fast Delivery,Popular}"
+36e2f5fb-aa33-4d9d-9a90-619af5780955,Jones Inc Restaurant,"72032 Angela Skyway Apt. 036 Allisonfort, MD 36039",-74.7195195,137.536474,"{Mexican,Italian,Chinese}",3.54,4374,167,{Popular}
+d133795e-0843-4a6f-9518-089ab1cb7971,Buck Inc Restaurant,"50833 Rangel Mews Suite 600 New Tiffany, IL 19358",79.7957425,-80.980153,{American},3.85,4887,27,"{Healthy,New,Fast Delivery}"
+51e2d355-5542-4eb3-b2d1-4bfc8de52305,Patterson Group Restaurant,"77188 Angela Bridge South Jesus, NM 65603",-62.113185,-50.936133,"{Thai,Mexican}",3.15,3907,40,"{Popular,Family Friendly}"
+5475a450-7b53-40e4-b0dd-8021d25c73c1,Sexton PLC Restaurant,"PSC 3921, Box 7413 APO AE 86418",43.5065025,139.195302,{Korean},4.96,3572,8,"{Fast Delivery,Healthy}"
+bbb535d4-1e55-46af-93ff-052e85aefd28,"Wade, George and Davis Restaurant",Unit 7866 Box 0108 DPO AP 61106,54.777488,113.618727,"{Mexican,Japanese}",3.78,4867,114,{Top Rated}
+d86d6a63-218b-498e-8a54-2d733fde3a40,Bishop-Hanna Restaurant,"351 Walker Manor Suite 489 Richborough, VA 59046",-62.148338,-6.595687,"{Chinese,Italian,Thai}",3.32,2242,170,{Budget Friendly}
+f7b4f3a2-ed63-443f-ae49-5548b699e698,Bailey Inc Restaurant,"9924 Brittany Drives Suite 052 Morganbury, RI 17130",-54.699384,-121.407177,"{Mediterranean,American}",3.96,3322,176,"{Family Friendly,New}"
+7dd4fb9e-4975-49fa-905a-8d9cfc08c3d6,Sheppard-Leon Restaurant,"9222 Taylor Mount Apt. 654 Conwayshire, NY 30067",-38.969439,-164.176959,"{American,Thai,Japanese}",4.47,4773,135,"{Family Friendly,Top Rated,Budget Friendly}"
+89831fef-abec-4643-981a-f9bc90fa46c4,Guerra-Medina Restaurant,"81532 Schneider Shoals Suite 386 South Jesuschester, NJ 22565",-36.208773,-169.026332,"{Italian,French}",3.43,1954,70,{Healthy}
+ba92466f-28e3-45e4-bee9-345a9747e7bb,Lane and Sons Restaurant,"02757 Scott Mission Apt. 938 Hughesborough, IN 19043",64.259253,93.284555,{American},3.98,3307,41,"{Top Rated,Healthy,Fast Delivery}"
+dfed62fd-e34c-4b9e-a736-1ce8a9d276cc,Edwards Group Restaurant,"822 Rodriguez Summit Apt. 955 Lake Rachelfort, ID 88625",86.5365225,-34.419461,{Italian},3.12,2121,26,{New}
+df9cd265-af3a-4d25-8d54-c9b5c201ba5a,"Davis, Sanchez and Macdonald Restaurant","418 Paige Park Suite 528 Jeffreyland, ND 60147",45.704773,-175.050307,{Italian},3.9,2723,58,{Fast Delivery}
+a175744f-217f-43d4-bd27-998e571101a7,"Mccarthy, Ford and Sawyer Restaurant",Unit 7402 Box 2474 DPO AP 72841,-8.959867,-149.934419,"{Thai,French}",3.83,2504,175,"{Budget Friendly,Top Rated,New}"
+50f52079-02a3-497c-98eb-f6143779d273,Hernandez-Chang Restaurant,"17889 Johnson Shores Apt. 482 North Brentfort, ND 02133",-56.1158805,126.056131,"{French,Indian}",4.42,4730,155,"{New,Popular}"
+1546c067-f7b5-4f9f-8e50-55b89601fb5a,Russell Inc Restaurant,"088 Kristy Vista Suite 256 Douglasshire, NV 57206",-42.3097135,83.308557,"{Korean,American}",3.11,754,153,"{Fast Delivery,Top Rated}"
+aedb7552-c04a-4733-aad5-d36a72524a9b,Morgan and Sons Restaurant,"6033 Pena Mill Powersview, RI 05552",-47.548540,31.217811,{Thai},4.26,2826,69,"{New,Healthy}"
+355f6d76-2c11-4a39-a4ad-4361bb375f23,King LLC Restaurant,"916 Contreras Wells Apt. 345 South Pennyton, LA 28401",62.0818425,-103.924711,"{Japanese,Thai}",4.25,963,107,"{Top Rated,Healthy,Popular}"
+da9666ea-72be-4c62-9d69-76d4849e7de3,"Myers, Carroll and Lewis Restaurant","312 David Vista Suite 322 Juanview, ID 64939",40.3895565,101.050983,"{Thai,Japanese}",4.47,3394,55,"{New,Healthy}"
+196822dd-a78c-46c8-97a8-64cc89ef9fc7,Webb Inc Restaurant,"829 Kimberly Alley Suite 865 Carpenterbury, SD 96574",-61.731962,-169.794202,"{Chinese,Italian}",4.59,904,64,"{Healthy,Family Friendly,Top Rated}"
+cc0ada79-6d54-4600-8330-de6437bcee19,Thomas-Barrera Restaurant,Unit 4260 Box 4920 DPO AA 75297,19.663249,-174.678479,{Indian},3.56,1936,121,{New}
+9f7fd4e7-b8f8-485a-a7de-110270475305,Frye Ltd Restaurant,"087 Cox Spurs Apt. 227 Douglasfurt, TX 98692",-69.343700,-159.381063,"{Japanese,American,Chinese}",4.93,1288,95,"{Family Friendly,Healthy,Budget Friendly}"
+37ed17f6-765a-46a5-9d78-91db097817f5,Swanson-Mcfarland Restaurant,"322 Williams Villages New Joshua, NV 30319",54.996503,-44.201980,{Mediterranean},4.14,1656,6,"{Budget Friendly,Fast Delivery}"
+7d3e0975-0b1c-433f-b4e8-afda4170873f,Shaffer-Parker Restaurant,"772 Graham Mill Apt. 987 Douglasburgh, MS 67750",-24.5814285,177.707976,"{Korean,Japanese}",4.05,2314,27,{New}
+81645c1b-3600-4e49-a4d7-e2ba22a9514f,Fox-Anderson Restaurant,"9578 Caitlin Shores South Mackenzie, SC 93034",27.7282685,46.098523,"{French,Indian}",3.65,3282,79,{Family Friendly}
+a0f3cdd8-c69d-406e-bbd4-f91d45e39bb3,"Perez, Wilson and Boyle Restaurant","434 Rogers Land Apt. 181 Port Stacey, AZ 89758",-45.753390,167.614634,{Thai},3.75,474,26,"{New,Fast Delivery}"
+1abacd53-eded-4084-8e99-3e32f6fd66e0,"Love, Cervantes and Tyler Restaurant","1377 Javier Lodge Suite 437 Deniseberg, CT 18222",-61.590694,-46.887934,"{American,Thai,Indian}",3.35,2973,10,{Top Rated}
+45bdba9f-fe99-472b-98a7-2ec4b631ab8f,Nelson Inc Restaurant,"05014 Gregory Park Apt. 482 Port Ashleybury, ID 75247",-19.653362,-77.367668,{American},3.12,4654,195,{Popular}
+cde778c1-5bb3-4cc2-8790-6036836dca4b,"Brennan, Estrada and Freeman Restaurant","PSC 5691, Box 8495 APO AP 56461",-32.5120965,16.946666,"{Japanese,Indian}",3.8,4222,46,"{Top Rated,Family Friendly}"
+050e6d2e-cf76-4a00-bff2-b221114f2b31,Jackson-Nguyen Restaurant,Unit 4696 Box 1711 DPO AE 03699,83.1445125,-100.580724,"{Mexican,Indian}",3.26,4199,41,"{Popular,Healthy}"
+933ef3bc-d584-4d23-984e-3fe4eb518b84,Yates-Hernandez Restaurant,"40754 Douglas River Port Heather, MI 54616",87.814549,-133.896427,"{American,Mexican,Korean}",3.25,2061,121,"{Budget Friendly,Popular}"
+3a23fa06-bf12-4ef1-8bd0-56d68d860b0b,Hartman-Patterson Restaurant,"50519 Marcus Corner Apt. 279 Mitchellview, OR 76655",73.757079,-14.620755,"{Mexican,Chinese}",3.02,348,181,"{Top Rated,Fast Delivery,Budget Friendly}"
+2206316c-db71-472b-82eb-c0fd7f3f90ab,Davis-Fields Restaurant,"37770 Adam Cape Apt. 959 East Valeriemouth, MO 96017",48.727300,76.813494,"{Indian,Mediterranean}",3.62,3063,104,"{New,Budget Friendly,Healthy}"
+d60382dd-de21-47ea-a292-b4491df89390,Franco-Fernandez Restaurant,"4624 Newman Views Port Lucas, MD 18430",-17.228021,147.831078,"{Mexican,Chinese}",3.43,3941,189,"{Healthy,Fast Delivery}"
+db28652e-0982-4627-998e-ea854b2632d7,"Obrien, Adams and Diaz Restaurant","7730 Ali Branch Suite 738 South Katie, IN 68580",67.325765,53.447562,"{Japanese,French}",4.55,4011,178,"{New,Fast Delivery}"
+80abc716-b3d8-41df-83cd-4e185bb3ebe0,Rich PLC Restaurant,"765 Graves Tunnel Cathymouth, SD 66786",-70.7951475,-169.053320,"{Thai,Indian}",3.51,1032,77,"{Family Friendly,Healthy}"
+eeb7f382-013c-4f33-847f-367607b84386,Payne-Escobar Restaurant,"621 Duffy Roads New Crystal, TX 30345",-37.693873,-84.503233,"{Chinese,Italian}",4.45,684,26,{New}
+90c59e71-ceab-41bb-a753-b236adf3db02,Long-Haynes Restaurant,"5233 Johnson Rapid Dustinmouth, SC 38823",53.176943,-2.776771,"{French,Japanese}",4.69,3940,158,"{New,Healthy,Top Rated}"
+35f4c8d8-601b-45e6-beca-8643659a9186,"Brown, Fuentes and Lewis Restaurant","565 Joseph Place Terrishire, OK 54351",-39.428983,-31.385164,"{Korean,American,Mediterranean}",3.5,1662,47,{New}
+929dc76c-80e4-4470-8db6-170d5fda49b7,"Hamilton, Barnett and Jones Restaurant","00786 John Shore Jasonport, IL 35545",-38.4174875,100.254059,"{Mediterranean,Chinese}",3.05,1314,196,"{Family Friendly,Top Rated}"
+b154677c-1d05-4cb4-b023-205400398340,"King, Allen and Brown Restaurant","3864 Dana Plains Apt. 536 Port Jenniferview, MS 79461",-0.052896,-113.545655,{Italian},4.62,2954,63,"{Fast Delivery,Top Rated,Budget Friendly}"
+ea779e91-b059-4758-9083-7afcf137c511,Williams-Anderson Restaurant,"1995 Wells Haven Apt. 671 Cynthiaside, OR 65640",64.462428,75.133383,{Indian},3.08,3310,56,"{Fast Delivery,New,Popular}"
+6a10be05-64d6-4a09-9d64-159478813256,Wall-Adams Restaurant,"525 Anthony Stream Sophiaport, DE 14109",-17.2885565,-77.555553,"{Korean,American,Mediterranean}",4.35,4443,200,{New}
+486c8c69-89f8-4a98-9661-531388607799,"Anderson, Brown and Todd Restaurant","79091 Robert Expressway Suite 323 Dunnberg, AK 02752",71.0732915,169.637045,"{Italian,American,Thai}",4.98,868,20,"{Budget Friendly,Family Friendly,New}"
+ed435328-8889-44e2-8597-c36e06e2d3cc,Hicks-Mora Restaurant,Unit 6223 Box 0429 DPO AE 20029,-89.830058,74.485074,"{American,Thai,Italian}",3.54,2936,28,"{New,Top Rated,Fast Delivery}"
+b4d60ce8-008b-4037-9dbc-427ae9430b84,Ellis-Davies Restaurant,"12240 Renee Meadow Port Daisychester, AZ 27614",0.4228155,-42.955616,"{Japanese,Indian,French}",4.35,3276,97,"{Budget Friendly,Fast Delivery,New}"
+e3380216-55e0-44c7-a9db-451453c61720,Wells-Ross Restaurant,"6510 Gonzalez Spur Apt. 343 Cynthiastad, AL 33038",68.508334,20.975869,{Chinese},4.4,2039,129,"{Popular,Healthy}"
+2d2367b2-4693-4118-bbdb-9076c2c97713,"Jackson, James and Smith Restaurant","5195 Boyer Ranch Apt. 257 Lake Laura, ID 01599",10.2070905,20.306729,"{Thai,Mexican}",4.51,467,34,"{Healthy,Budget Friendly}"
+d9028abf-d4b1-4623-b3d3-c7348627ce31,Johnson-Case Restaurant,"58134 Cameron Lake Suite 255 North Lauren, HI 45956",-59.2394775,-142.502497,"{French,American,Mediterranean}",3.19,3057,117,"{Family Friendly,New,Healthy}"
+1c86b4a0-10ec-409b-b632-0b604c91317c,"Ward, Smith and May Restaurant","69817 Vega Courts South Carlaburgh, MO 58275",-36.5648305,169.439446,{Thai},4.64,353,100,{Fast Delivery}
+aa97bba2-c000-45ee-b07c-b94bd546c16b,Sanchez LLC Restaurant,"836 Odonnell Parks Suite 467 Marieborough, AZ 37536",-4.5370965,178.356480,"{Italian,Chinese}",3.99,4486,47,"{Popular,Healthy,Fast Delivery}"
+17b7d813-9cbc-4e9b-94b2-4bbb8bb63bed,Ingram Ltd Restaurant,"64567 Hall Field Apt. 862 Lake Heather, WI 60137",-38.1849385,47.925633,{Italian},4.34,1233,198,"{Fast Delivery,Family Friendly}"
+c01c0f0a-13d6-4a56-af04-f72aa773c111,"Coleman, White and Carpenter Restaurant","2080 White Curve Joeburgh, MS 61090",-41.2378045,-43.619194,"{Japanese,Korean}",4.1,4056,83,{Healthy}
+1ec9fa99-26b4-4681-a991-82efc44ada56,"Pacheco, Rhodes and Farmer Restaurant","920 Martin Fall Lake Thomas, OR 95636",8.8533275,147.539392,{Thai},3.7,4432,78,"{New,Top Rated,Popular}"
+6f30b22d-4575-4f41-b062-c54cd081b9b7,Smith-Smith Restaurant,"13948 Sarah Mission Suite 274 East Eric, RI 74964",71.976222,5.650205,"{Indian,Chinese}",3.74,861,91,"{New,Healthy}"
+1ccc4062-f049-4efb-84bf-5b80cb722185,"Nguyen, Howard and Kirby Restaurant","47561 Caldwell Branch Apt. 028 Valerieburgh, ID 24293",-17.2346495,153.576991,"{Italian,Chinese,Mediterranean}",3.1,305,178,"{Fast Delivery,Popular}"
+509aa765-6aaa-4f30-833d-758ae69a9ff5,Brown-Harris Restaurant,"40567 Elizabeth Bypass New Christineside, TN 78270",1.081416,161.417976,"{Chinese,Korean}",4.34,3093,111,"{Healthy,Fast Delivery,New}"
+acd44134-24e0-4390-a563-c96d96ce3440,Cummings-Johns Restaurant,"403 Butler Lock Suite 862 West Dennis, KS 63211",38.4016165,-99.514519,{Indian},4.78,616,18,"{Budget Friendly,New,Family Friendly}"
+153d29d8-ea91-46c7-90fe-3b3afde12606,"Richardson, Coleman and Castillo Restaurant","1486 Justin Meadows Suite 833 Natashachester, ME 15116",81.419224,114.033367,"{Italian,French}",4.54,2976,90,"{Fast Delivery,Family Friendly}"
+b800d17e-324a-489e-8eeb-7c4edd5fea06,"Brady, Gregory and Jensen Restaurant","6325 Gabrielle Mountains Apt. 226 Jamesborough, DE 08907",54.821899,86.851516,"{French,Thai}",4.9,2218,185,"{Budget Friendly,Top Rated}"
+d4f95aa4-d3cb-4c8f-9fa0-b8820825f874,"Cortez, Moody and Miller Restaurant",USCGC Banks FPO AP 07792,69.733142,-107.274227,"{Italian,Indian}",3.61,1790,96,"{Healthy,Top Rated}"
+8db096c8-4179-4d92-a2c6-dbea74505782,"Thompson, Lopez and Gonzalez Restaurant","557 Kelly Pine Apt. 489 Meganburgh, MO 22506",68.295995,-60.372478,{Japanese},3.26,680,140,"{Top Rated,Healthy}"
+da33c532-5291-418d-81f7-e9b6faadf3ba,Herrera-Johnson Restaurant,"9496 Patricia Flat Apt. 562 Lake Samuel, MN 33709",57.6355135,78.568031,"{Italian,Thai,Mediterranean}",3.35,4855,150,"{Healthy,Popular}"
+dab77bb4-9163-4c3c-862e-834472d621ef,Nelson Ltd Restaurant,"98151 Ochoa Place Thompsonside, KY 03656",65.838520,167.885098,"{American,Korean,French}",4.41,2239,95,"{Healthy,Top Rated}"
+29a5b495-2941-43ac-86dc-abe2fa91f649,Mack Inc Restaurant,"750 Jennifer Ranch Erikamouth, WI 82898",-55.8880115,3.500372,{Thai},3.82,454,59,"{Popular,Budget Friendly}"
+6ec42135-363e-42d2-92a6-b3d33e4c15bc,Griffin LLC Restaurant,"PSC 3278, Box 3884 APO AE 94587",28.968426,-105.835719,"{Chinese,Korean,Thai}",3.12,1056,15,{New}
+6f81489a-e747-446d-9e08-591e6cbf5164,"Fox, Keller and Leach Restaurant","7358 Patterson Island Suite 284 South Matthewfort, CA 22119",-89.722559,77.892720,"{Italian,Mexican,Korean}",3.5,2456,31,"{Fast Delivery,Family Friendly}"
+d433bf10-8122-4df5-843b-9f745be70579,Oconnell-Hickman Restaurant,"06059 Katherine Ford Suite 772 South Hannahchester, OH 87980",79.235227,173.419338,{Mexican},4.29,4761,87,{Family Friendly}
+59ebbb49-6c29-4680-9245-6984c7f14492,Lynch and Sons Restaurant,"22438 Hammond Walk Reidfurt, MT 26939",58.2912335,168.750212,{French},4.94,2470,117,"{Healthy,New}"
+6434fc72-6041-44f7-9b59-cc5dc55f5c5c,Jimenez PLC Restaurant,"588 Kennedy Parkways Port Judy, TN 24875",-52.8356615,131.924855,"{Mediterranean,American,Thai}",3.02,1858,172,{New}
+a5e396a1-98a2-4caf-9304-84c2eb66238e,Andrews-Long Restaurant,"01851 Katelyn Fields Suite 232 North Gloria, WI 43971",-81.327225,33.184196,{Mexican},3.88,1369,153,{Top Rated}
+cb21d2cc-c0db-43fc-8fc5-350a24ce181c,"Wood, Blevins and Bailey Restaurant","65755 Cody Spring Apt. 073 South Daniellemouth, MI 09339",79.9016055,-114.621737,"{Mexican,Korean,Indian}",4.9,14,50,"{Popular,Top Rated}"
+aea21711-3ea8-4cc7-a4ec-2f37d72474a2,Coleman-Woods Restaurant,"118 Gray Ways Apt. 384 Michellemouth, CT 35120",-66.1182835,130.213917,"{French,American,Italian}",4.06,1018,5,"{Budget Friendly,New}"
+93783d01-1200-46a5-b057-fede6504deca,Pierce Inc Restaurant,"40461 Bryant Drive Julieside, IL 75816",3.377749,-81.094818,"{Italian,Indian}",4.21,1818,52,"{Family Friendly,Budget Friendly,Healthy}"
+367c32f3-48ee-465f-b872-79287459b05b,Santiago Group Restaurant,"8871 James Pine East Laurie, IA 25393",71.290066,144.545144,"{Thai,American,Mexican}",4.89,958,22,{Popular}
+951cd645-c92b-4703-8ea1-63e0dcb29f06,Thompson-Santiago Restaurant,Unit 3870 Box 7802 DPO AP 22968,22.555899,-63.078343,"{American,Chinese}",3.57,1723,149,"{Top Rated,Budget Friendly,Family Friendly}"
+1f827a09-c0bd-408b-8bf8-2c3f3b5f3deb,Martinez Group Restaurant,"8212 Victoria Junctions Suite 594 Lake Lisa, MD 75274",33.0259855,28.206250,"{Mexican,Italian,Chinese}",3.67,2613,77,"{Top Rated,Healthy,Fast Delivery}"
+8c224e05-3918-48f6-9f68-4dddb0fc1855,"Myers, Lopez and Flores Restaurant","435 Gregory View Gonzalezville, TN 06836",21.5315905,42.332986,{Mediterranean},4.52,4973,127,"{Fast Delivery,Top Rated}"
+de94531a-74b3-4b22-8906-00f04b2d04f7,"Garcia, Payne and Snow Restaurant","026 Andrew Rapids Suite 333 East Benjamin, AR 80409",-30.371977,26.871455,"{American,French}",4.61,3467,173,"{Family Friendly,Top Rated,Popular}"
+6ed98c2e-4cd5-4064-bafa-8ed393a00945,Cohen LLC Restaurant,"16494 Steven Meadow Suite 118 South Lisa, WI 32470",-46.1221565,-83.951550,{Mediterranean},3.45,2278,2,{Fast Delivery}
+d3d586b1-5cb3-4cc0-90c4-0fc6ba7e1ff7,May Inc Restaurant,"815 Schmidt Island Joeton, FL 22029",-86.203197,-137.033823,{Korean},4.98,3482,17,{Fast Delivery}
+a07a79a2-897f-42d5-a292-5af051e438d1,Castillo and Sons Restaurant,"612 Webb Manors Apt. 493 New Brandonborough, NE 08959",-7.7631795,167.851166,"{Mexican,Mediterranean,French}",4.64,717,163,{Healthy}
+d83c7095-1f3d-4312-a828-1f99df9dc5fc,Brown and Sons Restaurant,"11483 Holland Mews Apt. 400 Chadberg, MI 42128",32.3739445,-126.387675,{Italian},3.84,2290,138,"{Family Friendly,Budget Friendly,New}"
+d4976f0e-9172-4bb7-83dc-707ee17b07cc,"Martinez, Lamb and Morrow Restaurant","1948 Anderson Port Boydfort, ME 90076",-32.222798,150.092916,"{Korean,Japanese,French}",4.83,1332,75,{Budget Friendly}
+d428f3b3-c4e9-49bd-a17a-df91abe0f658,"Moses, Waters and Reyes Restaurant","005 Kristy Point Apt. 496 Jacquelineberg, OH 40525",76.067762,26.381164,"{French,Mediterranean,Mexican}",3.11,219,173,"{Fast Delivery,Top Rated,Popular}"
+430081e0-4198-4c94-9091-d853ca2a8d1e,Bass Group Restaurant,"22392 Douglas Lodge Apt. 272 Teresastad, NV 29409",-46.396321,171.861726,"{Japanese,Mexican,Mediterranean}",3.84,4211,95,{Fast Delivery}
+c543d277-ad8c-4596-b42e-fcb4114629ec,Walker and Sons Restaurant,"58668 Cindy Summit Suite 052 Tylertown, MO 56847",-40.1093135,-74.596475,{Japanese},3.47,1372,37,"{Top Rated,Fast Delivery,Family Friendly}"
+b0bf1af9-651b-47f7-bc08-9253206fcfce,"Cook, Dixon and Johnson Restaurant","714 Robin Ferry New Mark, WY 14824",-29.978857,65.012809,"{American,Mexican,Italian}",3.18,1181,137,{New}
+d2bfeb9e-6b35-4977-ba2f-cd3febc317e6,"Hernandez, Young and Davis Restaurant","599 John Square East Raymond, MD 44663",-6.0484505,130.002541,{French},4.59,1727,129,"{Budget Friendly,Popular}"
+2b6f4194-c7c9-4626-b2ad-6fbfeaff74d9,Thomas-Thomas Restaurant,"065 Hawkins Knolls East Markhaven, MO 06426",33.758998,-132.484934,"{American,French}",3.59,4772,56,{Fast Delivery}
+4671b822-286b-4c00-afba-325086bca0cf,Banks and Sons Restaurant,"44694 Mcdonald Villages West Patriciaberg, KS 77593",-40.950596,-0.827009,"{French,Mexican,Chinese}",4.99,3536,28,"{Top Rated,Family Friendly,New}"
+7772ed0d-3893-4382-b83c-d7b54bf3a97c,Morris Group Restaurant,"64061 Amanda Run Apt. 102 Port Matthewberg, CA 22028",-46.537668,15.919393,"{Mediterranean,Mexican}",4.61,4378,145,"{New,Healthy,Top Rated}"
+df48fb35-10e2-4ba6-86d8-395627c8ee7a,Huffman PLC Restaurant,"433 Aguilar Trafficway Rodriguezmouth, IA 37580",-5.691463,-163.031254,"{American,Thai}",3.78,3212,20,"{Fast Delivery,Budget Friendly}"
+19d135c0-4f58-4df7-8db5-05f055a69c57,Montgomery-Ford Restaurant,"80870 Woodard Turnpike New William, DC 89907",-79.7006705,111.707652,"{American,Mediterranean}",3.12,4714,75,"{New,Top Rated}"
+20159ec8-6a18-4364-96cf-4bd0fdd21e90,Fox Inc Restaurant,"60835 Thomas Rapid Haleport, OR 65670",52.639931,-45.476039,{Indian},3.45,3930,193,"{Popular,Top Rated}"
+e6d08bd6-8734-4e42-a37c-d47d3106ac2d,Kerr Group Restaurant,"PSC 9069, Box 2057 APO AA 87943",-55.1358655,-79.448755,"{Italian,Mexican}",3.36,3484,177,"{Family Friendly,Top Rated,New}"
+8ee43831-f9e0-4db2-b6be-e6d49c4edb99,"Francis, Oconnell and Schmidt Restaurant","1371 Wright View Suite 825 Lake Keith, OH 01338",-76.113476,87.084132,"{Indian,Thai}",3.46,2438,168,"{Budget Friendly,Popular}"
+4fa3a78e-c8c0-4d58-9c1e-16268b9ad7a8,Cruz Group Restaurant,"53353 Black Parks Apt. 734 Jenniferview, HI 01373",6.6798415,136.839977,"{Korean,Mediterranean}",3.63,2877,34,"{Popular,New}"
+78c611a5-a352-4ce8-9582-08a2235d6057,Castaneda-Long Restaurant,"1166 Kristen Motorway Apt. 774 Kirkbury, WY 63213",64.1478145,-30.384178,{American},3.25,4715,65,{New}
+92c00d3a-d6da-41c7-8fd1-618ff4102633,Roach-Curry Restaurant,"3206 Patrick Ferry Suite 250 Millerborough, MN 75851",28.3651585,-60.481104,"{Indian,Italian}",4.76,1776,196,"{New,Family Friendly,Top Rated}"
+88a785db-2846-4415-a565-59744446c923,Thomas Inc Restaurant,"4441 Rodriguez Rapids Apt. 816 Markfort, MD 20805",14.417507,-17.806353,"{Mexican,French,Mediterranean}",3.57,4041,174,"{New,Budget Friendly,Family Friendly}"
+8b0dd1a7-26a8-417e-ae72-706815d64e55,Ellis Inc Restaurant,"87881 Allen Glens Apt. 367 Bautistaport, OR 13890",-3.3822865,174.146907,"{French,Italian}",3.8,3199,92,{Top Rated}
+4b1a020e-cc73-4d68-95a7-84ed5ba61012,Vargas-Rice Restaurant,"91005 Russell Turnpike Suite 985 New Michaelville, GA 98797",-28.755138,84.984181,"{Chinese,French,Mediterranean}",4.2,1001,39,{Healthy}
+ca8222c8-8abd-4155-8bf0-5ddfb854e269,Mcguire LLC Restaurant,"2330 Richard Plaza Jasonside, UT 06923",-51.6388545,141.441276,{American},4.04,251,9,"{Fast Delivery,New}"
+409e1689-56b3-460d-ae07-96824f5c1756,"Duncan, Diaz and Olson Restaurant","59395 Tommy Camp Jerrymouth, KY 74834",86.7601825,64.876378,"{Mexican,Mediterranean,Japanese}",3.07,55,59,"{Top Rated,Budget Friendly,Healthy}"
+aa6741a8-0322-4807-a7b1-63660099af1f,"Andersen, Parker and Miller Restaurant","4286 Katrina Mission Gallagherborough, GA 27252",-43.038954,-81.380324,"{American,Chinese,Indian}",4.47,1986,136,"{Top Rated,New,Budget Friendly}"
+fae2337b-8f24-4e82-9797-749a1d9b6639,Jones and Sons Restaurant,"41301 Brady Highway Suite 611 Bushport, FL 88224",-47.664472,59.595274,"{Indian,Italian}",3.21,46,20,"{Popular,Fast Delivery}"
+cc4d5326-2177-43d7-9dc0-3469b1697905,Green PLC Restaurant,"428 Morgan Lock Apt. 758 Jamesview, LA 68258",48.7320085,65.872745,{Korean},3.97,26,18,{New}
+5e52d9b7-4f7d-4d3a-838e-787c8743e9cc,"Fitzgerald, Ward and Moore Restaurant","092 Reed Squares West Shawnside, OR 62976",-37.6422525,83.047898,"{Chinese,Korean,Mexican}",4.63,158,9,"{Healthy,Popular}"
+aab6ebbe-5b15-492e-989a-319ad2631c3a,Walsh-Doyle Restaurant,"33955 Rebecca Roads New Michellemouth, AK 95964",32.7823255,7.260656,{Indian},4.76,281,122,"{Fast Delivery,Healthy}"
+c632b491-1190-4112-9259-41245ec51385,Howard LLC Restaurant,"280 Brown Camp Apt. 816 Danielletown, LA 32156",-78.6740245,-7.481714,"{Mexican,Italian}",3.37,2862,115,{Healthy}
+f94b3db0-daeb-40dc-b542-0e75ba27ab6a,Carlson and Sons Restaurant,"66128 Amanda Heights North Karahaven, NE 65175",-56.019330,117.492077,"{Italian,Thai}",4.0,3756,8,{Healthy}
+4e68c89d-509d-4f9c-a17d-4fd1e989048d,"Torres, Guerrero and Crawford Restaurant",USNV Moreno FPO AE 29700,40.076548,116.360789,"{Japanese,Thai,American}",4.02,4410,61,"{Fast Delivery,Budget Friendly,Popular}"
+6ad0dd28-12d3-41bd-aa20-80317047cf98,Bowers-Johnson Restaurant,"5099 Miller Tunnel Brendanside, IL 37337",46.5889585,154.225144,"{French,Korean}",3.83,4096,173,"{Top Rated,Fast Delivery}"
+d8e43239-1f63-495d-97bd-0f4dc4d50bf7,Miller-Ford Restaurant,"451 Koch Groves Hunterborough, NV 66620",70.474605,-106.002552,"{Mexican,Italian}",3.78,3824,96,{Budget Friendly}
+caaedc35-7e35-4463-b92a-3bb24203a297,Mcbride LLC Restaurant,"98232 Tammy Harbor Suite 229 Munozview, MT 36993",6.214631,76.968511,{Mediterranean},3.59,611,5,"{Family Friendly,Popular}"
+f817c22e-517a-46d2-bdd4-aea453426c17,"Dennis, Trujillo and Whitaker Restaurant","422 Robert Place Suite 178 Michaelbury, MT 41777",-53.780834,149.847565,"{French,Japanese}",4.39,3735,189,"{Healthy,Top Rated,New}"
+d5181f09-61ba-41e3-8a15-cf235b024467,Douglas PLC Restaurant,"735 Megan Throughway West Amy, VA 87496",55.2481615,-161.732903,"{Korean,Mexican,Chinese}",3.65,1540,89,"{Fast Delivery,Healthy,Budget Friendly}"
+23934267-bb7e-4082-9dfb-ce4f6bf984d9,Norris Group Restaurant,"95420 Nelson Lights South Annport, SD 43141",-56.958832,-90.929339,{Japanese},3.28,3749,96,{New}
+c806511f-208b-41ab-bdbc-92d7df50c368,Johnson-Johnston Restaurant,"959 Phillips Ridges New Shane, NJ 02667",7.1368355,101.234578,"{Thai,French,Indian}",3.25,627,159,"{New,Popular}"
+ddeaa966-2364-4819-b70a-93b5a7b0f88f,"Nguyen, Harris and Bradley Restaurant","87713 Kenneth Crescent Tiffanyhaven, IN 49938",-41.7461215,-60.534888,"{Mediterranean,Korean,Italian}",3.21,340,6,"{Popular,Budget Friendly,Healthy}"
+882ff038-394d-4461-b5d3-5a0f5164b89c,Torres-Thomas Restaurant,"0575 Kathy Expressway Apt. 822 Matthewmouth, NM 25006",56.153826,-12.569201,"{American,Japanese,Thai}",3.97,357,48,"{New,Popular,Top Rated}"
+6eaebb17-efb9-4bdf-8f67-1f75e7410a10,"Estrada, Fletcher and Hoffman Restaurant",Unit 5855 Box 2535 DPO AA 23131,3.390382,31.064721,"{Mexican,French}",4.91,3561,14,"{Family Friendly,New,Healthy}"
+1f589dae-aa8a-4e42-b546-44d3ba03aa35,"Chung, Phillips and Castaneda Restaurant","5928 King Hollow Lake Kimstad, MO 21651",5.3099385,-87.562507,"{American,Japanese}",4.5,802,45,"{Healthy,New}"
+5c7fd6a6-878c-4a8f-9524-7c4bf8fa0295,"Thompson, Ramos and Clarke Restaurant","8555 Lee Parkway Suite 232 Charlesfurt, AL 41322",-2.0855735,119.692021,"{French,Korean}",3.96,1315,82,"{New,Family Friendly,Popular}"
+c1f402ed-eaae-421b-af6c-527021a1aa64,"Fleming, Parker and Hubbard Restaurant","915 Taylor Spurs Apt. 276 Stephenberg, ND 43172",-28.0852685,-41.426761,{Indian},3.97,3109,112,"{Budget Friendly,New}"
+6df46f72-7083-4318-9d9f-09d0b4d52b2a,King-Pena Restaurant,"6301 Baker Freeway Apt. 783 New Mikeland, WA 87125",48.8651135,-90.553850,{Thai},4.45,1192,159,"{Top Rated,New,Healthy}"
+276f6722-e3bd-4130-bd82-a77f2eba297a,Sims Ltd Restaurant,"10234 Nguyen Landing Suite 292 Lake Gabriela, MO 65524",-12.792035,-8.860301,{French},4.55,959,105,"{Top Rated,Family Friendly,Popular}"
+65f06f06-0393-4405-a2eb-0f8914f7190d,"Vega, Garcia and Logan Restaurant","6417 Jamie Forks East Bonnieshire, MD 59295",27.126926,-83.769279,"{Chinese,Mexican,American}",4.56,4230,165,"{Family Friendly,Fast Delivery,Top Rated}"
+47f2c737-fed0-4edc-991b-63187a59e018,Baker Group Restaurant,"5942 Martin River New Josephchester, MN 56328",17.025691,-139.116262,{Italian},5.0,243,50,{Budget Friendly}
+bf654064-4702-4fca-85d2-3f70760cf286,Walker-Smith Restaurant,"23956 Eric Street Apt. 188 Perezmouth, NH 60447",31.891870,74.781712,{French},3.95,1673,189,{New}
+56af235e-1236-404f-9547-707c3659035d,Solis-Acevedo Restaurant,"384 Hammond Divide Apt. 834 New Brian, PA 74415",12.253897,99.244691,{Chinese},4.4,4726,88,"{Healthy,Budget Friendly,Top Rated}"
+5711bae6-5f0a-4a24-bd40-824a9aba2e4f,Carr Ltd Restaurant,"85421 Gilmore Islands Lisaview, NH 30621",-64.751007,-83.259705,"{Japanese,Indian}",3.14,374,121,{Budget Friendly}
+5679e1eb-ad27-4519-bee6-e2da6b3b8c1d,Rojas PLC Restaurant,"385 Shannon Lane Apt. 358 Lake Jack, MN 64366",11.583413,-59.857928,{Indian},3.54,1317,162,{Fast Delivery}
+e8d14c31-38f1-43bd-a67b-8c8198b424ef,Smith-Armstrong Restaurant,"883 Greene Isle Port Jamesside, ID 37321",-9.884237,-65.051809,"{Chinese,Japanese}",3.73,1554,183,"{Budget Friendly,Top Rated}"
+1e3c9bbf-9835-4f0c-b57d-f1db8a8f6a8a,"Higgins, Henderson and Marquez Restaurant","8004 Eric Ferry Suite 951 New Michael, AZ 80459",-69.491317,-14.740602,"{Mediterranean,Indian,Korean}",3.75,763,163,"{Top Rated,Fast Delivery}"
+7f33e3b3-7d27-495c-8882-3962498a13a7,Price Ltd Restaurant,"41044 Galloway Walks Apt. 522 South Kimberlytown, CO 55086",-26.9392515,-131.081194,{Korean},3.07,2307,127,{Healthy}
+1a6fa88d-9bd4-407b-9cba-133bd5e08e90,Goodwin-Jackson Restaurant,"235 Michael Place New Elizabeth, AR 67583",53.2601935,-135.540729,"{American,Mediterranean}",3.6,4721,104,"{New,Healthy}"
+4b70439f-bfae-4948-bc8f-83d7fbba9110,Carr Group Restaurant,"9293 Mays Knoll Maryburgh, AK 87038",-15.6601545,133.282043,"{Japanese,French,Chinese}",4.0,2641,52,"{Top Rated,Budget Friendly,New}"
+f72c70f7-67e1-4f99-9756-6e16656a80a2,Patrick and Sons Restaurant,"624 Cassidy Court Lake Mark, NM 94013",-56.9423285,-179.739087,"{Indian,Mexican}",4.82,915,152,"{Budget Friendly,Popular}"
+11a0725f-b6ea-4d68-a5cf-2d953db4db21,"Perez, Rogers and Barrett Restaurant","1678 Alex Vista Suite 424 South Josephport, SC 76291",27.329322,88.332652,"{Mediterranean,French,Chinese}",4.35,3827,44,"{New,Top Rated,Family Friendly}"
+8a6cd91c-2b3d-43af-814f-a15802493fa4,"Reed, Ellis and Wilson Restaurant","760 Morton Expressway Hardinshire, FL 26868",-42.3002495,62.464002,"{American,Korean}",3.63,3253,42,"{Popular,New,Top Rated}"
+8b9d64da-6e70-4d77-9729-7dc3d92daebe,Williams-Santana Restaurant,"754 Flores Gardens Curtisbury, AL 90485",-70.269813,125.748873,{Chinese},4.21,891,113,{Budget Friendly}
+bfbb4411-c3ff-453b-a202-c7b6c89f31e2,Lambert-Daniel Restaurant,"9882 Donna Radial New Samuel, KY 69923",47.7218895,-38.995526,{American},3.96,281,181,"{Top Rated,Family Friendly,New}"
+7a44447f-bcf8-4028-9d10-941ee90c5ca2,Suarez LLC Restaurant,"988 Nguyen Crossroad Robinsonmouth, WY 53549",52.3431545,97.508516,"{Chinese,French}",3.97,2301,37,"{Top Rated,New}"
+fe7ed151-10db-430a-9d3f-83cfa684a7d2,"Ramirez, Daniel and Anderson Restaurant","92186 Daniel Locks Apt. 426 West Morgan, NE 34290",-53.9911635,-67.361340,{Japanese},3.29,4734,184,"{Top Rated,Budget Friendly,Healthy}"
+022649ca-bbdb-41c0-a179-58cb6c82c408,Carr-Perkins Restaurant,"54991 William Spurs Williamsland, LA 81655",72.4711045,158.521472,{Chinese},3.72,583,101,"{New,Fast Delivery}"
+81435a93-65a8-4508-a2c4-61f65abc616c,"Boyer, David and Jenkins Restaurant","928 Robinson Roads South Hailey, HI 28516",-75.466516,124.080971,"{Indian,Korean,Chinese}",3.27,31,38,{Fast Delivery}
+c7031ba5-3f9b-4e87-9a4c-2c5a0c8dc40c,Wilkinson Group Restaurant,"165 Chan Isle Suite 235 Bryantown, NJ 32781",-28.279184,115.540882,{Italian},4.17,391,19,"{Family Friendly,Popular,Top Rated}"
+a4257738-afa0-4c11-8923-0b118dbd4f7c,Kim Group Restaurant,"09064 Logan Mill Allentown, AL 07341",89.7705555,169.458625,"{Mediterranean,Thai,Korean}",3.34,4423,30,"{New,Popular,Top Rated}"
+bbcfdabe-56ee-416b-8e2b-7d80ce37131f,Rice PLC Restaurant,"7442 Barton Well Nolanland, AZ 99330",-28.229646,106.871208,"{Chinese,Mexican}",4.92,1725,29,{Healthy}
+019f9696-1db2-4309-8fe4-7be4e904a915,"Morales, Russell and Mosley Restaurant","855 Green Manors Apt. 884 South Brandibury, ID 24605",88.950597,61.815446,"{Korean,Thai}",3.36,913,96,"{Top Rated,Fast Delivery,Healthy}"
+95922681-d8fd-464d-b23b-e7831b306e07,Smith-Martinez Restaurant,"3462 Albert Lane Patelland, AK 47733",-87.805889,6.383895,"{American,Mexican,Thai}",3.26,3135,10,"{Popular,Budget Friendly}"
+a4c84cad-4aeb-4a49-a892-2d783b5cc040,"Morris, Blackburn and Hill Restaurant","751 Garner Flats Rogermouth, DC 87070",-32.4621025,67.232756,"{Korean,Thai}",4.61,4908,133,"{Top Rated,Budget Friendly,Healthy}"
+ecf20c85-f203-475d-bad8-5a43d3b649f8,"Tran, Swanson and Johnson Restaurant","665 Rodriguez Isle Suite 070 New Micheleview, HI 85475",64.696663,174.197176,"{American,Chinese}",4.4,521,4,{Popular}
+30f73ac0-51f9-4d86-8be6-678562264c49,Perez Group Restaurant,"05838 Brenda Crest Apt. 870 West James, OH 95383",17.852073,-10.729797,{Mediterranean},4.02,199,57,{Healthy}
+e78b66c8-556f-4b66-882e-726a98b2928b,Bennett-Walters Restaurant,"499 Austin Views East Melinda, WI 15764",-3.8942395,59.570028,"{Mexican,Chinese}",3.6,4932,4,"{New,Family Friendly}"
+f90f7857-34e3-4256-8514-448687a5a74e,"White, Carter and Carpenter Restaurant","34660 Michael Oval North Debra, IL 80219",10.9681985,16.095659,"{Italian,French}",4.92,1481,96,{Healthy}
+b9ee8cc8-e9ca-4646-a2f3-45ebaa035792,Zimmerman-Kelly Restaurant,"9729 Christopher Ridges Apt. 485 South Jesse, AR 95388",-83.4974595,-25.207230,{Korean},3.78,3261,108,"{New,Fast Delivery,Family Friendly}"
+043d46fd-8a80-4517-bc71-d0a98a353daa,Carr-Strong Restaurant,"2955 Beard Knoll Norrisview, LA 03053",46.9700095,28.814758,"{Chinese,Italian}",4.5,3298,97,"{Healthy,New}"
+a612a857-5b8f-44dd-95d3-aa387829af24,Simmons Ltd Restaurant,"99036 James Mill Apt. 107 West Heidi, HI 34554",-89.1241115,-142.995003,"{American,Japanese,Thai}",3.59,125,112,"{Fast Delivery,New}"
+7296ad38-5fcd-4c71-96e0-dfee43ccc712,Molina-Gibbs Restaurant,"488 Wolfe Field Suite 606 Eddieville, IN 21023",2.282357,-9.273503,"{Mediterranean,Korean,Chinese}",3.1,3069,37,"{Family Friendly,Fast Delivery,Healthy}"
+74eda4c7-baed-46f0-a1e9-6c1ebd708476,Campbell-Johnston Restaurant,"746 Rios Knoll Apt. 699 Johnberg, HI 64295",17.308727,35.922194,{Korean},4.94,3479,38,"{New,Budget Friendly}"
+6c82a96c-5018-47a9-9bd1-73d34925cb5c,"Barton, Thomas and Gray Restaurant",USS White FPO AE 39456,33.791026,-33.988749,"{French,Chinese,Japanese}",3.1,224,77,"{New,Popular,Fast Delivery}"
+278612ba-3fe7-4d15-b22d-ac7f41cc0830,"Carney, Klein and Simpson Restaurant","37309 Torres Mountains Suite 861 Leahtown, HI 48712",-23.8898655,112.640550,"{Indian,American}",4.36,15,131,"{Budget Friendly,Fast Delivery}"
+ce6250ff-a62d-48bf-a110-1e50d5f0445a,Clayton-Lawrence Restaurant,"25116 Crystal Walks Apt. 678 Jonathanmouth, CA 94572",-58.3187545,40.217538,"{French,Mexican,Indian}",3.85,2083,97,{Top Rated}
+464e8d9e-6c71-4f81-b9f2-50f6be35a741,Davila-Morton Restaurant,USNS Wang FPO AP 90837,54.8714155,-76.953263,"{Korean,American,Thai}",4.02,2717,189,"{Family Friendly,Popular,Top Rated}"
+e9ecd169-a8e7-4d43-a168-4e077954cdc1,White Group Restaurant,"267 Rachael Turnpike East Amandafort, TN 93904",78.3955105,74.465756,{Korean},4.0,1660,96,"{Family Friendly,Healthy}"
+9f3b9bf3-6fcb-4d1d-900e-893b84cda198,"Cruz, Smith and Patel Restaurant","79745 Monica Dale Loweryside, MA 52370",-28.6949265,-102.731074,"{Italian,Thai}",3.32,1750,153,{Fast Delivery}
+fb675eab-14db-4fe3-8427-e976d5234d87,"Thomas, Hernandez and Richardson Restaurant","4036 Robert Gardens Lake Lisa, TN 83956",-79.398196,142.649951,"{French,Chinese,Indian}",4.13,4938,8,"{New,Popular}"
+1d51182b-5557-453a-8ff6-7c15b289fb13,Cole LLC Restaurant,"2021 Davidson Groves Suite 084 South Johnfort, TN 34455",59.6592165,-0.683087,"{Korean,French}",4.9,1494,162,{Popular}
+3606dd1c-00f0-4874-b90c-6dfe3ca46a3f,"Maldonado, Black and Stafford Restaurant","4092 Robert Wells East Cynthiaburgh, DC 37159",-3.3776885,-163.672850,{Chinese},4.67,2161,121,"{Fast Delivery,Healthy}"
+43436434-738f-4fe9-8025-1105364264a0,Rowland LLC Restaurant,"89021 Woods Wall Apt. 820 Lake Danielshire, DE 34820",-48.2985965,-166.803765,"{Korean,American,Indian}",4.33,2725,118,"{Budget Friendly,Popular,New}"
+b1d773be-7308-4ea6-b5ec-a9f821bdf3c0,Gardner-Huffman Restaurant,"14812 Henry Ridges South Jeanette, MD 29728",-76.932872,-110.315361,{American},3.64,1981,73,"{New,Healthy}"
+5348cbf4-7ca8-46fa-9ddb-19b595f2526c,Allen-Salazar Restaurant,"363 Taylor Trail Suite 870 North Katherine, ND 70688",27.352616,129.310455,"{Chinese,Italian,American}",4.32,4096,24,"{Popular,New,Top Rated}"
+02ebbb30-9ca1-4d25-829a-04aee71f823d,"Caldwell, Bond and Hansen Restaurant","124 Nelson Prairie Suite 328 Lake Jacob, AR 38384",56.231868,-114.823690,"{Japanese,Mediterranean,French}",4.36,2398,4,{Healthy}
+13cd6df5-1cc5-4991-93e4-1db30d2af06e,Garrett-Brown Restaurant,"174 Henry Port New Ericport, RI 57062",3.838188,-68.637566,"{Chinese,Thai}",4.82,2312,13,{Popular}
+3bb83727-c92b-4edc-b79a-464a532efff4,Yang-Cruz Restaurant,"5140 Jose Ports South Marthaport, SC 89702",-6.5191695,79.026608,"{American,Italian,Japanese}",4.0,3041,99,{New}
+7da74623-2844-4ca9-b197-458d3d59b9a1,"Hardy, Rodriguez and Scott Restaurant","545 Nicole Point Apt. 503 Petersonmouth, SC 54555",89.864931,109.609154,"{American,French,Mexican}",4.59,4112,56,{Fast Delivery}
+8aac24b1-46c8-4fef-8dbe-371c632c445a,Marshall and Sons Restaurant,"5489 Jamie Vista Suite 046 New Jeffreyland, KS 12117",-3.766121,105.971808,"{Korean,American,Italian}",3.97,3288,56,"{Fast Delivery,Top Rated,Family Friendly}"
+0be5193b-cc01-450f-ae80-704ebe4b423f,"Todd, Martinez and Davies Restaurant","042 Sydney Lock Michaelville, IL 49712",-33.9299305,175.580414,"{Mexican,French,American}",3.69,2105,94,"{Top Rated,Popular,New}"
+63081f55-2f4b-492c-b147-3db92f565e62,Shaw Ltd Restaurant,"6248 Deborah Ways North Deborah, SD 74747",-26.135785,-41.512862,"{Chinese,Mediterranean,Italian}",3.82,1514,174,{Budget Friendly}
+d456143e-7cb7-4528-b4a7-3c5775dc66f0,Lynch LLC Restaurant,"2809 Holmes Plains East Jaredhaven, AR 15839",-15.363587,13.188480,{Thai},4.35,1955,171,"{Popular,Fast Delivery}"
+47e3a942-12a5-4e38-a49a-210cc21b9ac0,Hendrix PLC Restaurant,"38554 Victoria Circle Suite 448 Campbellfurt, NY 81757",26.9348285,157.152673,{Japanese},4.57,703,27,{Fast Delivery}
+3b48c1dd-67d1-41d7-9225-8b447e668e42,"English, Morgan and Roth Restaurant","5196 Kevin Village Suite 059 New Brittanyfort, WI 97560",-5.006331,83.173491,"{American,Japanese,Thai}",3.9,939,146,{Fast Delivery}
+56949309-8ab9-45aa-b3d6-fab8caec3bc3,Stewart-Rodgers Restaurant,"7357 Murphy Plaza Nataliefurt, TN 23815",-3.915536,110.485921,{Mexican},4.34,2456,150,"{New,Budget Friendly,Healthy}"
+ca3a7c98-064d-40dd-b5d0-9a283bf26885,Chapman-Walsh Restaurant,"106 Maria Forges South Jessicaburgh, MI 71096",-7.5027045,-4.116987,{Indian},3.99,3409,92,"{Budget Friendly,New,Top Rated}"
+e1d1914e-cb4f-4ff1-a22d-d808f4e555b4,Ramirez LLC Restaurant,"81094 Julie Point East Williamville, WV 38377",-84.3025425,-29.555943,{American},4.74,3705,36,{Top Rated}
+e80f7d5a-9caf-411d-86f8-0c545b9f1079,Hodge-Sanchez Restaurant,Unit 9735 Box 5672 DPO AP 45242,18.043238,57.457390,"{Japanese,Chinese,Korean}",4.95,972,39,"{Top Rated,Family Friendly,Fast Delivery}"
+f8c2f075-361a-430b-8613-2ba9c4b06ecb,Moody-White Restaurant,"927 William Rue Taylorville, NJ 86582",68.7580715,44.969877,"{Mediterranean,Indian,Japanese}",4.39,3449,187,"{Top Rated,New,Fast Delivery}"
+27dc6fda-8f70-4b3f-857d-a96771115e7b,Chase Group Restaurant,"0609 Molina Way Suite 253 Jennifermouth, MA 02120",8.2081825,99.987041,{Mediterranean},3.81,573,126,"{Budget Friendly,Popular,Healthy}"
+61cf033f-3b04-401a-a002-e0b84c578c6b,Lopez-Lee Restaurant,"43238 Rodgers Lake Apt. 225 Lake Jeffreyport, MO 87899",-42.028396,-172.397433,"{French,Korean,Thai}",3.41,992,27,"{Fast Delivery,Popular}"
+a11f6d53-c41a-4798-ab51-01919e60adff,Price-Morrison Restaurant,"613 Larsen Via South Richardbury, DE 62395",-58.359020,-140.819847,"{Thai,Mexican,Chinese}",4.14,2868,19,"{Popular,Healthy}"
+b6ca2303-5cb6-44c1-a25f-6aee5b140769,"Flores, Conner and Harvey Restaurant","03708 Shawn Freeway Suite 638 New Rhonda, VT 55723",-66.5408965,109.906548,{American},3.95,2864,173,"{Fast Delivery,New}"
+18f62c5a-a808-494a-a699-8fc701573de1,Thomas-Patel Restaurant,"46290 Christina Terrace Rosarioland, KY 11760",21.574326,-137.584747,"{Mexican,Italian}",4.1,173,78,"{Healthy,Popular,Fast Delivery}"
+f266851f-af60-4047-88a6-04c7c95914bb,Watson Ltd Restaurant,"05526 Kevin Expressway Joyport, TX 30780",-87.6324405,-178.736563,"{Indian,Korean,Japanese}",3.66,2833,186,"{Budget Friendly,Top Rated}"
+a96e9816-8144-43cc-8d30-d1ec05862c54,Martinez PLC Restaurant,"04945 Johnson Rapids Suite 503 North Lisatown, NM 06384",48.094969,48.529994,"{Indian,Japanese}",3.94,339,151,{Popular}
+3b40467f-0508-4166-b2b8-34fb09d9f37b,Watkins-Boyer Restaurant,"10376 Brianna View New Andrew, ND 79012",46.7303535,-113.220981,{Italian},4.34,3212,129,"{Popular,New}"
+d9697867-a4eb-4f5d-a964-8d2fc8bb5167,"Price, Yates and Perkins Restaurant","8150 Hunter Estates Apt. 879 Victoriamouth, WV 64938",-34.1462815,-64.351544,"{Japanese,Mediterranean}",4.53,1597,146,{Top Rated}
+e4a32da3-9c7d-4264-aa0e-09dcf82ebe04,Fields-Page Restaurant,"6122 Dixon Camp Port Debbieshire, MN 56721",13.3530445,33.533003,"{Italian,Chinese,Korean}",4.24,4584,154,"{New,Healthy,Fast Delivery}"
+eaa47805-1039-4882-bba7-90f1a811f26b,Russell and Sons Restaurant,USNS Lopez FPO AP 01662,-89.9725845,-177.172018,{Chinese},4.88,1652,88,"{Healthy,New}"
+a9ce2985-5fce-47e1-8bec-679456b16883,"Arroyo, Drake and Thomas Restaurant","96527 Kristine Spring Lake Lance, AK 83687",-27.706986,-169.564163,{French},3.47,4337,18,"{Popular,Healthy,New}"
+5b9112e3-6ed1-46e8-b869-ab43df74488f,Holmes LLC Restaurant,"510 Patterson Route Apt. 651 New Michael, LA 53597",-68.3407365,141.027393,{American},4.17,2037,106,{Top Rated}
+a162bff7-5fcb-4a4e-8838-b89c0c02c716,"Combs, Cox and Cummings Restaurant","6580 Davis Ford Suite 182 East Rhonda, DC 52753",-4.6467535,87.153243,"{Italian,Indian}",4.61,794,19,"{Popular,Budget Friendly}"
+6e34b73d-a41f-4293-8fe9-c567d354c08c,Beard PLC Restaurant,"5280 Gonzales Plains Christopherland, OR 81987",48.0349845,37.394084,"{American,Mediterranean}",4.34,1375,175,"{Healthy,Family Friendly,New}"
+44e7d7eb-4fea-404f-90cd-347633eac918,Evans LLC Restaurant,"0056 Laurie Locks Suite 792 Port Christopher, TX 65508",-47.2216565,125.801846,"{Korean,Indian,Italian}",4.59,4616,121,"{New,Budget Friendly}"
+d2b0d0d3-dff5-425b-b8b5-cf70b965a53a,Mckenzie-Mcconnell Restaurant,"3350 Stephen Plains Suite 863 Jasonview, LA 33423",-53.0624855,-69.802978,{French},3.15,2534,16,"{Popular,Top Rated,Budget Friendly}"
+b696ff75-2be0-4306-8581-f23f0db98015,Leon PLC Restaurant,"1981 Beth Keys Jodyside, CO 09808",-36.1217995,-18.321923,{French},4.42,3472,126,"{Healthy,Popular}"
+ac1aedea-5c0a-48cd-9fe0-d2f2394785aa,Martinez-Walker Restaurant,"611 Johnson Field Lake Judy, NM 84705",-46.6647555,14.084602,"{Mexican,American}",3.27,1481,36,{Fast Delivery}
+f5c4c6fc-1b82-411d-9243-72ade5313d39,"Richards, Jefferson and Green Restaurant","1789 Gregory Radial Suite 789 Martinside, MS 70306",78.826134,76.631354,"{Japanese,Italian}",4.79,4360,89,"{Top Rated,New,Fast Delivery}"
+06f47e86-5613-4cd5-b6e5-27ac8dc9ec41,Sanders Ltd Restaurant,"90203 Thornton Fork Suite 614 Juliefurt, SD 23196",-7.944521,155.550441,"{Italian,Japanese}",4.13,4287,190,"{New,Popular}"
+8e75c76a-19de-4795-ab47-4a69cdef3f29,Nguyen LLC Restaurant,"1114 Obrien Key Schaefertown, ME 84808",-81.5707525,-66.080201,"{Chinese,Japanese}",3.57,945,84,{Healthy}
+8c2419d0-9c99-4b17-8c41-9c297009e2b8,Combs Group Restaurant,"08372 Rice Fords Suite 001 New Valeriechester, ID 08231",-87.4249865,-44.575681,"{French,Indian}",3.84,1858,99,"{Popular,Fast Delivery,Healthy}"
+4377a453-f469-43d5-90eb-d8c860b62299,"Ross, Villarreal and Lee Restaurant","182 Cynthia Street Suite 794 Lindaberg, WV 05980",-63.904112,-72.641660,{Mediterranean},3.76,3272,75,"{Family Friendly,Top Rated,Fast Delivery}"
+e3df7e4f-81d4-4a80-9291-8eb09cb1d190,Baird-Williamson Restaurant,"9573 Monroe Port Apt. 590 West Paula, ND 76969",-82.8006325,-60.161035,{Mexican},4.0,620,22,"{Family Friendly,Popular}"
+22043835-b354-4ecd-b6fb-d9b41ddc322c,Thomas-Calhoun Restaurant,"4620 Taylor Bypass Kingbury, MT 08429",11.883255,116.387208,{Mediterranean},3.94,4974,199,{New}
+d18afeb0-efd6-4396-824a-e68c85bba2ed,Miller-Malone Restaurant,"6072 Kevin Station Lake Amber, MS 95711",-27.7361505,124.417993,{Mediterranean},3.19,302,12,"{New,Family Friendly,Top Rated}"
+69c1205a-3851-4304-81c9-93da0c874cd1,"Reilly, Young and Bell Restaurant","92520 Robbins Manor Suite 669 West Billyfort, ND 07415",-87.1164945,163.831276,{Italian},3.93,568,115,"{Family Friendly,New}"
+0df535d7-53e1-4e63-9f5d-62b21aae1c10,Saunders-Wolf Restaurant,"860 Sullivan Turnpike Cynthiaview, RI 61236",-67.9138155,-169.455489,"{Mexican,American}",4.75,629,80,"{Popular,New,Family Friendly}"
+28f5b073-3673-40e0-83e4-6195f7a14f52,Mckenzie-Miller Restaurant,"4854 Chan Meadows Apt. 934 Danieltown, WV 88431",14.436634,11.762534,"{Italian,Korean}",4.91,3640,87,{Top Rated}
+5339fd92-4e87-4827-aa63-dcdb68f55839,Kelley LLC Restaurant,"377 Morris Estate Port Saraborough, TX 58461",34.6578945,-30.087284,{Italian},3.37,2712,65,"{Popular,Healthy,New}"
+062d00a4-bcbf-44cc-9f2f-1d28307a2dc4,"Cantrell, Hanson and Gregory Restaurant","6306 Brewer Glens Aaronshire, SD 08373",73.0710835,-130.775772,"{French,Chinese}",3.84,269,12,{New}
+6a74f785-4bf5-4c91-af3f-e553bf8be6c2,"Meadows, Williams and Richards Restaurant","15083 Good Vista Apt. 075 Orrshire, CA 01759",76.061364,129.498320,{Chinese},4.62,4753,197,"{Popular,Family Friendly}"
+a85fa8fa-9063-4386-8a74-dea588470bc4,"Wallace, Washington and Burnett Restaurant","976 Mackenzie Parks Suite 151 South Williamport, MO 38186",-51.7352905,91.973214,"{Thai,Italian}",4.43,2313,36,"{Healthy,Popular}"
+22ee2df4-c7d8-47ee-9a15-f2e3230a2ccb,"Nichols, Smith and Curtis Restaurant","827 Benjamin Crossroad Michellemouth, SD 11812",50.6682475,-63.497715,{Korean},4.0,3534,4,"{Fast Delivery,Healthy,Family Friendly}"
+93448fec-9843-4647-813f-469b00ccec3d,Owens and Sons Restaurant,"8551 Yang Bridge Hamiltonborough, NH 83160",-47.192673,54.231253,"{French,Indian}",3.91,1055,155,"{Fast Delivery,Healthy,Budget Friendly}"
+88c9e770-6beb-4c1a-9f0c-02bade9f2261,"Espinoza, Lloyd and Smith Restaurant","PSC 2059, Box 1249 APO AA 08412",-81.707163,165.474941,"{Thai,American}",4.08,3416,30,"{Family Friendly,Top Rated,New}"
+0073b029-3a0b-4653-b8b4-90ab1a72dc58,"Lynch, Gill and Olson Restaurant","92750 Alejandro Court Leonardshire, MT 98313",-71.263084,94.315746,{Mediterranean},4.43,3386,166,"{Top Rated,Fast Delivery}"
+c03b00f2-146a-4c65-8def-066f8118759f,Wang Ltd Restaurant,"32257 Joshua Valley Apt. 500 North Thomasfurt, HI 92531",-17.021613,-12.750769,"{Chinese,Indian,French}",4.6,2007,4,"{Top Rated,New,Family Friendly}"
+fc73414c-ae98-424c-bf93-57c986a60737,"Jones, Taylor and Miller Restaurant","46803 Susan Burg Apt. 917 North Angelamouth, SC 30990",-54.416807,-145.593024,{Mediterranean},4.15,2425,148,"{Healthy,Popular,Top Rated}"
+e4860ec1-ca32-4dbe-a844-5a02daa1d6c5,Tran LLC Restaurant,"9398 Todd Loaf Brittanychester, TX 28028",31.0708125,2.906817,"{Italian,Indian,Mexican}",3.91,3461,44,"{New,Healthy}"
+f6380369-a59e-4521-9136-12ae605fd315,"Lynch, Gomez and Young Restaurant","8922 Bond Fort Suite 222 North Danielshire, OH 40438",-53.0304145,56.665632,"{Mexican,Thai}",4.46,789,59,"{Fast Delivery,Budget Friendly,Family Friendly}"
+f1bb5acb-c9d6-4910-bcab-1c0694875b81,Anderson LLC Restaurant,"PSC 2867, Box 4798 APO AE 82528",52.483566,56.943945,{Italian},3.28,4592,142,"{New,Fast Delivery,Budget Friendly}"
+2377236b-d108-4ad5-965c-cf63b27994d6,King Group Restaurant,"8283 Cody Landing Suite 021 Dixonland, WA 54511",44.355072,-152.794110,"{Mediterranean,Italian,Korean}",4.02,742,54,"{Budget Friendly,Fast Delivery}"
+f929ae98-ba94-4104-8248-9262e65d72ae,Navarro-Day Restaurant,"6125 Joseph Meadows Port Kristy, DE 86041",-88.816062,-178.020876,"{Mexican,Japanese,Mediterranean}",3.63,1922,24,{New}
+0e9800f2-6a49-44ab-9d8c-e1385c739986,"Moreno, Banks and Warren Restaurant","2935 Steve Coves Suite 763 Lake Candace, MS 59681",-10.160697,-110.494238,"{Indian,Japanese}",4.88,3109,145,{New}
+f28a8af1-2efc-4cd3-83e5-e6d6efb8b8a0,Perry-Garcia Restaurant,"8826 Jacqueline Center Suite 325 West Evelynland, MN 07960",-29.3739995,131.087852,"{Thai,Indian}",4.82,3781,16,{Healthy}
+5bd344da-b808-4465-afc2-37ed45ab81ce,"Thompson, Lopez and Johnson Restaurant","91416 Smith Ridge Anthonyview, NH 43771",-17.1468695,157.828283,"{French,Italian,Indian}",3.3,1206,18,{Fast Delivery}
+30f769bf-2c69-4f56-a198-dbc370f44127,Miranda-Jones Restaurant,USNV Adams FPO AE 60646,-48.3601475,-73.912324,"{Mexican,Italian}",3.41,4264,56,"{Budget Friendly,Family Friendly,Fast Delivery}"
+5097e7ce-e55a-47a4-a396-40cf7a12b27d,Wood Ltd Restaurant,"550 Savannah Ford Jacksonland, PA 20180",82.388890,150.849913,{Thai},3.56,1385,60,"{Family Friendly,Top Rated}"
+4ab6991a-1eef-473e-bc6a-300d7a273986,Thomas-Smith Restaurant,"6405 Scott Mount Suite 612 Robinsonburgh, MO 12315",59.683415,-19.744797,"{Japanese,Thai}",4.36,2375,33,"{New,Family Friendly}"
+38753733-6616-4f5b-8f41-66cb0a377a33,"Ward, Powell and Weaver Restaurant","817 Cindy Flats Apt. 224 Starkmouth, MN 45549",26.1158005,-142.775442,"{Japanese,Mediterranean}",4.29,1773,124,"{Healthy,Fast Delivery,New}"
+03dfaa7a-4a86-490b-899d-cc1fa6944212,Roberts-Gallagher Restaurant,"310 Gonzalez Keys Apt. 376 Donaldport, AL 92243",-42.1415575,-121.511775,"{Mediterranean,French}",3.34,312,65,{Family Friendly}
+983fdd08-a171-4d44-a1fa-b0e4503640df,Smith Ltd Restaurant,"PSC 9551, Box 3241 APO AE 47115",-38.9478845,88.581520,"{Japanese,French}",3.58,1116,154,"{New,Top Rated}"
+f32541cf-bb0e-4865-b78f-e3ebc0a62df1,"Taylor, Jackson and Mejia Restaurant","018 Richard Harbor Apt. 941 Port Rickymouth, SC 51155",43.889765,-178.987073,{Mediterranean},4.52,204,21,"{Top Rated,Fast Delivery,Popular}"
+f0856ac0-ab09-4e88-89b1-6b4a32cfa5bf,Kent Ltd Restaurant,"5564 Coleman Forks Apt. 819 South Johnstad, DC 15708",-88.185536,124.790152,"{Japanese,French}",3.56,4121,45,"{Fast Delivery,New,Popular}"
+365c970d-465a-4ba5-b385-885a4396443c,"James, Robinson and Payne Restaurant","16701 Tara Ferry Thomasview, PA 99418",-7.0853865,-46.646484,"{Indian,Thai,Chinese}",4.78,1556,199,{Family Friendly}
+ac4dcd1a-0f5b-4878-b87a-ee5b94daf0aa,Hughes Group Restaurant,"2112 Harris Square South Spencer, MT 16060",-7.8904135,67.820893,"{Japanese,Italian,Mediterranean}",3.47,2165,29,{Budget Friendly}
+edf5abd8-1989-4814-8c04-2da546a7523c,Porter-Mcmillan Restaurant,"207 Wilson Green East Daniellemouth, TX 59269",-23.099022,-143.797834,"{Korean,French}",4.57,3884,104,"{Popular,Budget Friendly,Healthy}"
+16f5dec5-bb63-4e8e-b5fa-1f1e7d9e9717,Robbins-Hurst Restaurant,"28831 Douglas Rue Suite 220 Rodriguezchester, IA 07528",-7.2651405,-33.219170,"{Japanese,Mexican}",3.08,4770,97,{New}
+4175752d-41dd-45e9-931d-7d93df3fcd50,Nguyen Ltd Restaurant,"75600 Nelson Skyway Suite 896 Brownfort, FL 25076",-74.900284,106.200443,"{Korean,Italian,French}",3.44,4666,74,"{Popular,Budget Friendly}"
+febcfb7d-9dbb-4488-8713-54e916085edf,Wright Ltd Restaurant,"6015 Herrera Via Amyport, VA 98307",-31.1369485,-18.022980,"{Japanese,Mediterranean}",3.73,1332,195,"{Popular,New,Family Friendly}"
+5a23fbb0-0d49-4d17-9b96-efbc4a4437ec,Chavez LLC Restaurant,"79449 Michelle Centers Apt. 154 West Jamesview, WA 88563",44.635086,-147.656769,"{Chinese,Mediterranean}",4.49,3716,189,{Popular}
+8f7f8676-e2b9-4968-adb6-8d8a5472bd09,Gray-Roberts Restaurant,"22213 Charles Plains Apt. 126 Port Teresabury, AK 76069",37.2368735,-71.008308,"{French,Korean}",4.78,3216,91,"{Budget Friendly,Healthy,Fast Delivery}"
+946d50ed-776d-4ef2-8437-021aa7bb6527,Elliott-Baker Restaurant,"5455 Robert Course Apt. 793 Cherylville, SD 14509",-12.2463915,71.625275,"{Mexican,French,Mediterranean}",3.08,3302,86,"{Family Friendly,Fast Delivery}"
+785ad346-d4ea-48de-8f94-4de8ad88357e,Miller-Kelly Restaurant,"28882 Rodriguez Crossroad Apt. 590 Smithview, CO 04948",75.190974,90.106175,"{Indian,Korean}",4.08,2079,185,"{Budget Friendly,New}"
+b83784ec-509b-4459-b2b6-9d1b866a5665,Lynch PLC Restaurant,"004 Joseph Junctions Apt. 164 Lake Evelynbury, AR 79933",-1.445330,45.434666,{Indian},3.4,2966,92,"{New,Popular,Budget Friendly}"
+00e19b61-3329-4314-8387-1bd55fb3c12b,Carrillo-Wilson Restaurant,"9689 Michelle Pike Suite 997 Gibsonside, ME 82378",62.128103,-50.160814,{Thai},4.49,1937,60,"{Popular,Top Rated}"
+1c80c7f0-30eb-45f4-ad40-9662150b1a9f,Conway-Gill Restaurant,"632 Joseph Extension West Susan, DC 94790",-29.604096,118.030796,"{French,Italian,American}",4.49,4679,106,"{Fast Delivery,New}"
+9c9d6a99-c1a6-4652-9a36-47a4a0c13132,Mann-Jones Restaurant,USNV Riley FPO AA 20693,82.652106,134.603720,"{Mediterranean,Chinese}",4.51,4427,41,"{Healthy,Family Friendly}"
+49cccde8-5c7e-43c3-9c14-b1103eccdf75,"Henderson, Galloway and Hendrix Restaurant","5662 Rose Pike Johntown, MA 38760",58.3613585,45.667389,"{Mexican,Japanese}",3.58,2447,148,"{Family Friendly,Fast Delivery,Healthy}"
+39243b01-2144-432c-8440-fb24c0fe1a35,Whitehead-Byrd Restaurant,"44635 Lucas Square Suite 604 Stuartmouth, VT 62368",29.0870855,147.808525,"{Mediterranean,French}",3.14,1324,109,{Fast Delivery}
+9d49c810-6448-43b7-95fc-55e6792f0af8,Rivera Group Restaurant,"233 Walker Locks East Monica, NJ 86178",-42.080063,47.776830,"{American,Japanese}",4.36,3810,44,{Budget Friendly}
+205df038-dd08-459e-8601-7c96d4f9e6c6,"Richards, Preston and Wood Restaurant","7813 Scott Common South Alyssa, AR 01026",70.567001,-130.356643,{American},3.48,3492,81,{Budget Friendly}
+00d2b1ee-a81a-49ad-b682-94c974ee8c63,Valdez PLC Restaurant,"5087 Kelsey Track Port Daniel, MT 38658",10.570891,-51.755913,{Mexican},4.42,1740,118,"{Family Friendly,New}"
+00f1d232-371d-4c20-b897-510cb3577fe6,Le Inc Restaurant,"6300 Harry Summit Suite 856 Fisherhaven, IA 50135",-13.7676145,-65.613641,"{Korean,Japanese,Mexican}",4.39,2780,19,"{Family Friendly,Top Rated}"
+459f1217-baef-405a-b249-fd18eae9c0e8,Wallace PLC Restaurant,"50876 Frazier Heights Suite 240 North James, ME 51961",-10.5469065,90.951357,{Indian},4.01,2675,150,"{Fast Delivery,Budget Friendly}"
+6bd72270-a02a-49d4-a49b-20f8fe11928d,Harris-Craig Restaurant,"811 John Rue West Ashley, WI 06269",-67.861878,-113.139018,{Indian},5.0,4124,165,{Healthy}
+f1b8d13b-6b25-4e84-9dcb-78ea12893b02,Weaver-Santos Restaurant,"124 Mcmahon Via Suite 993 Lake Russell, AZ 86615",-47.157926,102.013368,"{American,Indian}",4.65,2199,139,"{Popular,Family Friendly}"
+62882abd-5ed6-4861-86d4-41e676f27271,"Bishop, Peterson and Kane Restaurant","12106 Green Route New Frank, FL 36460",56.2641525,-22.190547,"{Japanese,Chinese,Mediterranean}",4.28,4361,13,"{Healthy,Top Rated}"
+25329177-f5c1-46ed-ae06-27a5f96b6664,Simon-Kim Restaurant,"42874 Hardy Vista Apt. 762 Allenview, IN 67875",-17.4734485,-1.901361,"{Thai,Italian,Mediterranean}",3.66,4463,16,{Budget Friendly}
+d6359a13-bcc9-4bff-93c7-7f452a8b8196,Lopez-Brock Restaurant,"372 Nancy Tunnel Suite 806 Michelebury, NY 32891",27.5683385,31.550132,"{Mediterranean,Italian}",4.84,176,72,"{Family Friendly,Fast Delivery}"
+bf4cef4e-a1a1-418f-8225-e7f6a8850ccf,"Washington, Moore and Scott Restaurant","64552 Sandra Estates Apt. 126 Josephmouth, WV 61924",-0.8110755,-85.155610,"{Mexican,Chinese}",4.06,2542,37,"{Family Friendly,Popular}"
+13917aa3-2e08-4a4d-af9c-4d9d68e17aaf,Gibson Ltd Restaurant,"087 Erin Pike Suite 784 Lake Garychester, LA 18378",3.8591825,-95.824669,"{Korean,Indian}",4.04,1076,5,"{Healthy,Fast Delivery,Budget Friendly}"
+62287fd8-e258-43ba-9a17-1697ef265a14,"Esparza, Martin and Anderson Restaurant","8447 Jane Centers Apt. 360 East Seanport, TX 13900",2.131755,90.180701,"{Thai,Mediterranean}",4.69,1495,35,"{New,Popular}"
+63bceadf-1203-4ec4-8fb1-9cbafa633112,Duran Group Restaurant,"713 Jasmine Center Apt. 441 Rogerstown, LA 36196",52.796162,76.545795,"{Italian,Indian,Mediterranean}",3.12,133,115,{Popular}
+c173db82-7d69-438e-83bf-919902dd1ca8,Zimmerman-Clark Restaurant,"65844 Lisa Fort Annside, VA 30542",-16.1277595,-159.587087,"{Mediterranean,Indian}",3.96,171,100,"{Popular,Top Rated,Fast Delivery}"
+487b4d4f-d5fc-46b3-9e8c-88df5952b964,Leach-Stewart Restaurant,USS Rich FPO AP 66382,-57.363538,13.149699,"{American,Mediterranean}",3.92,3398,196,"{New,Fast Delivery,Popular}"
+2b3b55f4-83d4-4787-bc6e-42541ed2e0fc,Estrada Ltd Restaurant,"68579 Stephanie Wells Apt. 626 Longview, AZ 62769",-3.969813,-109.623852,"{French,Indian}",3.32,3558,136,"{New,Fast Delivery}"
+8861a3fa-4502-4289-90fe-ad1982c96b54,Avila-Sweeney Restaurant,"8530 Garcia Road Apt. 884 Marshview, NJ 94106",77.2388805,-140.272161,"{Indian,American}",3.48,1621,35,"{Healthy,Budget Friendly}"
+7d2279c8-2c66-482f-861c-6aeb6c605e6e,Murphy Inc Restaurant,"9616 Mann Lodge Suite 878 Lake Anthony, ID 06720",4.2365675,175.069742,"{French,Italian}",3.55,920,17,{Fast Delivery}
+a7212661-1a20-4788-95f6-a6328b192acb,"Davis, Cole and Brown Restaurant","373 Rachel Rapids North Donald, MS 98733",-46.7433375,-57.845796,"{French,Indian}",4.97,736,52,{New}
+af86d92d-6094-4673-8e63-b35657133cb0,"Williamson, Sheppard and Moore Restaurant","8697 Anne Place Apt. 202 Larsontown, TX 53820",6.5867645,-2.137506,"{Indian,French}",4.61,3444,67,"{Popular,Healthy}"
+ab73ee53-c980-48d5-ba2d-f2fa9f57a9d6,"Gonzales, Kelly and Petersen Restaurant",Unit 3557 Box 6717 DPO AP 17162,-1.0311025,130.745369,"{Indian,Thai,Korean}",4.8,3011,93,{Popular}
+3a9e9625-ea94-457a-b592-028983b385ad,"Kirk, Molina and Wilson Restaurant","195 Gregory River Suite 911 New Gwendolynmouth, CT 62446",21.6141175,170.438158,{Italian},3.04,3742,168,"{Healthy,Top Rated}"
+87032f6f-7f81-4844-ba10-19dfbf74824e,Walker PLC Restaurant,"73526 Melissa Brooks New Kyle, WV 79875",-31.4999075,33.537892,"{French,Indian,Mexican}",4.83,2109,97,"{Fast Delivery,New,Healthy}"
+35be0422-6165-44fe-bacc-6986b207dccf,"Parker, Hill and Olson Restaurant","48043 Diaz Plains East Chelseashire, MI 74125",-70.7557075,-158.254478,"{Korean,American}",3.76,4389,85,{New}
+f0ae0c2e-034a-490c-9b34-9b4e8857c018,Howe-Henry Restaurant,"537 Burns Via Lake Ryan, NC 11052",-24.565518,-105.721993,{Italian},4.64,4478,49,{Family Friendly}
+2a906fec-9cd1-4a25-8eb5-8735a5f34e5c,Martinez Group Restaurant,"197 Thompson Port West Teresa, PA 14796",18.101745,153.941487,{Thai},5.0,624,82,"{Fast Delivery,Popular}"
+d1e2282e-6ad1-468d-a68d-ef146b66bf8d,"Banks, Phillips and Foster Restaurant","51682 Patrick Via Langburgh, RI 80542",-48.8492715,17.606942,"{French,Japanese}",4.9,2874,176,{Budget Friendly}
+7ef24b1d-0057-4c7a-828f-1b97de82eb74,"Calderon, Rose and Hale Restaurant","59978 Alvarez Throughway Apt. 343 Moralesport, HI 45876",-53.0590055,141.910241,"{Mexican,American}",4.47,1795,177,"{New,Family Friendly,Popular}"
+45f44c23-a70c-46ce-bf4c-0dcece1d985c,Brown PLC Restaurant,"12101 Mallory Freeway Rojasmouth, HI 08275",-85.0258505,25.744292,"{Mexican,Japanese}",4.33,4438,18,{Healthy}
+a9a1e17a-21bf-4248-b03b-fe006a4d8d83,Ramirez-Lewis Restaurant,"PSC 4170, Box 4661 APO AE 09729",84.283605,-110.034096,"{Thai,Mexican}",3.43,2391,196,"{Fast Delivery,Budget Friendly,Family Friendly}"
+b0ac3160-0d7c-4f38-862c-ae0964466757,Jones PLC Restaurant,"882 Ward Light Suite 079 Kendramouth, ND 84805",87.9201685,83.480177,"{Thai,French}",3.57,1786,54,"{Budget Friendly,Popular,Healthy}"
+1896c510-08d9-40ca-b1d8-49887826c12e,"Bennett, Barton and Fisher Restaurant","1152 Lewis Crescent Suite 664 West Michaelview, HI 82432",62.170314,-173.479713,"{Korean,Chinese,Thai}",4.38,489,126,{Family Friendly}
+56e2c1ff-2124-4fe5-851f-8ab8f55a8a88,Velazquez PLC Restaurant,"80835 Haynes Drive Apt. 332 South Jennifer, WY 47016",-80.422829,28.873195,"{Italian,French,Thai}",4.8,477,161,{Popular}
+b116579c-706a-4e89-a066-511c96a562e0,Cain LLC Restaurant,"77342 Harrison Inlet Suite 037 New Michael, LA 24456",-55.371288,163.408563,{Mediterranean},4.33,3804,86,{Healthy}
+37dd8ba2-199e-4604-94a1-3d49f1516398,"Shannon, Dunn and Lamb Restaurant","093 Maria Lane New Courtneymouth, AZ 92095",59.8333395,20.351244,"{Korean,Mediterranean}",4.21,4772,88,"{Popular,Fast Delivery,New}"
+ecf1a26f-0cd3-43f7-becc-5f26a2fa2773,James and Sons Restaurant,"73139 Brandon Ville Suite 167 West Alexanderside, AZ 56394",-85.552065,79.858607,{Thai},4.89,3868,36,"{Family Friendly,Healthy}"
+820a7088-ed6b-4d07-adb8-f69ddfc43dc2,Snow Inc Restaurant,"5885 Morgan Spurs Gainesmouth, NY 25613",-47.5143775,-29.064483,"{French,Italian,Thai}",3.24,2007,25,{Fast Delivery}
+8236b2bb-1e76-4d79-afb0-50fc00ea01df,Pittman-Black Restaurant,"136 Alexander Garden North Sandramouth, DE 28818",3.9219095,20.317591,{American},3.25,4983,16,"{Family Friendly,Top Rated,Budget Friendly}"
+9c047e08-0836-4485-bcd6-540407d64e63,Chandler-Brown Restaurant,"30857 Brown Mill Suite 281 Klinestad, MS 87012",5.825725,163.202598,"{Korean,Japanese,French}",3.43,243,57,{Top Rated}
+f35743da-0033-4121-b404-682ce41a1b92,Brooks LLC Restaurant,"594 Paul Route Suite 945 New Timothyville, MA 26316",50.469151,-138.993638,{Chinese},3.84,4539,172,"{Healthy,Top Rated,Budget Friendly}"
+ed82b984-12a1-432a-8b55-9bf2e7fcaeb2,Santana Group Restaurant,"83543 Joseph Shore Suite 310 Edwardbury, WV 13890",-35.8619665,29.290217,"{Thai,French,Korean}",4.33,1422,76,{Fast Delivery}
+15011aef-cc82-4aab-927b-3d0d64901462,"Lee, Skinner and Perry Restaurant","65547 Michael Tunnel New Glen, NY 12409",-45.000740,143.762830,{Italian},3.83,2693,160,"{Family Friendly,Healthy,Top Rated}"
+0c1a2eb9-1f45-4508-ad7a-8d3ef452afa9,"Foster, Gates and Reed Restaurant","224 Barry Crescent East Angela, IN 23134",74.424142,-30.714049,{Japanese},4.94,430,73,"{Popular,New,Family Friendly}"
+c878a269-1859-4ca8-bc0b-30dab6cf6e22,Powers PLC Restaurant,"140 Bray Trace Stacystad, SC 29812",61.133621,72.829131,"{Thai,Japanese,American}",4.83,1806,75,"{Top Rated,Budget Friendly}"
+21d0b245-6cc0-4559-b033-4f8859c052cb,"Hickman, Welch and Cruz Restaurant","5356 Robert Stravenue Kleinview, MS 35446",-83.106206,13.439461,"{Mediterranean,Mexican}",3.79,651,185,"{New,Top Rated,Fast Delivery}"
+81fceea6-1259-4ec0-a798-94914e98986d,Lee Group Restaurant,"342 Samantha Trace Apt. 163 Dianeton, NH 95117",66.3803485,57.313847,{Italian},3.28,2304,43,{Family Friendly}
+8323baf5-7916-41cb-9c24-f14be424e7fe,"Drake, Norman and Wright Restaurant","6391 Williams Divide Gonzalezberg, CA 23565",-62.4003245,-143.752975,"{American,Italian,Japanese}",3.02,415,137,"{Top Rated,Family Friendly}"
+88fb830e-7462-404b-8828-88396c6ef851,Stout Group Restaurant,"043 Jennifer Drives Suite 776 South Cynthia, MA 13834",-77.454731,131.298361,"{French,Italian,Japanese}",4.41,4933,139,{Family Friendly}
+ff9827a7-8bcb-4b7c-a3e9-cf50a7fe82fc,"Sanchez, Vasquez and Ho Restaurant","05502 Crosby Lake New Michelleside, CO 49041",13.8440695,53.403015,{Japanese},3.6,168,28,"{New,Healthy}"
+b831f536-d24c-4d0a-ac50-2c4ae93201c8,"Ramirez, Bowman and Hensley Restaurant","2577 Karen Lane Suite 750 Lake Kimberly, OK 98155",52.1815155,89.603801,{French},3.41,4929,132,"{Budget Friendly,Top Rated}"
+ccecd42a-24f7-4a71-b0d6-70f9596fb12d,Golden PLC Restaurant,"778 Russell Circle Lake Anthonytown, MN 82864",16.7822435,-104.046445,"{Indian,Korean}",4.38,3079,27,"{New,Healthy,Fast Delivery}"
+3bb36822-d1ba-4141-9fd8-58d850abe3c8,Morgan-Smith Restaurant,"34180 Sarah Landing Suite 153 Meyerschester, TN 60543",-59.776364,151.674799,"{Italian,Thai,Korean}",3.17,1554,190,"{New,Popular}"
+51a82516-752c-4764-9de3-9aff97814b9c,"Gallegos, Bowman and Jones Restaurant","08692 Dorsey Cliffs Kellybury, MT 90244",32.0992945,144.712326,{Italian},4.05,603,67,{Fast Delivery}
+419a36a7-f3b4-458e-8a74-9284c0a688d7,Warren PLC Restaurant,"PSC 4956, Box 5821 APO AA 73175",-86.1850965,139.337834,"{Chinese,Korean,Indian}",3.21,567,110,"{Popular,Healthy}"
+91afb8a2-2ced-4908-8026-8a6a5aa8dd66,"Martinez, Gray and Fuentes Restaurant","318 Johnson Terrace Lake Robertside, MI 34723",-43.5674305,-33.009619,"{Mediterranean,Mexican}",3.94,4824,5,"{Budget Friendly,Fast Delivery}"
+60ceff19-2610-45f4-b6bb-28e0b04ed431,Kerr Group Restaurant,"018 Kathryn Estate East Nicholas, ID 47263",10.3313015,-6.731143,"{French,Thai}",3.16,51,126,"{Top Rated,Popular,Budget Friendly}"
+6f8beb76-e530-4ed6-b9c9-964c83f94727,Simmons-Jones Restaurant,"0316 Farrell Avenue Sarahmouth, OH 82828",-68.761429,112.017164,{Japanese},4.04,1130,22,"{Popular,Family Friendly,New}"
+4980c66b-df28-4725-9c20-7319d3b09f04,Rollins PLC Restaurant,"2875 Laura Causeway Davidshire, CA 08124",-57.6126855,52.375527,"{Korean,Indian,Thai}",4.67,749,53,{Top Rated}
+390e8aa5-4eed-419f-b9b2-5e53a3d8cec6,Nguyen-Leonard Restaurant,"2389 Johnson Loaf Apt. 546 East Jamesmouth, NM 79772",53.5531325,57.200426,"{Mediterranean,Mexican}",3.29,4014,106,"{Healthy,Family Friendly,Popular}"
+970c2094-3d85-47db-86f6-050b949688ae,Johnson-Ramos Restaurant,"057 Sandra Parkways Apt. 189 Seanside, UT 81128",78.6163465,-50.452121,{Indian},4.29,1602,136,"{Budget Friendly,New}"
+3f621ddd-bb2c-42b3-a01a-951d4ca9a2bf,"Jones, Patrick and Davis Restaurant","3804 Susan View Apt. 278 New Jesse, MT 79919",3.776490,57.859858,{Italian},3.37,3801,153,"{Healthy,Popular}"
+f242b04b-76be-4c71-8ed7-11f3fb63bb09,"Macdonald, Reyes and Adams Restaurant","93597 Jerry Tunnel Suite 546 Lake Mark, FL 68063",-0.258813,157.914322,{Italian},3.44,1319,131,"{Budget Friendly,Top Rated}"
+911e566b-264e-42bc-8f68-ab0fcb0af7f5,Woodard-Neal Restaurant,"724 Crystal Flats South John, CA 85612",50.6982695,-94.488080,{Japanese},4.62,1475,11,"{New,Budget Friendly,Healthy}"
+feb79b03-547b-4cfa-bd94-437e2dd0a930,Dougherty and Sons Restaurant,"4662 Alexander Mountain Suite 343 Stephensbury, VA 61335",29.509338,-70.791355,"{Mediterranean,French}",3.39,955,16,"{Popular,Family Friendly,Top Rated}"
+2dca57d3-2a9a-4590-b1db-e9f72c202943,"Pratt, Lambert and Neal Restaurant","3495 Banks Spurs Suite 225 Williamsport, WV 80704",62.684874,-70.872271,"{Italian,Mexican,Korean}",4.36,4734,127,"{New,Popular,Top Rated}"
+7736190e-53e6-44e6-b0d5-dd74e19b4ffc,Adams and Sons Restaurant,"57129 Mendoza Lane Suite 677 Skinnerville, PA 83273",34.7547285,54.218635,{Mexican},4.56,4329,111,{Fast Delivery}
+b463feee-d45e-4293-a947-b75b1bfcb023,Sellers Ltd Restaurant,"3275 Price Prairie Apt. 892 New Martinport, MT 90445",79.479734,175.081052,"{American,Mexican,Japanese}",4.06,545,9,{Popular}
+f122fa91-0c8a-4cf6-8616-014e828d613a,Summers Ltd Restaurant,"3149 Lindsey Mission Apt. 862 Kristenview, NY 64387",-13.810057,-26.205907,"{Japanese,Korean,Mexican}",4.22,3117,30,{New}
+ce98f32f-6c4e-4990-95ff-107e74424e9f,Pearson and Sons Restaurant,USNV Moore FPO AA 88075,67.035172,-77.251575,{Chinese},3.98,3138,183,"{Fast Delivery,Popular,Family Friendly}"
+082cfb3e-6c6a-431c-9383-518271285b2b,"Brown, Bowman and Thomas Restaurant","280 Tapia Rapids Apt. 316 Lake Randallstad, OR 69054",-43.997763,-149.376624,{Korean},3.57,1236,27,"{Budget Friendly,Healthy,New}"
+2e132164-83b0-462f-b43d-5b65a3852e24,Hughes Group Restaurant,"3966 Vargas Plaza Suite 482 West William, AL 99504",46.081082,-28.899114,"{Korean,Mediterranean}",3.93,4627,91,"{New,Popular}"
+8defaa07-b819-4374-9215-6f59dadb0b15,Gomez-Payne Restaurant,"4366 Young Shoal Suite 920 New Shannonville, OH 62882",-11.320811,0.130064,{American},3.46,96,195,{Popular}
+4005bf3b-5562-4d73-be55-96f49087da1d,Foster Group Restaurant,"91104 Ann Mountains Suite 271 Markborough, DE 37221",76.509788,-34.561941,"{American,Japanese}",4.18,577,144,{Budget Friendly}
+94447979-1e31-4f3e-87e8-e96ee0b75bdf,"Alexander, Franklin and Pitts Restaurant","1891 Owen Lock Suite 455 Milesside, MS 73589",65.335373,-121.703284,"{Italian,Chinese}",3.76,521,67,"{Popular,Family Friendly,Healthy}"
+c8f991c8-827a-4abe-8d14-9ec7de9863d4,"Hernandez, Baker and Ali Restaurant","1685 Charles Hollow Port John, OK 57382",-69.710076,-78.758332,"{Chinese,Italian}",4.78,427,194,{Budget Friendly}
+c8d8b3ab-7b78-4be6-b896-a71a59d5b8d9,Brady-Guzman Restaurant,"PSC 6649, Box 4251 APO AA 23879",48.936311,26.564397,"{Indian,Mexican}",4.97,3496,102,"{Budget Friendly,Family Friendly}"
+bef0eefd-6558-4f8d-8e58-14210ba3859c,Phillips-Mcclure Restaurant,"76364 Parker Curve Donaldville, WY 70519",-77.2957015,7.077554,"{Mexican,Korean}",4.61,3277,198,{Budget Friendly}
+effb59f8-f322-4442-b000-d3402e22f4ef,"Burke, Day and Harrington Restaurant","4202 Woods Stream Suite 561 Herrington, NY 55204",-68.919637,137.006185,{Mexican},4.21,4550,197,"{New,Popular,Healthy}"
+4cdc3ad2-6b79-480e-a92c-5945145f51d8,Ortiz-Myers Restaurant,"PSC 6779, Box 3804 APO AP 20558",52.6735335,-57.384114,"{American,Italian,Mediterranean}",3.19,1700,81,"{Family Friendly,Popular,New}"
+a4f16507-1303-430e-816a-8fcdee392c22,Sullivan Ltd Restaurant,"76026 Nelson Ports Knappburgh, IN 60840",80.641948,-66.039757,"{Thai,French}",3.94,4009,164,"{Popular,Family Friendly,Budget Friendly}"
+dbba3b2f-a249-440d-bf9e-9b357acc3bc6,Rhodes-Fisher Restaurant,"6056 Kayla Shoals North Sarah, WV 96677",6.230776,-124.842076,{Italian},4.89,1443,25,"{Budget Friendly,Top Rated,New}"
+77d1a8dc-a443-40c6-be61-69e5002c7f46,Potts-Burns Restaurant,"99399 Miller Place Suite 856 New Annetteton, AZ 61782",-30.902326,53.421278,"{French,Japanese}",4.3,3990,130,"{Fast Delivery,New,Popular}"
+3a2addff-f60e-45a9-8907-08bac52581d7,Schneider-Wright Restaurant,"37023 Leah Pike Suite 753 East Benjaminfort, ND 54343",27.026433,-0.549731,"{Mediterranean,Chinese}",3.41,476,66,"{Top Rated,Healthy}"
+43a45be0-c9bf-468a-8005-26d237852ccd,Torres-Calhoun Restaurant,"8917 Jerry Throughway Suite 289 Tammyland, TX 71387",-32.3436255,-36.890558,"{Korean,Thai}",4.09,527,55,"{Popular,Budget Friendly}"
+73bf836c-3694-46b6-9bc5-f0c90e3aa628,Davis-Miranda Restaurant,"0322 Ryan Stravenue West Davidton, MO 63645",-54.9611945,-13.734992,{French},4.06,193,63,"{Budget Friendly,Popular,Fast Delivery}"
+4a7ca802-ad52-4567-84ae-327fe398b380,"White, Barrera and Dennis Restaurant","9308 Erica Locks Apt. 980 Hinesview, MT 33370",-70.4562415,119.233454,"{Mediterranean,Indian}",4.63,2450,12,"{Healthy,Popular,Family Friendly}"
+76e0b110-9441-488c-92ef-381a7c827175,Stewart-Myers Restaurant,"266 Clinton Parks Port Erica, ME 15833",-21.007187,21.045167,"{Italian,Mediterranean}",3.28,2393,192,"{Family Friendly,Fast Delivery,Budget Friendly}"
+1b8cc4aa-c6b7-424b-bd27-ddd16c43ceae,Peck Ltd Restaurant,"4215 Randall Locks Suite 255 Paulaberg, ND 53560",-30.429559,135.961487,"{Mexican,Chinese}",3.63,2061,14,{Healthy}
+9fffbf9f-88db-4d08-8941-efee9617f344,Martinez and Sons Restaurant,Unit 6198 Box 8337 DPO AP 18496,-28.2412925,-138.326702,"{Japanese,Mexican,Chinese}",3.62,308,37,"{New,Top Rated,Healthy}"
+aff3d897-3731-402d-8625-27e4f3819420,"Stone, Gray and Miller Restaurant","866 Preston Orchard Apt. 550 East Ericaport, MS 77730",-18.5904395,-82.847916,"{American,Korean}",4.87,948,197,"{Family Friendly,Popular,Healthy}"
+d922a745-a85a-48a0-b5b4-c487af12a738,"Olson, Bartlett and Schwartz Restaurant","44880 Mathews Ferry Suite 076 Edwardmouth, MN 94302",-23.126318,75.893690,"{American,Japanese,Indian}",3.72,3196,141,{Popular}
+e2c401ab-4798-4a3c-837d-69919b9fa58f,Gutierrez-Martin Restaurant,"1604 Meagan Stream Markstad, FL 10002",-50.869053,3.261924,"{Japanese,Thai}",4.98,1176,54,{Family Friendly}
+c2278037-1dad-4f4f-a0d3-cd1fba166ffa,Ward-Zimmerman Restaurant,"251 Erica Falls New Jacqueline, FL 83380",8.110126,65.554270,{Thai},4.64,1981,48,"{Healthy,Family Friendly}"
+68d1c79b-9cef-4f75-b959-7550a5799459,"Boyer, Winters and Arnold Restaurant","170 Montoya Stravenue East Toddville, AZ 62005",48.3441605,-173.641441,"{Korean,Mediterranean,Italian}",3.62,3708,81,"{Popular,Family Friendly,Fast Delivery}"
+23871b33-16d6-41fb-a654-377ef65568b0,Melendez Ltd Restaurant,"236 Ramos Ways Apt. 105 Jamesport, OR 44466",-48.5404915,164.763906,{Japanese},4.24,2030,171,"{Top Rated,Popular}"
+530cbe62-56a6-4b57-a88a-13674d3845fe,Powell Group Restaurant,"59472 Miller Drives East Larry, OR 98695",-36.3081295,163.849009,"{Japanese,American}",3.14,2457,199,"{Top Rated,Family Friendly,New}"
+84fffc68-7740-4268-ace7-15c83a7857fe,"Calderon, Curry and Williams Restaurant","90253 Bennett Wells Ginamouth, FL 11640",-24.953238,156.846783,{American},4.96,2723,9,"{Popular,Healthy,Budget Friendly}"
+c98823e4-0b9d-429e-ac56-42c5b9f59c65,Davis Ltd Restaurant,"PSC 1637, Box 8865 APO AE 99751",69.9881315,-148.584021,"{Chinese,Mexican}",3.25,504,200,"{Popular,New,Top Rated}"
+55be73be-152e-4368-9669-0192a81f9ccc,"Nichols, Cox and Smith Restaurant","77103 Williams Hill Howardchester, OH 94249",-73.072089,70.985144,"{Korean,Indian}",4.3,2950,166,"{Budget Friendly,Top Rated}"
+e0b79735-e6fb-4b21-af61-2ffb8848c80b,Lopez and Sons Restaurant,"743 Jonathan Common Kevinberg, ID 96481",-14.8873955,-127.049868,{Mediterranean},3.65,340,19,"{Popular,Top Rated}"
+da46eabf-6389-41e2-b006-be2ad1fdac97,"Davis, Stewart and Green Restaurant","4062 Cox Vista Monicamouth, AL 31647",-80.754558,126.580458,"{Korean,Mediterranean}",4.01,3009,31,"{Top Rated,Budget Friendly}"
+cd4f04f3-1c1f-445d-8397-f454b98e9c42,Haney Ltd Restaurant,"941 Eduardo Loaf Elizabethton, SC 88515",-28.952399,178.465939,{French},4.28,2705,121,{Budget Friendly}
+91e02fb9-258c-4a57-988b-c8fa9aee92d5,Soto Inc Restaurant,"74714 Baker Track Apt. 699 New Charlesview, HI 38468",89.6610155,9.713009,{Japanese},4.07,4679,139,{Fast Delivery}
+7a7fdc31-c929-4a1a-bc6b-5d108dabfb13,"Simmons, Smith and Christian Restaurant","3813 Shari River Riverachester, CA 63378",10.612836,-105.853650,{Mediterranean},4.38,2342,192,"{Budget Friendly,Healthy,Fast Delivery}"
+3021cb80-5526-470d-877a-e0dc94e1045f,"Johnson, Nolan and Wright Restaurant","28230 Hudson Vista Bakerview, DC 73484",53.112023,-13.204078,"{Mediterranean,Thai,Italian}",3.29,1627,49,"{New,Fast Delivery}"
+2eea79c8-aef2-4ffe-bc8c-13ca826df9ac,Hatfield-Thomas Restaurant,"732 Ryan Ford Apt. 053 Port Mollystad, AR 61572",54.635908,-132.647327,"{Indian,Japanese}",3.16,2237,53,"{Healthy,Popular}"
+77cffa52-693e-495f-b3e1-7dde4faf1019,Hayes-Ryan Restaurant,"3186 Cox Grove Lake Patriciamouth, GA 52380",12.6487075,-110.612559,{Japanese},4.35,512,146,"{Family Friendly,Budget Friendly,New}"
+c84cae09-88a8-4fd5-bf39-affe97686e50,Robinson Group Restaurant,"40766 Phelps Run Tylerstad, OH 32649",43.5693445,-161.640831,{Mexican},3.29,2870,191,"{Healthy,Family Friendly}"
+0a3433d3-974d-46cd-831a-2bc376d74efb,Mendoza-Gardner Restaurant,"65108 Noah Rapid Suite 778 Derekmouth, AK 82580",-64.5906585,150.324786,"{Italian,Mediterranean}",4.88,4232,137,"{Budget Friendly,Family Friendly}"
+062fdea3-f5f5-491d-93c3-ec35b45b93e1,"Reid, Price and Kirk Restaurant","0750 Jesse Club South Andrewchester, RI 06112",-38.5653445,-68.190375,{Indian},3.13,4149,44,"{Top Rated,New}"
+3f0c9cd3-b9fd-4ff1-8885-206cd5375ae0,"Rodriguez, Taylor and Levy Restaurant","4045 Murphy Crossroad Tannertown, AL 25223",80.6915935,-179.116539,"{Indian,Mediterranean}",3.87,1711,91,"{Top Rated,Healthy}"
+1bb1157f-4dc4-4a4b-99f6-3cb94dca9eb8,"Gray, Bennett and Olson Restaurant","2027 Jesse Freeway Thompsonville, DC 21514",6.082013,-94.815803,{Japanese},4.7,672,170,"{Healthy,New,Budget Friendly}"
+3c660cd8-00ff-4799-9378-87ec64a865a9,"Smith, Ramos and Hunt Restaurant","6153 Nicholson Pines West Edward, VT 89171",-59.244579,172.838908,{Italian},4.05,3601,50,"{Healthy,Popular}"
+58ee9dc3-8bc8-4473-91b8-94e101966568,Gregory-Gates Restaurant,"5869 Jackson Lock South Jameston, AK 09974",-50.7872435,-125.954566,"{Italian,Chinese,Mediterranean}",3.75,328,8,"{Popular,Family Friendly}"
+1cf8e8ae-e7a4-4574-8f51-dafc518cfc25,"Booth, Lucas and Robertson Restaurant","2280 Joshua Vista Velezberg, CT 17603",13.1835295,137.599616,{Japanese},4.97,1376,147,"{Popular,Healthy}"
+dbdb9e50-40b7-4185-a537-7ba4f9019387,Baker-Holt Restaurant,"15552 Heather Drives South Charlesshire, NH 41168",-64.5956505,178.653257,{Korean},4.61,462,130,{Family Friendly}
+261f36fa-b0f5-41a8-ab91-8d0efe1aff33,Berg-Lopez Restaurant,"995 Emma Plains New Shawntown, DE 25554",-71.0433595,37.057973,{Italian},4.3,2436,97,"{Healthy,Popular}"
+57186a01-959b-4cc9-8902-028f52b16058,"Benton, Lopez and Collins Restaurant","8621 Cynthia Points Suite 714 Hortonville, AK 07750",-8.039960,-167.856798,"{Thai,Japanese,Italian}",4.61,3354,153,{Budget Friendly}
+d382cc0b-1dd5-4f41-9228-bcd0087db352,Wright-Wolf Restaurant,"3874 Carla Summit West Melissaview, ID 27917",-0.7288455,121.145333,"{American,Thai}",4.45,211,180,"{Popular,Budget Friendly}"
+f50b89de-4d9b-40b6-b2c0-4060dbcab8fc,Dean-Larson Restaurant,"4348 George Heights North Timothy, WY 02823",-25.037297,47.442696,{Mediterranean},3.52,1822,57,"{Top Rated,Budget Friendly}"
+5cb2f14f-41e7-4ea0-b084-14af3576b3e8,Harris Inc Restaurant,"546 Marshall Lights Suite 313 Sanchezfurt, ID 50747",-56.3490655,-16.918343,"{Indian,Thai,Korean}",3.29,2207,131,"{New,Family Friendly,Healthy}"
+2df2e98b-71da-48a9-872b-8a363bc3456a,Bailey PLC Restaurant,"346 Aguilar Ridge Apt. 197 Phillipsburgh, SC 55834",85.340647,-65.442649,{Mexican},3.46,333,153,{Popular}
+06fc1815-1643-49de-9b75-4c84fd098b10,Harris-West Restaurant,"2426 George Stream Reyeschester, AZ 75364",-1.2187315,-82.137915,{Italian},4.2,4608,71,"{Top Rated,Popular,New}"
+48de1128-53cd-44ab-9427-5c7223005446,Thomas-Shepard Restaurant,"92701 Kristi Well Apt. 839 Zacharyport, MD 41008",71.775432,-89.252428,{Japanese},3.22,3588,173,"{Popular,Top Rated,Fast Delivery}"
+7382418d-b827-4d54-8acd-6c171bb1c807,"Smith, Brown and Le Restaurant","89260 William Junctions Apt. 412 West Duaneberg, MT 64810",87.8666395,-174.004466,"{Mediterranean,Indian}",4.36,3826,130,{Fast Delivery}
+45b15f4a-381e-4264-911d-314019f51beb,Johnson-Hoover Restaurant,"66949 James Crossing Apt. 820 Burkebury, GA 19731",-82.152578,162.501561,"{Korean,Mediterranean,Thai}",4.27,4657,0,"{Budget Friendly,New,Popular}"
+1e7e72e1-16a5-4bb0-bf3c-18fb7475262e,"Lopez, Weiss and Rivera Restaurant","076 Lyons Throughway Suite 651 North Pamela, OH 15912",-89.7020265,25.466523,"{French,Mexican}",4.7,3034,196,"{Popular,Budget Friendly,New}"
+533e49df-849f-4828-99ce-78212af4b81a,Fox and Sons Restaurant,"2204 Ashley Prairie Jonathanland, UT 54396",77.197060,-95.354232,{Mediterranean},4.93,1602,127,{Top Rated}
+f412b5fb-9aef-401b-a1b3-c10c24a3726f,Farley-Gross Restaurant,"90822 Cindy Turnpike Suite 777 Summerston, AR 27456",55.5742755,14.158816,"{French,Mexican,Indian}",4.41,385,138,"{Fast Delivery,Popular}"
+6b924f16-db49-412d-aeca-a682976453df,"Yates, Williams and Lynn Restaurant",Unit 0615 Box 5008 DPO AA 69037,-80.247259,114.072798,"{American,Indian}",3.82,3502,102,"{Top Rated,Family Friendly,Popular}"
+63238e62-101a-4da9-bd73-2aef1cb57b83,"Smith, Hunter and Duncan Restaurant","0429 Brian Lakes Apt. 013 West Anthonyshire, AR 61668",28.7753895,-88.553736,"{Mexican,Japanese}",4.9,3391,90,{Family Friendly}
+24eb732d-9916-49e9-bd20-c7c06cd7ba7f,"Shepherd, Smith and Clayton Restaurant","22084 Samuel Junction Lake Derek, ID 85036",74.6088555,-106.811974,"{Italian,Japanese}",3.54,3306,98,"{Top Rated,New,Healthy}"
+66eb92c0-112e-4643-99d5-642061cab59a,Thomas-Brown Restaurant,"07766 Suzanne Village Port Wendyberg, VA 75217",-42.286797,140.305954,"{American,Italian,French}",4.11,4774,173,"{Top Rated,Popular,Budget Friendly}"
+b709c32a-5f03-4e3f-b6df-91bc599ef44c,Webb-Shepard Restaurant,"8075 Ruiz Key Apt. 247 Manuelland, NH 28219",-41.193738,62.070349,"{Japanese,Korean}",3.54,1171,97,{Family Friendly}
+4d64d563-39af-4adb-a479-000fe999f268,Christian-Patterson Restaurant,"08339 Kelsey Path Scottfurt, ND 25446",-80.7832575,-25.128223,"{Italian,Indian}",3.01,2825,122,{New}
+41c2c21f-f82f-480d-86a4-9d0065395d0a,"Romero, Bass and Warren Restaurant","44369 Stephanie Lights Suite 590 Angelaberg, NE 50626",-37.2739745,-54.290776,"{Italian,Mediterranean}",3.05,1626,110,"{Fast Delivery,New}"
+c161168b-20cc-4ae8-8704-dee7328c9124,Willis Inc Restaurant,"4771 Wyatt Ways Alvarezland, CA 09199",-0.750176,151.393365,{Thai},4.93,2353,55,{New}
+a9eec992-0d4c-4de1-a514-dff8198de8ea,Ortiz-Mcclain Restaurant,"5828 Lucero Points South Mitchell, TN 66532",24.002933,9.002321,"{Japanese,Indian}",3.27,4133,77,"{Healthy,Budget Friendly,Fast Delivery}"
+4ce2e573-2295-431c-8d9f-181d549f9bdf,"Lewis, Edwards and Lyons Restaurant","44537 Michelle Plain Suite 112 Lake Jonathan, WV 60616",-33.582650,39.368782,"{Chinese,Korean,French}",3.24,2962,144,{Family Friendly}
+5a98a30f-72e7-4624-827e-4b8311365e31,"James, Thomas and Salas Restaurant","0317 Cox Alley Apt. 956 New Johnton, UT 76541",-1.6336015,-3.099707,"{Chinese,Thai}",4.77,3464,159,{Fast Delivery}
