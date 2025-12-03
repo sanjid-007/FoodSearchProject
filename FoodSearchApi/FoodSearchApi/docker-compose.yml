@@ -1,0 +1,82 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: pg_local
+    environment:
+      POSTGRES_USER: food
+      POSTGRES_PASSWORD: food
+      POSTGRES_DB: foodsearch
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U food"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - foodsearch_network
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.11.0
+    container_name: es_local
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+    ports:
+      - "9200:9200"
+      - "9300:9300"
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - foodsearch_network
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.11.0
+    container_name: kibana_local
+    ports:
+      - "5601:5601"
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+    environment:
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+    networks:
+      - foodsearch_network
+
+  foodsearch_api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: foodsearch_api
+    ports:
+      - "5000:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__PostgreSql=Host=postgres;Database=foodsearch;Username=food;Password=food
+      - Elasticsearch__Url=http://elasticsearch:9200
+      - Elasticsearch__MenuItemIndex=menuitems
+      - Elasticsearch__RestaurantIndex=restaurants
+    networks:
+      - foodsearch_network
+
+networks:
+  foodsearch_network:
+    driver: bridge
+
+volumes:
+  pgdata:
+  esdata:
