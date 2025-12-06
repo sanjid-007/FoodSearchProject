@@ -34,10 +34,16 @@ namespace FoodSearchApi.Controllers
                 await _menuItemClient.Indices.DeleteAsync(indexName);
             }
             await _menuItemClient.Indices.CreateAsync(indexName, c => c
-                .Map<MenuItem>(m => m
-                    .AutoMap()
+        .Map<MenuItemWithRestaurantInfo>(m => m
+            .AutoMap()
+            .Properties(ps => ps
+                .GeoPoint(g => g
+                    .Name(n => n.Location)   
                 )
-            );
+            )
+        )
+    );
+
             var menuItems = await _context.MenuItems.ToListAsync();
             var restaurants = await _context.Restaurants.ToListAsync();
             var menuItemsToIndex = menuItems.Select(mi =>
